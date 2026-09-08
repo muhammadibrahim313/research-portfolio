@@ -4,7 +4,13 @@ This is a static website with no application dependencies, backend, database, en
 
 ## Vercel
 
-Import `muhammadibrahim313/research-portfolio` as a **new** Vercel project.
+The `research-portfolio` Vercel project is connected to `muhammadibrahim313/research-portfolio`.
+
+- Live domain: [research.ibrahimqasmi.com](https://research.ibrahimqasmi.com/)
+- Vercel fallback: [research-portfolio-navy.vercel.app](https://research-portfolio-navy.vercel.app/)
+- [Vercel dashboard](https://vercel.com/muhammadibrahim313s-projects/research-portfolio)
+
+The owner-confirmed research subdomain is attached to Production with Valid Configuration. The existing academic site and its domain have not been moved or changed.
 
 - Production branch: `main`
 - Framework preset: Other
@@ -17,7 +23,7 @@ Import `muhammadibrahim313/research-portfolio` as a **new** Vercel project.
 
 With Vercel's GitHub integration, each push to `main` produces a new production deployment; branch pushes get previews. No CI token needs to be stored in this repository.
 
-Use the new project's generated Vercel domain. Do not attach or transfer the existing academic website's domain unless the owner explicitly requests it.
+Use `research.ibrahimqasmi.com` when sharing the portfolio. The generated Vercel domain remains a fallback. Do not attach or transfer the existing academic website's domain unless the owner explicitly requests it.
 
 ## Checks
 
