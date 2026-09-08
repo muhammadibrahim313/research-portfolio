@@ -1,0 +1,295 @@
+{
+  "profile": {
+    "name": "Muhammad Ibrahim Qasmi",
+    "shortName": "Ibrahim Qasmi",
+    "role": "Data Scientist & AI Engineer",
+    "location": "Sahiwal, Pakistan",
+    "portrait": "assets/portrait-neutral.png",
+    "cv": "assets/My_CV.pdf",
+    "bio": "I am Muhammad Ibrahim Qasmi, a Data Scientist and AI Engineer focused on building practical machine learning systems. At 19, I became Pakistan's youngest and first-ever 3x Kaggle Grandmaster across Notebooks, Discussions, and Datasets, reaching the #1 global rank. I work across the full AI stack, from classical machine learning and deep learning to computer vision, RAG systems, LLM applications, and agentic AI. I am currently a full-time Data Scientist at BluWhale, a US-based startup, and have built 100+ AI projects across healthcare, education, legal technology, space exploration, and data products. I have competed in 50+ hackathons, earned seven international wins and finalist placements, and mentor aspiring data scientists through Topmate, workshops, webinars, and community programs.",
+    "researchInterests": ["Explainable healthcare AI", "Biomedical image forensics", "Model interpretability", "Agricultural prediction", "Applied machine learning"],
+    "stats": [
+      { "value": "3×", "label": "Kaggle Grandmaster", "detail": "Notebooks, Discussions & Datasets" },
+      { "value": "100+", "label": "AI projects" },
+      { "value": "50+", "label": "Hackathons" },
+      { "value": "500+", "label": "Mentorship hours" }
+    ]
+  },
+  "socials": [
+    { "name": "LinkedIn", "url": "https://www.linkedin.com/in/ibrahimqasmi313/", "icon": "linkedin" },
+    { "name": "GitHub", "url": "https://github.com/muhammadibrahim313", "icon": "github" },
+    { "name": "Kaggle", "url": "https://www.kaggle.com/ibrahimqasimi", "icon": "kaggle" },
+    { "name": "Google Scholar", "url": "https://scholar.google.com/citations?user=vo4psiEAAAAJ", "icon": "scholar" },
+    { "name": "Medium", "url": "https://medium.com/@ibrahim313", "icon": "medium" },
+    { "name": "Devpost", "url": "https://devpost.com/oppoibrahim23", "icon": "devpost" },
+    { "name": "LabLab", "url": "https://lablab.ai/u/@qasmi92", "icon": "lablab" },
+    { "name": "Topmate", "url": "https://topmate.io/ibrahim_qasmi", "icon": "topmate" }
+  ],
+  "publications": {
+    "preprints": [
+      {
+        "id": "retinopathy",
+        "title": "A Clinically-Aligned Multi-Family Explainable AI Framework for Diabetic Retinopathy Detection on Fundus Images",
+        "authors": "Muhammad Ibrahim Qasmi, Aqib Rehman Pirzada, Saira Akram Mughal",
+        "venue": "Preprints.org",
+        "date": "May 21, 2026",
+        "year": "2026",
+        "status": "Preprint",
+        "description": "A DenseNet121 binary classifier trained on 3,662 APTOS 2019 retinal fundus images, achieving 95.45% test accuracy and 0.9881 AUC-ROC. The study benchmarks Occlusion Sensitivity, LIME, RISE, Integrated Gradients, Grad-CAM++, and Score-CAM for clinically meaningful explanations.",
+        "url": "https://www.preprints.org/manuscript/202605.1128",
+        "tags": ["Healthcare AI", "Explainability", "Computer vision"]
+      },
+      {
+        "id": "forgery",
+        "title": "Exploiting Frozen Self-Supervised Features for Copy-Move Forgery Localisation in Biomedical Research Images",
+        "authors": "Muhammad Ibrahim Qasmi",
+        "venue": "Preprints.org",
+        "date": "May 2026",
+        "year": "2026",
+        "status": "Preprint",
+        "description": "A self-supervised feature-based method for detecting and localising copy-move forgery in biomedical research images, addressing research-integrity analysis at scale.",
+        "url": "https://www.preprints.org/manuscript/202605.0174",
+        "tags": ["Research integrity", "Self-supervised learning", "Image forensics"]
+      }
+    ],
+    "published": [],
+    "accepted": [
+      {
+        "id": "carbon",
+        "title": "AI for Industrial Carbon Footprint Reduction",
+        "authors": "Second author",
+        "venue": "ICCAS Dubai",
+        "date": "2025",
+        "year": "2025",
+        "status": "Accepted",
+        "description": "Machine-learning-driven emission forecasting and optimization for sustainability-focused industrial systems.",
+        "url": null,
+        "tags": ["Sustainability", "Forecasting", "Optimization"]
+      }
+    ],
+    "inProgress": [
+      { "title": "Agricultural AI", "description": "Developing advanced prediction models for crop yield and related forecasting tasks." },
+      { "title": "Healthcare imaging and interpretability", "description": "Extending clinically useful explanation methods and image-analysis pipelines." },
+      { "title": "Large-scale model interpretability", "description": "Investigating reliable methods for understanding modern representation-learning systems." }
+    ],
+    "writing": [
+      { "title": "Deploy Your First Machine Learning Model as a Public API", "date": "Jan 25, 2025", "topic": "Python, ML deployment", "url": "https://medium.com/@ibrahim313" },
+      { "title": "How to Submit to Kaggle Competitions Using MCP in VS Code", "date": "Apr 1, 2025", "topic": "Kaggle, MCP", "url": "https://medium.com/@ibrahim313" },
+      { "title": "NLP: Where Machines Meet Meaning", "date": "Oct 22, 2024", "topic": "NLP, AI", "url": "https://medium.com/@ibrahim313" },
+      { "title": "Rev Up Your Python Installation: Achieve 100x Faster Speeds", "date": "Jul 16, 2024", "topic": "Python tooling", "url": "https://medium.com/@ibrahim313" },
+      { "title": "Zero: The Hero We Often Overlook", "date": "Jul 6, 2024", "topic": "Mathematics", "url": "https://medium.com/@ibrahim313" },
+      { "title": "29 Game-Changing Kaggle Notebooks Every Data Scientist Needs", "date": "2024", "topic": "Kaggle, data science", "url": "https://www.linkedin.com/pulse/29-game-changing-kaggle-notebooks-every-data-scientist-qasmi-vauhf/" }
+    ]
+  },
+  "projects": {
+    "featured": [
+      {
+        "id": "periodcare",
+        "name": "PeriodCare",
+        "category": "Women's health",
+        "description": "Women's health platform for menstrual-cycle tracking with AI-powered insights and personalized recommendations.",
+        "repository": "https://github.com/muhammadibrahim313/PeriodCare",
+        "demo": "https://period-care.netlify.app/",
+        "award": null
+      },
+      {
+        "id": "dr-well",
+        "name": "Dr. Well",
+        "category": "Healthcare AI",
+        "description": "AI health dashboard for tracking vital metrics, scheduling appointments, and receiving personalized guidance.",
+        "repository": "https://github.com/muhammadibrahim313/dr_well",
+        "demo": "https://drwell.streamlit.app/",
+        "award": "1st Place"
+      },
+      {
+        "id": "global-buyer-scout",
+        "name": "Global Buyer Scout",
+        "category": "E-commerce",
+        "description": "AI-assisted global e-commerce buyer-discovery platform connecting businesses with international buyers.",
+        "repository": "https://github.com/muhammadibrahim313/Global_Buyer_Scout",
+        "demo": null,
+        "award": "Runner-up"
+      },
+      {
+        "id": "humans-to-mars",
+        "name": "Humans to Mars",
+        "category": "Space & AI agents",
+        "description": "Mars exploration project addressing space-colonization challenges using AI agents and space technology.",
+        "repository": "https://github.com/muhammadibrahim313/Humans-to-Mars",
+        "demo": "https://marsapp.streamlit.app/",
+        "award": "2nd Place"
+      },
+      {
+        "id": "wordsprint",
+        "name": "WordSprint Hack Plugin",
+        "category": "Developer tooling",
+        "description": "WordPress plugin that streamlines development through automated code generation and optimization.",
+        "repository": "https://github.com/muhammadibrahim313/wordsprint-plugin",
+        "demo": null,
+        "award": "2nd Place"
+      },
+      {
+        "id": "pulse-prism",
+        "name": "Pulse & Prism",
+        "category": "Multimodal AI",
+        "description": "AI-powered short-form video creator for TikTok and YouTube Shorts with automated editing and effects.",
+        "repository": "https://github.com/bilal77511/aria-and-allegro-hackathon",
+        "demo": "https://pulse-and-prism.streamlit.app/",
+        "award": null
+      },
+      {
+        "id": "legal-buddy",
+        "name": "Legal Buddy",
+        "category": "Retrieval-augmented generation",
+        "description": "AI-powered legal document review and analysis platform using retrieval-augmented generation.",
+        "repository": "https://github.com/muhammadibrahim313/legalbuddy-black-ponds-hack",
+        "demo": "https://legal-buddy-v3-frontend-deployed.vercel.app/",
+        "award": null
+      },
+      {
+        "id": "nano-banana",
+        "name": "Nano Banana",
+        "category": "Generative AI",
+        "description": "AI marketing studio for generating professional campaign content and visual assets.",
+        "repository": "https://github.com/muhammadibrahim313/Nano-Banana-Product-Marketing",
+        "demo": "https://nano-banana-appuct-marketing.streamlit.app/",
+        "award": null
+      }
+    ],
+    "archive": [
+      { "name": "AI Post Creator Agent", "description": "Automated social-media content creation", "repository": "https://github.com/muhammadibrahim313/AI-Post-Creator2" },
+      { "name": "Sehat Connect", "description": "GPT-4 virtual doctor and nutritionist", "repository": "https://github.com/muhammadibrahim313/Sehat-Connect" },
+      { "name": "My Baby", "description": "Computer-vision infant monitoring", "repository": "https://github.com/muhammadibrahim313/My_Baby" },
+      { "name": "Deep Love", "description": "AI mental-wellness companion", "repository": "https://github.com/muhammadibrahim313/Deep-Love" },
+      { "name": "Third Chair", "description": "Legal-document guardian and contract analysis", "repository": "https://github.com/muhammadibrahim313/Third-Chair" },
+      { "name": "EduNexus", "description": "AI education platform with IBM watsonx", "repository": "https://github.com/muhammadibrahim313/EDUNEXUS-2.0" },
+      { "name": "Examinator", "description": "Automated exam generation and grading", "repository": "https://github.com/muhammadibrahim313/Examinator" },
+      { "name": "DataVue", "description": "Agentic data visualization and analytics", "repository": "https://github.com/muhammadibrahim313/DataVue" },
+      { "name": "OmniBoost", "description": "Business productivity agent", "repository": "https://github.com/muhammadibrahim313/OmniBoost" },
+      { "name": "Aurora AI", "description": "GPT-5 B2B lead generation", "repository": "https://github.com/muhammadibrahim313/aurora-ai" },
+      { "name": "GovEase", "description": "Citizen access to government services", "repository": "https://github.com/muhammadibrahim313/Llama_impact-3.2" },
+      { "name": "TeleGuide", "description": "AI telecommunications troubleshooting", "repository": "https://github.com/muhammadibrahim313/TeleGuide" },
+      { "name": "Network Log Translator", "description": "AI network-log analysis and translation", "repository": "https://github.com/muhammadibrahim313/Network-Log-Translator" },
+      { "name": "SPOT Connect", "description": "Predictive network resilience", "repository": "https://github.com/muhammadibrahim313/SPOT-CONNECT" },
+      { "name": "NemoTron Fine-tuning", "description": "Custom LLM optimization with NVIDIA NeMo", "repository": "https://github.com/muhammadibrahim313/Nvidia-ODSC-Hackathon" },
+      { "name": "Agent Force", "description": "Multi-agent coordination on Solana", "repository": "https://github.com/muhammadibrahim313/Agent-Force-" }
+    ]
+  },
+  "competitions": {
+    "profileUrl": "https://www.kaggle.com/ibrahimqasimi/competitions",
+    "kaggle": [
+      { "name": "Social Media Extremism Detection Challenge", "year": "2025", "result": "Gold Medal", "medal": "gold", "rank": "1st", "teams": "164", "url": "https://www.kaggle.com/ibrahimqasimi/competitions" },
+      { "name": "The 2026 NeuroGolf Championship", "year": "2026", "result": "Silver Medal", "medal": "silver", "rank": "26th", "teams": "2,963", "url": "https://www.kaggle.com/competitions/neurogolf-2026" },
+      { "name": "CSIRO - Image2Biomass Prediction", "year": "2025", "result": "Silver Medal", "medal": "silver", "rank": "35th", "teams": "3,805", "url": "https://www.kaggle.com/competitions/csiro-biomass" },
+      { "name": "Recod.ai/LUC - Scientific Image Forgery Detection", "year": "2025–26", "result": "Silver Medal", "medal": "silver", "rank": "65th", "teams": "1,564", "url": "https://www.kaggle.com/competitions/recodai-luc-scientific-image-forgery-detection" },
+      { "name": "The Deep Past Challenge", "year": "2025–26", "result": "Silver Medal", "medal": "silver", "rank": "80th", "teams": "2,674", "url": "https://www.kaggle.com/competitions/deep-past-initiative-machine-translation" },
+      { "name": "PhysioNet - Digitization of ECG Images", "year": "2025", "result": "Bronze Medal", "medal": "bronze", "rank": "137th", "teams": "1,424", "url": "https://www.kaggle.com/competitions/physionet-ecg-image-digitization" },
+      { "name": "Predicting Loan Payback", "year": "2025", "result": "Top 1%", "medal": null, "rank": "20th", "teams": "3,700+", "url": "https://www.kaggle.com/competitions/playground-series-s5e11" },
+      { "name": "Predicting Road Accident Risk", "year": "2025", "result": "Top 20%", "medal": null, "rank": "60th", "teams": "300+", "url": "https://www.kaggle.com/competitions/playground-series-s5e10" },
+      { "name": "Brain-to-Text 2025", "year": "2025", "result": "70th of 450 teams", "medal": null, "rank": "70th", "teams": "450", "url": "https://www.kaggle.com/competitions/brain-to-text-25" }
+    ],
+    "coding": [
+      { "name": "Advent of Code 2024", "description": "Ranked 222nd globally and 2nd in Pakistan in the annual programming puzzle competition." },
+      { "name": "Meta Hacker Cup (2024/2025)", "description": "Advanced to Round 1 in Meta's global competitive programming event." },
+      { "name": "MIT Winter Informatics", "description": "Ranked 65th among 500+ teams as part of Team BeTa Degree, solving advanced algorithmic and optimization tasks." },
+      { "name": "UC Berkeley CALICO Fall", "description": "Earned Bronze Tier recognition as part of Team BeTa Force in Berkeley's competitive programming challenge." },
+      { "name": "Harvard CS50x Puzzle Day 2025", "description": "Completed all rounds and earned certification in Harvard's puzzle-solving competition." }
+    ],
+    "hackathons": [
+      { "name": "Cursor x Replit Hackathon", "description": "Gold Medal - 1st place among 836 participants and 109 teams.", "result": "1st Place" },
+      { "name": "AI Astronauts: Space Agents", "description": "Silver Medal - 2nd place among 1,056 participants and 126 teams.", "result": "2nd Place" },
+      { "name": "WordSprint Hackathon", "description": "2nd Place for a WordPress plugin that streamlines development workflows with automated code generation and optimization features.", "result": "2nd Place" },
+      { "name": "ULEFUSA Generative AI Training Hackathon", "description": "1st Place for Dr. Well AI healthcare platform among 100+ participants.", "result": "1st Place" },
+      { "name": "Women's Health Hackathon", "description": "PeriodCare, focused on AI-supported menstrual health tracking.", "result": null },
+      { "name": "Co-Creating with GPT-5", "description": "Most Liked Post Winner across 785 teams and 3,736 participants.", "result": "Most Liked Post Winner" },
+      { "name": "Aria & Allegro Multimodal Hackathon", "description": "Finalist among 511 participants and 63 teams.", "result": "Finalist" }
+    ]
+  },
+  "experience": [
+    {
+      "role": "Data Scientist",
+      "organization": "BluWhale",
+      "type": "Full-time",
+      "dates": "March 2025 – Present",
+      "location": "USA (Remote)",
+      "description": "Build and deploy data analytics solutions for business intelligence, full-stack applications, and machine-learning models for predictive analytics and automation.",
+      "responsibilities": [
+        "Build and deploy data analytics solutions for business intelligence.",
+        "Develop full-stack applications with modern web technologies.",
+        "Create machine learning models for predictive analytics and automation.",
+        "Collaborate with cross-functional teams to deliver scalable solutions.",
+        "Optimize application performance and maintain production code quality."
+      ]
+    },
+    {
+      "role": "AI/ML Engineer",
+      "organization": "reimagine.dev",
+      "type": "Contract",
+      "dates": "June 2025 – December 2025",
+      "location": "Remote",
+      "description": "Built production AI systems for web automation and intelligent assistance.",
+      "responsibilities": [
+        "Built production AI systems for web automation and intelligent assistance.",
+        "Developed AI agents that improved how users browse and interact with web content.",
+        "Contributed to product development, marketing campaigns, and user-acquisition strategy."
+      ]
+    },
+    {
+      "role": "AI Engineer",
+      "organization": "Grinda.ai",
+      "type": "Full-time",
+      "dates": "October 2024 – March 2025",
+      "location": "South Korea (Remote)",
+      "description": "Developed and deployed AI pipelines for conversational agents and lead generation.",
+      "responsibilities": [
+        "Developed and deployed AI pipelines for conversational agents and lead generation.",
+        "Built backend machine-learning services with FastAPI and modern frameworks.",
+        "Integrated LangChain for advanced natural-language processing workflows.",
+        "Optimized AI model performance and scalability for production use."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Science in Information Technology",
+      "institution": "Bahauddin Zakariya University, Multan",
+      "dates": "2022 – 2026",
+      "status": "In Progress",
+      "cgpa": "3.52 / 4.0",
+      "focus": "Artificial Intelligence, Data Science, and Software Engineering",
+      "description": "A comprehensive information technology program with focused study and project work in AI, data science, and modern software systems.",
+      "courses": ["Machine Learning and Deep Learning", "Data Structures and Algorithms", "Database Management Systems", "Software Engineering Principles", "Computer Vision and Natural Language Processing", "Statistical Analysis and Data Mining"],
+      "highlights": "Strong performance in AI-related courses, active participation in university technology competitions, and a research focus on healthcare AI applications."
+    }
+  ],
+  "community": [
+    { "name": "PEC Generative AI Cohort 3", "role": "Trainer & Judge", "description": "Trained 2,000+ engineering professionals and judged 65 teams in a 48-hour hackathon during a 6-week program sponsored by the Pakistan Engineering Council.", "url": null },
+    { "name": "WebMind Innovation Hackathon", "role": "Judge, Organizer & Host", "description": "Led operations for a national AI innovation hackathon, mentored teams, and evaluated solutions across multiple tracks.", "url": "https://webmind-innovation-hackathon.devpost.com/" },
+    { "name": "iCodeGuru", "role": "Technical Trainer & Moderator", "description": "Moderated a 6-week DSA bootcamp for 50+ students, led a 4-week Python course for 30+ beginners, and delivered an intensive Generative AI workshop.", "url": null },
+    { "name": "DataSeqo Webinar Series", "role": "Technical Speaker", "description": "Delivered four sessions on starting with Kaggle and progressing toward Grandmaster status for 200+ data-science enthusiasts.", "url": null },
+    { "name": "Topmate Mentorship", "role": "Top 0.1% Mentor", "description": "Conducted 70+ one-to-one sessions and 500+ mentorship hours on Kaggle, AI career growth, hackathon strategy, and technical interview preparation, with a reported 95% success rate.", "url": "https://topmate.io/ibrahim_qasmi" },
+    { "name": "DataKind - Financial Inclusion DataKit Event", "role": "Data Science Volunteer", "dates": "March–April 2025", "description": "Contributed to economic opportunity analysis using applied data science methods.", "url": null },
+    { "name": "UET Lahore", "role": "Guest Speaker", "description": "Delivered a session on latest technology trends in 2025 with focus on GenAI and AI agents.", "url": null }
+  ],
+  "skills": [
+    { "category": "Languages", "items": ["Python", "JavaScript", "TypeScript", "SQL", "R", "Java", "C++"] },
+    { "category": "Libraries", "items": ["TensorFlow", "PyTorch", "Scikit-learn", "Pandas", "NumPy", "OpenCV", "Hugging Face"] },
+    { "category": "Frameworks", "items": ["React", "Next.js", "FastAPI", "Django", "Flask", "Streamlit", "Gradio"] },
+    { "category": "Machine Learning & AI", "items": ["Deep Learning", "Computer Vision", "NLP", "MLOps", "Time Series", "Reinforcement Learning"] },
+    { "category": "Data Visualization", "items": ["Matplotlib", "Seaborn", "Plotly", "Tableau", "Power BI", "D3.js"] },
+    { "category": "Platforms & Tools", "items": ["Docker", "Git", "AWS", "GCP", "Jupyter", "VS Code", "Linux"] }
+  ],
+  "sourceNotes": [
+    "Content transcribed from the nine English HTML pages in academic.website on 2026-09-08; outbound links are preserved but have not been independently checked here.",
+    "The three Grandmaster categories are Notebooks, Discussions and Datasets. The source does not specify the category or date for the historical #1 global rank.",
+    "The source headline says 7x Hackathon Winner; the biography describes seven international wins and finalist placements. Use selected results instead of treating all seven as outright wins.",
+    "PeriodCare is marked 1st Place in projects.html and 2nd Place in hackathons.html. Its award is omitted pending clarification.",
+    "Pulse & Prism is marked Top 5 in projects.html; the corresponding Aria & Allegro event says Top 6 in hackathons.html. Only Finalist is used.",
+    "Brain-to-Text is labelled Top 15% in the source but 70/450 is approximately 15.6%; the data preserves the exact placement instead.",
+    "The two 2026 papers are preprints. Carbon-footprint work is described as accepted in 2025 without a DOI or paper link, and is not classified as published.",
+    "Most technical-writing links lead to the Medium profile rather than individual articles. The first Kaggle result links to the competitions profile rather than a specific result.",
+    "The public contact email was recovered from the owner's saved original portfolio export and is used by the website's contact links.",
+    "Education still says In Progress for 2022–2026; preserve that status until the owner confirms graduation.",
+    "Topmate percentile, mentorship totals, project totals and youngest/first-ever claims are supplied by the existing website and not independently substantiated by this inventory."
+  ]
+}
