@@ -7,6 +7,7 @@ const output = path.join(root, 'dist');
 // An explicit public-file list keeps project notes, credentials and tooling out of deployments.
 const files = [
   'index.html', 'archive.html', 'styles.css', 'app.js', 'theme.js', 'data.json',
+  'robots.txt', 'sitemap.xml',
   'assets/favicon.png', 'assets/portrait-neutral.png', 'assets/My_CV.pdf',
   'assets/instrument-serif.ttf', 'assets/instrument-serif-italic.ttf',
   'assets/manrope-regular.ttf', 'assets/manrope-semibold.ttf',
