@@ -7,7 +7,7 @@
     "portrait": "assets/portrait-neutral.png",
     "cv": "assets/My_CV.pdf",
     "bio": "I am Muhammad Ibrahim Qasmi, a Data Scientist and AI Engineer focused on building practical machine learning systems. At 19, I became Pakistan's youngest and first-ever 3x Kaggle Grandmaster across Notebooks, Discussions, and Datasets, reaching the #1 global rank. I work across the full AI stack, from classical machine learning and deep learning to computer vision, RAG systems, LLM applications, and agentic AI. I am currently a full-time Data Scientist at BluWhale, a US-based startup, and have built 100+ AI projects across healthcare, education, legal technology, space exploration, and data products. I have competed in 50+ hackathons, earned seven international wins and finalist placements, and mentor aspiring data scientists through Topmate, workshops, webinars, and community programs.",
-    "researchInterests": ["Explainable healthcare AI", "Biomedical image forensics", "Model interpretability", "Agricultural prediction", "Applied machine learning"],
+    "researchInterests": ["Medical image AI", "Deep learning", "Large language models", "Explainable AI", "Model adaptation and reliability"],
     "stats": [
       { "value": "3×", "label": "Kaggle Grandmaster", "detail": "Notebooks, Discussions & Datasets" },
       { "value": "100+", "label": "AI projects" },
@@ -28,6 +28,66 @@
   "publications": {
     "preprints": [
       {
+        "id": "lora-merging",
+        "title": "Genuine Transfer or Regularization? A Controlled Study of LoRA Merging Across Rank and Method on Llama-3.1-8B",
+        "authors": "Muhammad Ibrahim Qasmi",
+        "venue": "SSRN",
+        "date": "August 29, 2026",
+        "year": "2026",
+        "status": "Preprint",
+        "description": "A controlled comparison of seven LoRA merging methods across three adapter ranks and five tasks. Random-target controls help distinguish genuine transfer from regularization, while joint multitask training provides a reference for what merging does and does not recover.",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7355022",
+        "tags": ["Large language models", "LoRA merging", "Transfer learning"]
+      },
+      {
+        "id": "hyperparameter-transfer",
+        "title": "Cross-dataset Prediction of Hyperparameter Performance A Leave-One-Dataset-Out Study on OpenML-CC18",
+        "authors": "Tayyab Sajjad, Muhammad Ibrahim Qasmi, Zulqarnain Ali, Hassan Mehmood",
+        "venue": "SSRN",
+        "date": "August 28, 2026",
+        "year": "2026",
+        "status": "Preprint",
+        "description": "Investigates whether dataset descriptors can predict hyperparameter performance before evaluating configurations on a new dataset. The study uses 17,596 evaluations across 72 OpenML-CC18 datasets, with leave-one-dataset-out validation and an offline warm-start experiment.",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7358802",
+        "tags": ["Meta-learning", "Hyperparameter optimization", "AutoML"]
+      },
+      {
+        "id": "lora-forgetting",
+        "title": "LoRA Rank as a Plasticity-Stability Lever: A Systematic Study of Catastrophic Forgetting in Sequential Fine-Tuning of Llama-3.1-8B",
+        "authors": "Muhammad Ibrahim Qasmi",
+        "venue": "SSRN",
+        "date": "August 26, 2026",
+        "year": "2026",
+        "status": "Preprint",
+        "description": "Studies how LoRA rank affects learning new tasks while retaining earlier capabilities in Llama-3.1-8B. Controlled experiments across reasoning, code, medical question answering, translation, and summarization compare sequential adaptation, experience replay, and other baselines.",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7343678",
+        "tags": ["Large language models", "Continual learning", "Catastrophic forgetting"]
+      },
+      {
+        "id": "ecg-robustness",
+        "title": "How Robust Are ECG Image Digitizers to Image Damage? A Per-Type, Per-Method Study",
+        "authors": "Muhammad Ibrahim Qasmi, Zulqarnain Ali",
+        "venue": "Engineering Archive",
+        "date": "August 21, 2026",
+        "year": "2026",
+        "status": "Preprint",
+        "description": "Benchmarks ECG image-to-signal reconstruction across nine types of image damage. Comparing classical and neural pipelines separately for each damage type reveals failures that an overall average can hide, with a focus on robustness in low-resource healthcare settings.",
+        "url": "https://engrxiv.org/preprint/view/8013",
+        "tags": ["Medical image AI", "ECG digitization", "Robustness"]
+      },
+      {
+        "id": "pediatric-gait",
+        "title": "Patient-Level Biomechanical Pose Encoding and Temporal Gait Modeling for Pediatric EVGS Assessment",
+        "authors": "Muhammad Ibrahim Qasmi",
+        "venue": "Engineering Archive",
+        "date": "August 17, 2026",
+        "year": "2026",
+        "status": "Preprint",
+        "description": "A two-stage approach to pediatric gait assessment from multi-view pose sequences, developed for the CVPR 2026 Children Gait Challenge. A temporal model predicts gait subtypes, while patient-level biomechanical features support prediction of bilateral Edinburgh Visual Gait Score labels.",
+        "url": "https://engrxiv.org/preprint/view/7975",
+        "tags": ["Healthcare AI", "Pose estimation", "Temporal modeling"]
+      },
+      {
         "id": "retinopathy",
         "title": "A Clinically-Aligned Multi-Family Explainable AI Framework for Diabetic Retinopathy Detection on Fundus Images",
         "authors": "Muhammad Ibrahim Qasmi, Aqib Rehman Pirzada, Saira Akram Mughal",
@@ -44,7 +104,7 @@
         "title": "Exploiting Frozen Self-Supervised Features for Copy-Move Forgery Localisation in Biomedical Research Images",
         "authors": "Muhammad Ibrahim Qasmi",
         "venue": "Preprints.org",
-        "date": "May 2026",
+        "date": "May 5, 2026",
         "year": "2026",
         "status": "Preprint",
         "description": "A self-supervised feature-based method for detecting and localising copy-move forgery in biomedical research images, addressing research-integrity analysis at scale.",
@@ -53,24 +113,12 @@
       }
     ],
     "published": [],
-    "accepted": [
-      {
-        "id": "carbon",
-        "title": "AI for Industrial Carbon Footprint Reduction",
-        "authors": "Second author",
-        "venue": "ICCAS Dubai",
-        "date": "2025",
-        "year": "2025",
-        "status": "Accepted",
-        "description": "Machine-learning-driven emission forecasting and optimization for sustainability-focused industrial systems.",
-        "url": null,
-        "tags": ["Sustainability", "Forecasting", "Optimization"]
-      }
-    ],
+    "accepted": [],
     "inProgress": [
-      { "title": "Agricultural AI", "description": "Developing advanced prediction models for crop yield and related forecasting tasks." },
-      { "title": "Healthcare imaging and interpretability", "description": "Extending clinically useful explanation methods and image-analysis pipelines." },
-      { "title": "Large-scale model interpretability", "description": "Investigating reliable methods for understanding modern representation-learning systems." }
+      { "title": "Skin-cancer image analysis", "status": "Preparing for journal publication", "description": "Deep-learning research on skin-cancer image analysis and explainability. Manuscript and journal details will be added when ready." },
+      { "title": "Social-media extremism detection", "status": "Journal accepted", "description": "Research extending our social-media extremism detection competition work. Accepted for journal publication; the final title and journal link will follow." },
+      { "title": "Agricultural AI", "status": "Preparing for journal submission", "description": "Prediction models for crop yield and related agricultural forecasting tasks. The manuscript is being prepared for journal submission." },
+      { "title": "LLM token usage and measurement", "status": "Work in progress", "description": "Ongoing work on measuring token usage in large language models. The final research scope, manuscript title, and supporting links will follow." }
     ],
     "writing": [
       { "title": "Deploy Your First Machine Learning Model as a Public API", "date": "Jan 25, 2025", "topic": "Python, ML deployment", "url": "https://medium.com/@ibrahim313" },
@@ -286,7 +334,8 @@
     "PeriodCare is marked 1st Place in projects.html and 2nd Place in hackathons.html. Its award is omitted pending clarification.",
     "Pulse & Prism is marked Top 5 in projects.html; the corresponding Aria & Allegro event says Top 6 in hackathons.html. Only Finalist is used.",
     "Brain-to-Text is labelled Top 15% in the source but 70/450 is approximately 15.6%; the data preserves the exact placement instead.",
-    "The two 2026 papers are preprints. Carbon-footprint work is described as accepted in 2025 without a DOI or paper link, and is not classified as published.",
+    "Google Scholar and the linked manuscript records were checked on 2026-09-09. Seven public works are listed as preprints, not peer-reviewed journal publications. Dates use the public posting date, not the date written. The carbon-footprint entry was removed at the owner's request.",
+    "The four research-pipeline topics and statuses were supplied by the owner on 2026-09-09. They are descriptive working topics, not verified formal paper titles. The social-media paper is journal accepted according to the owner; the journal, acceptance date and final citation have not yet been supplied.",
     "Most technical-writing links lead to the Medium profile rather than individual articles. The first Kaggle result links to the competitions profile rather than a specific result.",
     "The public contact email was recovered from the owner's saved original portfolio export and is used by the website's contact links.",
     "Education still says In Progress for 2022–2026; preserve that status until the owner confirms graduation.",
