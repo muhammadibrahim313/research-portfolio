@@ -4,6 +4,13 @@
 
 The updated build is previewed at http://127.0.0.1:4175/ using `npm run preview` (serves `dist/`). The full index is `/archive.html?view=research`. The owner approved pushing and deploying the completed update on 24 October 2026. Production delivery uses the existing GitHub-to-Vercel integration on `main`, with research.ibrahimqasmi.com as the target. The final release result is reported in the task handoff after checking the deployed content. Existing production settings and domains are unchanged by this work.
 
+## Production verification: 24 October 2026
+
+- Content release `2b4c757` was pushed to `main`. GitHub's Vercel check reports success: [deployment result](https://vercel.com/muhammadibrahim313s-projects/research-portfolio/58h673w9huPqg3ca153VTUkB5juS).
+- The live homepage and archive HTML, current data, client scripts/styles and legacy PDF match the tested `dist/` files byte-for-byte. Both pages return HTTP 200.
+- The `/archive.html` redirect resolves to `/archive` while retaining `view` and `q` query parameters. Live browser search for LoRA shows five matching entries and hides empty/error states.
+- Authenticated Vercel project inspection was unavailable to this connector's team scope. Release confirmation uses the successful GitHub Vercel check and direct public-site verification; no claim is made about private runtime logs or monitoring configuration.
+
 ## Checks completed
 
 - `npm run check`, `npm run build`, and `git diff --check` pass.
