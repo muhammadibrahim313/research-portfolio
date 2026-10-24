@@ -19,7 +19,7 @@ The owner-confirmed research subdomain is attached to Production with Valid Conf
 - Output directory: `dist`
 - Install command: empty (no dependencies)
 
-`vercel.json` supplies these build settings and enables clean URLs. `/archive.html` redirects to `/archive`, preserving collection query parameters. The local Python preview can continue using `/archive.html`.
+`vercel.json` supplies these build settings and enables clean URLs. `/archive.html` redirects to `/archive`, preserving collection query parameters. The local preview uses `/archive.html`. Run `npm run preview` to build the profile tokens and serve `dist/` on port 4175; do not serve the source HTML directly.
 
 With Vercel's GitHub integration, each push to `main` produces a new production deployment; branch pushes get previews. No CI token needs to be stored in this repository.
 

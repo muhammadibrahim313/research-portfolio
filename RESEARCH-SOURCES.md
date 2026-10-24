@@ -1,32 +1,70 @@
-# Research refresh
+# Content reconciliation: 23 October 2026
 
-Checked on September 9, 2026 against [Google Scholar](https://scholar.google.com/citations?user=vo4psiEAAAAJ) and the linked manuscript records.
+Maintainer notes only. This file is excluded from the public build.
 
-Scholar listed eight works. The industrial carbon-footprint entry was excluded at the owner's request. The remaining seven are presented as preprints, not peer-reviewed journal publications. Posting dates below are distinct from manuscript writing dates.
+## Basis and boundaries
 
-| Work | Source | Public posting date |
+The owner's October 2026 handoff and latest academic CV are the source for the updated research narrative, bibliographic details, collaboration contributions, manuscript statuses, education, employment and awards. The public Drive CV is a selected two-page NLP-focused version, not the full academic master.
+
+- [Public CV](https://drive.google.com/file/d/1sZ9hLKK1_8LqxUMnbc8G30kxwLQ9KD_M/view?usp=sharing): opened and downloaded successfully. PDF text confirms Muhammad Ibrahim Qasmi, ibrahimqasmi00@gmail.com, CGPA 3.50/4.00 and expected completion September 2027.
+- The legacy `assets/My_CV.pdf` is now byte-for-byte the current public PDF. All primary links use `profile.cv`, not this compatibility copy.
+- Do not upload the full academic master, editorial correspondence or private manuscripts.
+
+## Research record
+
+Seven public preprints remain separate from four manuscripts under review or in revision. The two collaborations are not counted as additional publications. The homepage deliberately leads with LoRA rank, then LoRA merging, rather than sorting only by posting date.
+
+| Record | Public source | October update |
 | --- | --- | --- |
-| LoRA merging across rank and method | [SSRN 7355022](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7355022) | August 29, 2026 |
-| Cross-dataset hyperparameter performance | [SSRN 7358802](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7358802) | August 28, 2026 |
-| LoRA rank and catastrophic forgetting | [SSRN 7343678](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7343678) | August 26, 2026 |
-| ECG digitizer robustness | [Engineering Archive 8013](https://engrxiv.org/preprint/view/8013) | August 21, 2026 |
-| Pediatric EVGS assessment | [Engineering Archive 7975](https://engrxiv.org/preprint/view/7975) | August 17, 2026 |
-| Explainable diabetic retinopathy detection | [Preprints.org 202605.1128, version 2](https://www.preprints.org/manuscript/202605.1128) | May 21, 2026 |
-| Biomedical copy-move forgery localisation | [Preprints.org 202605.0174](https://www.preprints.org/manuscript/202605.0174) | May 5, 2026 |
+| LoRA rank | [SSRN 7343678](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7343678) | Retention/adaptation focus; no unverified numerical performance claim |
+| LoRA merging | [SSRN 7355022](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7355022) | Controlled transfer vs regularization summary |
+| ECG robustness | [engrXiv 8013](https://engrxiv.org/preprint/view/8013) | Per-type, per-method robustness summary |
+| Pediatric EVGS | [engrXiv 7975 v10268](https://engrxiv.org/preprint/view/7975/version/10268) | Exact supplied version retained |
+| Retinopathy | [Preprints.org 202605.1128](https://www.preprints.org/manuscript/202605.1128) | Version 2, May 2026; old accuracy/AUC removed |
+| Biomedical forgery | [Preprints.org 202605.0174](https://www.preprints.org/manuscript/202605.0174) | Frozen self-supervised feature summary |
+| Hyperparameter transfer | [SSRN 7358802](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7358802) | Subtitle colon restored; T. Sajjad first and supplied author abbreviations preserved |
 
-The first five entries were newly added. Author names and their order follow the source records. Titles are transcribed as listed, including the unpunctuated subtitle in the cross-dataset paper. Summaries are short paraphrases of the abstracts; they do not imply clinical validation or deployment readiness.
+Current manuscript statuses are supplied by the owner, not independently verified through private editorial systems:
+- ABCDE-guided skin lesion modeling: major revision at Information.
+- Wearable sensor fusion: under review; no journal supplied.
+- County-level crop yield: in revision; no journal supplied.
+- DATE extremism detection: under review, replacing the old acceptance wording.
 
-## Owner-provided research pipeline
+No private manuscript links or imaginary public paper buttons are exposed. The older vague token-measurement topic is represented by CPM-Bench software, not a duplicate manuscript. The carbon-footprint entry stays excluded.
 
-The owner requested four provisional entries while final details are pending:
+## Public resource checks
 
-- Skin-cancer image analysis: preparing for journal publication.
-- Social-media extremism detection: accepted for journal publication, as reported by the owner.
-- Agricultural AI: manuscript being prepared for journal submission.
-- LLM token usage and measurement: work in progress; precise scope still to be supplied.
+Retrieved and read:
+- [CPM-Bench](https://github.com/muhammadibrahim313/cpm-bench): 3,000 pairs, 40 tasks, 20 target languages, NLLB and LaBSE. Its README says a preprint link will follow manuscript finalization; no journal status is inferred.
+- [Neural Hydrology Explorer](https://github.com/muhammadibrahim313/neural-hydrology-explorer): six CAMELS-US basins, LSTM/Transformer comparison, chronological splits, NSE/KGE, Streamlit explorer and peak-flow limitations. Not described as a production forecasting service or a state-of-the-art claim.
+- [AkkadNMT-75K](https://zenodo.org/records/22170624): 75,562 aligned rows. The record explicitly notes incomplete row-level provenance and the need to verify source licensing before redistribution. These limitations are retained.
 
-These are descriptive topics, not invented formal paper titles. No journal name, DOI, acceptance date, or publication link has been invented. Replace the provisional records in `publications.inProgress` when the owner supplies the final citations. Move a record into `accepted` or `published` only with the corresponding bibliographic details and status.
+Destination checks:
+- engrXiv and Preprints.org links returned HTTP 200. engrXiv DOI redirects resolved to their versioned records.
+- SSRN pages and DOI destinations returned HTTP 403 to the automated request. Preserve the supplied links; not independently verified in this pass, not declared broken.
+- Kaggle certificate/write-up requests returned HTML with challenge-related content; the profile request returned 404 with challenge content. This does not independently verify credentials or prove the profile is missing. Keep the owner's supplied URLs and account spelling.
+- Topmate, BTAJI Crew and the Solafune discussion returned HTTP 200. HTTP reachability alone is not independent credential verification.
+- Existing application repositories, demos and article links were retained. Their full histories and runtime availability were not exhaustively audited.
 
-## Other profile information
+## Deliberate factual decisions
 
-The existing [main portfolio](https://ibrahimqasmi.com/) and [academic portfolio](https://academic.ibrahimqasmi.com/) provide the degree, employment, Kaggle and hackathon background. This refresh makes selected hackathons and the age-19 Grandmaster milestone easier to find; it does not independently certify every historical award. Known ambiguous placements remain omitted, as documented in `data.json`.
+- Education is 2022–present, expected September 2027, GPA 3.50/4.00. The old 2022–2026 batch is not presented as completed graduation. Unsupported formal AI/ML/NLP coursework was removed.
+- Blue Whale Studios is the employer spelling in the current CV and owner handoff. The old site said BluWhale. No employer URL, exact start month or employment type is guessed; the identity/spelling difference remains for owner confirmation.
+- Eminent Enterprise Pakistan is restored per the latest request, superseding an earlier removal.
+- Grandmaster categories are Notebooks, Datasets and Discussions, not Competitions.
+- Removed age-19, youngest/first-ever and historical #1 claims because no dated supporting evidence was supplied.
+- Removed unsupported project/hackathon totals, old precise Kaggle ranks (including the disputed CSIRO rank), Advent of Code global rank, Meta Round 1 and mentoring success rate.
+- Old loan-payback, road-risk and brain-to-text placements were not reconfirmed in the handoff. They are not republished as verified results. The prior commit retains those historical records for a future evidence-backed update.
+- Solafune discussion award and team bronze/51st are distinct outcomes, not a first-place or solo prize.
+- Social Media Extremism is first place/US$100, not a gold medal.
+- Deep Past links to the competition only; no certificate is fabricated.
+- Kaggriculture retains the expressly confirmed qasminumber certificate account.
+- Cursor × Replit and Women's Health placements are event-specific; no contradictory generic award is attached to the shared PeriodCare project.
+- GPT-5 recognition is Most Liked Post, not overall winner.
+- Code in Place X is selection only, not completed teaching or university employment.
+- PEC describes a cohort serving 2,000+ and 330+ submissions, not personally teaching every individual or 65 teams.
+- Medium profile URLs are explicitly labeled Medium profile. The legitimate Devpost username oppoibrahim23 is preserved.
+
+## Maintenance
+
+Edit `data.json`, then run `npm run build`. Shared renderers in `content.js` feed both pages. HTML profile tokens resolve at build time, including no-JavaScript and load-error links. No source notes or internal CV paths are published.

@@ -11,22 +11,22 @@ Live website: [research.ibrahimqasmi.com](https://research.ibrahimqasmi.com/).
 From this folder:
 
 ```sh
-python3 -m http.server 4175 --bind 127.0.0.1
+npm run preview
 ```
 
 Open http://127.0.0.1:4175/ . The full collection is at `/archive.html`.
 
-No package installation or build is required for local preview. HTML, CSS, and native JavaScript keep the site small and portable. Fonts, portrait, and CV are served locally. Font licenses are in `assets/`.
+No package installation is needed. The preview command builds the static files and serves `dist/` on port 4175. Node.js 22+ and Python 3 are required. After an edit, run `npm run build` and reload the preview. Do not serve the source HTML directly: its profile tokens are resolved during the build. Fonts and portrait stay local. Every primary CV action opens the shared public Drive PDF; `assets/My_CV.pdf` is a current copy retained only for old bookmarks. Font licenses are in `assets/`.
 
 For production, run `npm run build` with Node.js 22 or newer. It checks JavaScript, JSON and local references, then copies only public files into `dist/`. See [deployment instructions](DEPLOYMENT.md).
 
 ## Content
 
-`data.json` contains the English portfolio content. The home page curates this material; the full profile includes 24 projects, 7 public preprints, 4 ongoing or forthcoming research topics, 21 competition/hackathon entries, education, professional background, skills, and community roles. Six directly linked collections make the complete profile accessible from the introduction and header. Edit the JSON to maintain the collection. The landing page's introduction and selected overview text are in `index.html`.
+`data.json` is the content source for both pages. Its `profile` record owns the email, CV URL, introductory copy, metadata and primary social links. The build resolves `{{profile.field}}` tokens in the HTML, including error/noscript destinations. Never maintain a separate CV URL in page markup.
 
-The public email comes from the saved original portfolio export at `REALTED FILES/IBRAHIM/ibrahimqasmi.com.2026-02-03T17_06_27.225Z.md`.
+`content.js` supplies shared renderers and the six archive collections. `app.js` handles navigation, theme, search and disclosures. Archive counts are computed from filtered records. The homepage selects paper/project IDs through `data.home`; the archive keeps the complete record.
 
-`sourceNotes` documents inherited ambiguities and does not appear in the UI. See [research sources](RESEARCH-SOURCES.md) for the September 2026 Scholar refresh and the provisional research statuses supplied by the owner. Public preprints remain distinct from journal publications. Ambiguous project placement labels are omitted. Degree status remains in progress. Statistics come from the existing portfolio, not a new independent audit.
+Preprints and manuscripts have separate `type` and editorial `status` fields. Collaborations are a separate collection, not employment or extra publications. Research software and datasets precede the retained application projects. See [research sources](RESEARCH-SOURCES.md) for the October 2026 CV reconciliation, source checks and unresolved evidence. These maintainer notes are not included in deployments.
 
 ## Design
 

@@ -2,132 +2,365 @@
   "profile": {
     "name": "Muhammad Ibrahim Qasmi",
     "shortName": "Ibrahim Qasmi",
-    "role": "Data Scientist & AI Engineer",
+    "role": "Undergraduate Researcher · AI Engineer",
     "location": "Sahiwal, Pakistan",
     "portrait": "assets/portrait-neutral.png",
-    "cv": "assets/My_CV.pdf",
-    "bio": "I am Muhammad Ibrahim Qasmi, a Data Scientist and AI Engineer focused on building practical machine learning systems. At 19, I became Pakistan's youngest and first-ever 3x Kaggle Grandmaster across Notebooks, Discussions, and Datasets, reaching the #1 global rank. I work across the full AI stack, from classical machine learning and deep learning to computer vision, RAG systems, LLM applications, and agentic AI. I am currently a full-time Data Scientist at BluWhale, a US-based startup, and have built 100+ AI projects across healthcare, education, legal technology, space exploration, and data products. I have competed in 50+ hackathons, earned seven international wins and finalist placements, and mentor aspiring data scientists through Topmate, workshops, webinars, and community programs.",
-    "researchInterests": ["Medical image AI", "Deep learning", "Large language models", "Explainable AI", "Model adaptation and reliability"],
-    "stats": [
-      { "value": "3×", "label": "Kaggle Grandmaster", "detail": "Notebooks, Discussions & Datasets" },
-      { "value": "100+", "label": "AI projects" },
-      { "value": "50+", "label": "Hackathons" },
-      { "value": "500+", "label": "Mentorship hours" }
+    "email": "ibrahimqasmi00@gmail.com",
+    "institutionalEmail": "ibrahimqasmi@gpgcs.edu.pk",
+    "cv": "https://drive.google.com/file/d/1sZ9hLKK1_8LqxUMnbc8G30kxwLQ9KD_M/view?usp=sharing",
+    "cvFilename": "Ibrahim's CV.pdf",
+    "site": "https://research.ibrahimqasmi.com/",
+    "mainSite": "https://ibrahimqasmi.com/",
+    "scholar": "https://scholar.google.com/citations?user=vo4psiEAAAAJ",
+    "github": "https://github.com/muhammadibrahim313",
+    "linkedin": "https://www.linkedin.com/in/ibrahimqasmi313/",
+    "orcid": "https://orcid.org/0009-0006-5392-0873",
+    "kaggle": "https://www.kaggle.com/ibrahimqasimi",
+    "btaji": "https://btaji-crew.ibrahimqasmi.com/",
+    "title": "Muhammad Ibrahim Qasmi | LLM Adaptation & Reliable ML",
+    "description": "Research by Muhammad Ibrahim Qasmi on efficient language-model adaptation, knowledge retention, multilingual evaluation and reliable healthcare AI.",
+    "researchLine": "Efficient adaptation. Reliable evaluation.",
+    "introduction": "I study how language and vision-language models adapt, what they retain, and where they fail. My work spans LoRA adaptation and merging, multilingual evaluation, and interpretable machine learning for healthcare.",
+    "availability": "Open to research collaborations · Exploring Fall 2027 PhD opportunities",
+    "bio": "I am Muhammad Ibrahim Qasmi, a BS Information Technology student from Sahiwal, Pakistan. My current research focuses on efficient language-model adaptation, knowledge retention and reliable evaluation. I combine independent experimental work with faculty collaborations in explainable healthcare AI and the study of generative AI on online knowledge platforms. Alongside research, I build practical AI systems and support other learners through teaching, mentoring and BTAJI Crew.",
+    "contact": "I welcome conversations about language-model adaptation, reliable evaluation, multilingual NLP and healthcare AI. I am also exploring PhD opportunities for Fall 2027.",
+    "researchInterests": [
+      "Efficient language-model adaptation, LoRA rank and adapter merging",
+      "Catastrophic forgetting, knowledge retention and controlled evaluation",
+      "Low-resource NLP and multilingual measurement",
+      "Interpretable and robust machine learning for healthcare",
+      "Generative AI and knowledge production on online platforms"
     ]
   },
   "socials": [
-    { "name": "LinkedIn", "url": "https://www.linkedin.com/in/ibrahimqasmi313/", "icon": "linkedin" },
-    { "name": "GitHub", "url": "https://github.com/muhammadibrahim313", "icon": "github" },
-    { "name": "Kaggle", "url": "https://www.kaggle.com/ibrahimqasimi", "icon": "kaggle" },
-    { "name": "Google Scholar", "url": "https://scholar.google.com/citations?user=vo4psiEAAAAJ", "icon": "scholar" },
-    { "name": "Medium", "url": "https://medium.com/@ibrahim313", "icon": "medium" },
-    { "name": "Devpost", "url": "https://devpost.com/oppoibrahim23", "icon": "devpost" },
-    { "name": "LabLab", "url": "https://lablab.ai/u/@qasmi92", "icon": "lablab" },
-    { "name": "Topmate", "url": "https://topmate.io/ibrahim_qasmi", "icon": "topmate" }
+    {
+      "name": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=vo4psiEAAAAJ"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/muhammadibrahim313"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/ibrahimqasmi313/"
+    },
+    {
+      "name": "ORCID",
+      "url": "https://orcid.org/0009-0006-5392-0873"
+    },
+    {
+      "name": "Kaggle",
+      "url": "https://www.kaggle.com/ibrahimqasimi"
+    },
+    {
+      "name": "BTAJI Crew",
+      "url": "https://btaji-crew.ibrahimqasmi.com/"
+    },
+    {
+      "name": "Main portfolio",
+      "url": "https://ibrahimqasmi.com/"
+    },
+    {
+      "name": "Medium",
+      "url": "https://medium.com/@ibrahim313",
+      "icon": "medium"
+    },
+    {
+      "name": "Devpost",
+      "url": "https://devpost.com/oppoibrahim23",
+      "icon": "devpost"
+    },
+    {
+      "name": "LabLab",
+      "url": "https://lablab.ai/u/@qasmi92",
+      "icon": "lablab"
+    },
+    {
+      "name": "Topmate",
+      "url": "https://topmate.io/ibrahim_qasmi",
+      "icon": "topmate"
+    }
   ],
   "publications": {
     "preprints": [
       {
-        "id": "lora-merging",
-        "title": "Genuine Transfer or Regularization? A Controlled Study of LoRA Merging Across Rank and Method on Llama-3.1-8B",
-        "authors": "Muhammad Ibrahim Qasmi",
-        "venue": "SSRN",
-        "date": "August 29, 2026",
-        "year": "2026",
-        "status": "Preprint",
-        "description": "A controlled comparison of seven LoRA merging methods across three adapter ranks and five tasks. Random-target controls help distinguish genuine transfer from regularization, while joint multitask training provides a reference for what merging does and does not recover.",
-        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7355022",
-        "tags": ["Large language models", "LoRA merging", "Transfer learning"]
-      },
-      {
-        "id": "hyperparameter-transfer",
-        "title": "Cross-dataset Prediction of Hyperparameter Performance A Leave-One-Dataset-Out Study on OpenML-CC18",
-        "authors": "Tayyab Sajjad, Muhammad Ibrahim Qasmi, Zulqarnain Ali, Hassan Mehmood",
-        "venue": "SSRN",
-        "date": "August 28, 2026",
-        "year": "2026",
-        "status": "Preprint",
-        "description": "Investigates whether dataset descriptors can predict hyperparameter performance before evaluating configurations on a new dataset. The study uses 17,596 evaluations across 72 OpenML-CC18 datasets, with leave-one-dataset-out validation and an offline warm-start experiment.",
-        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7358802",
-        "tags": ["Meta-learning", "Hyperparameter optimization", "AutoML"]
-      },
-      {
         "id": "lora-forgetting",
-        "title": "LoRA Rank as a Plasticity-Stability Lever: A Systematic Study of Catastrophic Forgetting in Sequential Fine-Tuning of Llama-3.1-8B",
+        "title": "LoRA Rank as a Plasticity-Stability Lever: A Systematic Study of Catastrophic Forgetting in Sequential Fine-Tuning of Llama-3.1-8B.",
         "authors": "Muhammad Ibrahim Qasmi",
-        "venue": "SSRN",
-        "date": "August 26, 2026",
         "year": "2026",
-        "status": "Preprint",
-        "description": "Studies how LoRA rank affects learning new tasks while retaining earlier capabilities in Llama-3.1-8B. Controlled experiments across reasoning, code, medical question answering, translation, and summarization compare sequential adaptation, experience replay, and other baselines.",
-        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7343678",
-        "tags": ["Large language models", "Continual learning", "Catastrophic forgetting"]
+        "type": "Preprint",
+        "status": "Not peer reviewed",
+        "venue": "SSRN",
+        "date": "August 2026",
+        "summary": "Studies how LoRA rank changes the trade-off between learning new tasks and retaining earlier capabilities during sequential fine-tuning.",
+        "tags": [
+          "LLM adaptation",
+          "LoRA",
+          "Catastrophic forgetting",
+          "Evaluation"
+        ],
+        "links": [
+          {
+            "label": "Read preprint",
+            "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7343678"
+          },
+          {
+            "label": "DOI",
+            "url": "https://doi.org/10.2139/ssrn.7343678"
+          }
+        ]
+      },
+      {
+        "id": "lora-merging",
+        "title": "Genuine Transfer or Regularization? A Controlled Study of LoRA Merging Across Rank and Method on Llama-3.1-8B.",
+        "authors": "Muhammad Ibrahim Qasmi",
+        "year": "2026",
+        "type": "Preprint",
+        "status": "Not peer reviewed",
+        "venue": "SSRN",
+        "date": "August 2026",
+        "summary": "Uses controlled comparisons to distinguish genuine transfer from regularization when merging LoRA adapters across ranks and methods.",
+        "tags": [
+          "LLM adaptation",
+          "Adapter merging",
+          "Controlled evaluation"
+        ],
+        "links": [
+          {
+            "label": "Read preprint",
+            "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7355022"
+          },
+          {
+            "label": "DOI",
+            "url": "https://doi.org/10.2139/ssrn.7355022"
+          }
+        ]
       },
       {
         "id": "ecg-robustness",
-        "title": "How Robust Are ECG Image Digitizers to Image Damage? A Per-Type, Per-Method Study",
-        "authors": "Muhammad Ibrahim Qasmi, Zulqarnain Ali",
-        "venue": "Engineering Archive",
-        "date": "August 21, 2026",
+        "title": "How Robust Are ECG Image Digitizers to Image Damage? A Per-Type, Per-Method Study.",
+        "authors": "Muhammad Ibrahim Qasmi; Zulqarnain Ali",
         "year": "2026",
-        "status": "Preprint",
-        "description": "Benchmarks ECG image-to-signal reconstruction across nine types of image damage. Comparing classical and neural pipelines separately for each damage type reveals failures that an overall average can hide, with a focus on robustness in low-resource healthcare settings.",
-        "url": "https://engrxiv.org/preprint/view/8013",
-        "tags": ["Medical image AI", "ECG digitization", "Robustness"]
+        "type": "Preprint",
+        "status": "Not peer reviewed",
+        "venue": "engrXiv",
+        "date": "August 2026",
+        "summary": "Examines ECG digitization under different forms of image damage. Per-type, per-method evaluation exposes failure modes that aggregate scores can hide.",
+        "tags": [
+          "Medical imaging",
+          "ECG digitization",
+          "Robustness"
+        ],
+        "links": [
+          {
+            "label": "Read preprint",
+            "url": "https://engrxiv.org/preprint/view/8013"
+          },
+          {
+            "label": "DOI",
+            "url": "https://doi.org/10.31224/8013"
+          }
+        ]
       },
       {
         "id": "pediatric-gait",
-        "title": "Patient-Level Biomechanical Pose Encoding and Temporal Gait Modeling for Pediatric EVGS Assessment",
+        "title": "Patient-Level Biomechanical Pose Encoding and Temporal Gait Modeling for Pediatric EVGS Assessment.",
         "authors": "Muhammad Ibrahim Qasmi",
-        "venue": "Engineering Archive",
-        "date": "August 17, 2026",
         "year": "2026",
-        "status": "Preprint",
-        "description": "A two-stage approach to pediatric gait assessment from multi-view pose sequences, developed for the CVPR 2026 Children Gait Challenge. A temporal model predicts gait subtypes, while patient-level biomechanical features support prediction of bilateral Edinburgh Visual Gait Score labels.",
-        "url": "https://engrxiv.org/preprint/view/7975",
-        "tags": ["Healthcare AI", "Pose estimation", "Temporal modeling"]
+        "type": "Preprint",
+        "status": "Not peer reviewed",
+        "venue": "engrXiv",
+        "date": "August 2026",
+        "summary": "Combines patient-level biomechanical pose encoding with temporal gait modeling for pediatric Edinburgh Visual Gait Score assessment.",
+        "tags": [
+          "Healthcare AI",
+          "Pose encoding",
+          "Temporal modeling"
+        ],
+        "links": [
+          {
+            "label": "Read preprint",
+            "url": "https://engrxiv.org/preprint/view/7975/version/10268"
+          },
+          {
+            "label": "DOI",
+            "url": "https://doi.org/10.31224/7975"
+          }
+        ]
       },
       {
         "id": "retinopathy",
-        "title": "A Clinically-Aligned Multi-Family Explainable AI Framework for Diabetic Retinopathy Detection on Fundus Images",
-        "authors": "Muhammad Ibrahim Qasmi, Aqib Rehman Pirzada, Saira Akram Mughal",
-        "venue": "Preprints.org",
-        "date": "May 21, 2026",
+        "title": "A Clinically-Aligned Multi-Family Explainable AI Framework for Diabetic Retinopathy Detection on Fundus Images.",
+        "authors": "Muhammad Ibrahim Qasmi; A. R. Pirzada; S. A. Mughal",
         "year": "2026",
-        "status": "Preprint",
-        "description": "A DenseNet121 binary classifier trained on 3,662 APTOS 2019 retinal fundus images, achieving 95.45% test accuracy and 0.9881 AUC-ROC. The study benchmarks Occlusion Sensitivity, LIME, RISE, Integrated Gradients, Grad-CAM++, and Score-CAM for clinically meaningful explanations.",
-        "url": "https://www.preprints.org/manuscript/202605.1128",
-        "tags": ["Healthcare AI", "Explainability", "Computer vision"]
+        "type": "Preprint",
+        "status": "Not peer reviewed",
+        "venue": "Preprints.org",
+        "date": "May 2026 · Version 2",
+        "summary": "Compares families of explanation methods for diabetic retinopathy detection on retinal fundus images, with a focus on clinically meaningful interpretation.",
+        "tags": [
+          "Healthcare AI",
+          "Explainability",
+          "Computer vision"
+        ],
+        "links": [
+          {
+            "label": "Read preprint",
+            "url": "https://www.preprints.org/manuscript/202605.1128"
+          }
+        ]
       },
       {
         "id": "forgery",
-        "title": "Exploiting Frozen Self-Supervised Features for Copy-Move Forgery Localisation in Biomedical Research Images",
+        "title": "Exploiting Frozen Self-Supervised Features for Copy-Move Forgery Localisation in Biomedical Research Images.",
         "authors": "Muhammad Ibrahim Qasmi",
-        "venue": "Preprints.org",
-        "date": "May 5, 2026",
         "year": "2026",
-        "status": "Preprint",
-        "description": "A self-supervised feature-based method for detecting and localising copy-move forgery in biomedical research images, addressing research-integrity analysis at scale.",
-        "url": "https://www.preprints.org/manuscript/202605.0174",
-        "tags": ["Research integrity", "Self-supervised learning", "Image forensics"]
+        "type": "Preprint",
+        "status": "Not peer reviewed",
+        "venue": "Preprints.org",
+        "date": "May 2026",
+        "summary": "Uses frozen self-supervised features to localise copy-move manipulation in biomedical research images, supporting research-integrity analysis.",
+        "tags": [
+          "Research integrity",
+          "Self-supervised learning",
+          "Image forensics"
+        ],
+        "links": [
+          {
+            "label": "Read preprint",
+            "url": "https://www.preprints.org/manuscript/202605.0174"
+          }
+        ]
+      },
+      {
+        "id": "hyperparameter-transfer",
+        "title": "Cross-dataset Prediction of Hyperparameter Performance: A Leave-One-Dataset-Out Study on OpenML-CC18.",
+        "authors": "T. Sajjad; Muhammad Ibrahim Qasmi; Z. Ali; H. Mehmood",
+        "year": "2026",
+        "type": "Preprint",
+        "status": "Not peer reviewed",
+        "venue": "SSRN",
+        "date": "August 2026",
+        "summary": "Studies prediction of hyperparameter performance on unseen datasets using leave-one-dataset-out evaluation on OpenML-CC18.",
+        "tags": [
+          "Meta-learning",
+          "Hyperparameter optimization",
+          "Evaluation"
+        ],
+        "links": [
+          {
+            "label": "Read preprint",
+            "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7358802"
+          },
+          {
+            "label": "DOI",
+            "url": "https://doi.org/10.2139/ssrn.7358802"
+          }
+        ]
       }
     ],
-    "published": [],
-    "accepted": [],
-    "inProgress": [
-      { "title": "Skin-cancer image analysis", "status": "Preparing for journal publication", "description": "Deep-learning research on skin-cancer image analysis and explainability. Manuscript and journal details will be added when ready." },
-      { "title": "Social-media extremism detection", "status": "Journal accepted", "description": "Research extending our social-media extremism detection competition work. Accepted for journal publication; the final title and journal link will follow." },
-      { "title": "Agricultural AI", "status": "Preparing for journal submission", "description": "Prediction models for crop yield and related agricultural forecasting tasks. The manuscript is being prepared for journal submission." },
-      { "title": "LLM token usage and measurement", "status": "Work in progress", "description": "Ongoing work on measuring token usage in large language models. The final research scope, manuscript title, and supporting links will follow." }
+    "manuscripts": [
+      {
+        "id": "abcde-skin-lesion",
+        "title": "ABCDE-Guided Vision-Language Modeling for Explainable Skin Lesion Classification in AI-Driven Decision Support.",
+        "authors": "Muhammad Ibrahim Qasmi; Tayyab Sajjad; Abdullah Wahbeh; Omar El-Gayar",
+        "year": "2026",
+        "type": "Manuscript",
+        "status": "Major revision at Information",
+        "summary": "MedGemma-4B adaptation with clinical metadata and ABCDE-based prompting for explainable skin-lesion classification.",
+        "tags": [
+          "Vision-language models",
+          "LoRA",
+          "Healthcare AI"
+        ],
+        "links": []
+      },
+      {
+        "id": "wearable-sensor-fusion",
+        "title": "Phase-Aware Hierarchical Sensor Fusion with Structured Inference for Body-Focused Repetitive Behavior Detection from Wrist-Worn Multi-Modal Wearables.",
+        "authors": "Muhammad Ibrahim Qasmi; Zulqarnain Ali",
+        "year": "2026",
+        "type": "Manuscript",
+        "status": "Under review",
+        "summary": "Phase-conditioned fusion of inertial, thermal and time-of-flight signals with subject-stratified evaluation.",
+        "tags": [
+          "Sensor fusion",
+          "Wearables",
+          "Subject-level evaluation"
+        ],
+        "links": []
+      },
+      {
+        "id": "crop-yield",
+        "title": "Predicting County-Level Crop Yields and Identifying Key Drivers with Remote Sensing and Machine Learning.",
+        "authors": "M. Umair; M. I. Qasmi; S. N. Khan; A. Arshad; M. Zohaib; R. L. Ray",
+        "year": "2026",
+        "type": "Manuscript",
+        "status": "In revision",
+        "summary": "Combines remote sensing, weather and soil information for US corn-yield prediction with temporal validation.",
+        "tags": [
+          "Remote sensing",
+          "Crop yield",
+          "Temporal validation"
+        ],
+        "links": []
+      },
+      {
+        "id": "date-extremism",
+        "title": "DATE: Domain-Adaptive Transformer Ensembles for Reliable Extremism Detection in Social Media.",
+        "authors": "Zulqarnain Ali; Muhammad Ibrahim Qasmi",
+        "year": "2026",
+        "type": "Manuscript",
+        "status": "Under review",
+        "summary": "Extends first-place competition work using BERTweet ensembles, contextual augmentation and calibration for social-media extremism detection.",
+        "tags": [
+          "NLP",
+          "Transformer ensembles",
+          "Calibration"
+        ],
+        "links": []
+      }
     ],
     "writing": [
-      { "title": "Deploy Your First Machine Learning Model as a Public API", "date": "Jan 25, 2025", "topic": "Python, ML deployment", "url": "https://medium.com/@ibrahim313" },
-      { "title": "How to Submit to Kaggle Competitions Using MCP in VS Code", "date": "Apr 1, 2025", "topic": "Kaggle, MCP", "url": "https://medium.com/@ibrahim313" },
-      { "title": "NLP: Where Machines Meet Meaning", "date": "Oct 22, 2024", "topic": "NLP, AI", "url": "https://medium.com/@ibrahim313" },
-      { "title": "Rev Up Your Python Installation: Achieve 100x Faster Speeds", "date": "Jul 16, 2024", "topic": "Python tooling", "url": "https://medium.com/@ibrahim313" },
-      { "title": "Zero: The Hero We Often Overlook", "date": "Jul 6, 2024", "topic": "Mathematics", "url": "https://medium.com/@ibrahim313" },
-      { "title": "29 Game-Changing Kaggle Notebooks Every Data Scientist Needs", "date": "2024", "topic": "Kaggle, data science", "url": "https://www.linkedin.com/pulse/29-game-changing-kaggle-notebooks-every-data-scientist-qasmi-vauhf/" }
-    ]
+      {
+        "title": "Deploy Your First Machine Learning Model as a Public API",
+        "date": "Jan 25, 2025",
+        "topic": "Python, ML deployment",
+        "url": "https://medium.com/@ibrahim313"
+      },
+      {
+        "title": "How to Submit to Kaggle Competitions Using MCP in VS Code",
+        "date": "Apr 1, 2025",
+        "topic": "Kaggle, MCP",
+        "url": "https://medium.com/@ibrahim313"
+      },
+      {
+        "title": "NLP: Where Machines Meet Meaning",
+        "date": "Oct 22, 2024",
+        "topic": "NLP, AI",
+        "url": "https://medium.com/@ibrahim313"
+      },
+      {
+        "title": "Rev Up Your Python Installation: Achieve 100x Faster Speeds",
+        "date": "Jul 16, 2024",
+        "topic": "Python tooling",
+        "url": "https://medium.com/@ibrahim313"
+      },
+      {
+        "title": "Zero: The Hero We Often Overlook",
+        "date": "Jul 6, 2024",
+        "topic": "Mathematics",
+        "url": "https://medium.com/@ibrahim313"
+      },
+      {
+        "title": "29 Game-Changing Kaggle Notebooks Every Data Scientist Needs",
+        "date": "2024",
+        "topic": "Kaggle, data science",
+        "url": "https://www.linkedin.com/pulse/29-game-changing-kaggle-notebooks-every-data-scientist-qasmi-vauhf/"
+      }
+    ],
+    "note": "Preprints are shared before peer review. Submission and revision statuses are listed separately."
   },
   "projects": {
     "featured": [
@@ -137,8 +370,7 @@
         "category": "Women's health",
         "description": "Women's health platform for menstrual-cycle tracking with AI-powered insights and personalized recommendations.",
         "repository": "https://github.com/muhammadibrahim313/PeriodCare",
-        "demo": "https://period-care.netlify.app/",
-        "award": null
+        "demo": "https://period-care.netlify.app/"
       },
       {
         "id": "dr-well",
@@ -146,8 +378,7 @@
         "category": "Healthcare AI",
         "description": "AI health dashboard for tracking vital metrics, scheduling appointments, and receiving personalized guidance.",
         "repository": "https://github.com/muhammadibrahim313/dr_well",
-        "demo": "https://drwell.streamlit.app/",
-        "award": "1st Place"
+        "demo": "https://drwell.streamlit.app/"
       },
       {
         "id": "global-buyer-scout",
@@ -155,8 +386,7 @@
         "category": "E-commerce",
         "description": "AI-assisted global e-commerce buyer-discovery platform connecting businesses with international buyers.",
         "repository": "https://github.com/muhammadibrahim313/Global_Buyer_Scout",
-        "demo": null,
-        "award": "Runner-up"
+        "demo": null
       },
       {
         "id": "humans-to-mars",
@@ -164,8 +394,7 @@
         "category": "Space & AI agents",
         "description": "Mars exploration project addressing space-colonization challenges using AI agents and space technology.",
         "repository": "https://github.com/muhammadibrahim313/Humans-to-Mars",
-        "demo": "https://marsapp.streamlit.app/",
-        "award": "2nd Place"
+        "demo": "https://marsapp.streamlit.app/"
       },
       {
         "id": "wordsprint",
@@ -173,8 +402,7 @@
         "category": "Developer tooling",
         "description": "WordPress plugin that streamlines development through automated code generation and optimization.",
         "repository": "https://github.com/muhammadibrahim313/wordsprint-plugin",
-        "demo": null,
-        "award": "2nd Place"
+        "demo": null
       },
       {
         "id": "pulse-prism",
@@ -182,8 +410,7 @@
         "category": "Multimodal AI",
         "description": "AI-powered short-form video creator for TikTok and YouTube Shorts with automated editing and effects.",
         "repository": "https://github.com/bilal77511/aria-and-allegro-hackathon",
-        "demo": "https://pulse-and-prism.streamlit.app/",
-        "award": null
+        "demo": "https://pulse-and-prism.streamlit.app/"
       },
       {
         "id": "legal-buddy",
@@ -191,8 +418,7 @@
         "category": "Retrieval-augmented generation",
         "description": "AI-powered legal document review and analysis platform using retrieval-augmented generation.",
         "repository": "https://github.com/muhammadibrahim313/legalbuddy-black-ponds-hack",
-        "demo": "https://legal-buddy-v3-frontend-deployed.vercel.app/",
-        "award": null
+        "demo": "https://legal-buddy-v3-frontend-deployed.vercel.app/"
       },
       {
         "id": "nano-banana",
@@ -200,145 +426,482 @@
         "category": "Generative AI",
         "description": "AI marketing studio for generating professional campaign content and visual assets.",
         "repository": "https://github.com/muhammadibrahim313/Nano-Banana-Product-Marketing",
-        "demo": "https://nano-banana-appuct-marketing.streamlit.app/",
-        "award": null
+        "demo": "https://nano-banana-appuct-marketing.streamlit.app/"
       }
     ],
     "archive": [
-      { "name": "AI Post Creator Agent", "description": "Automated social-media content creation", "repository": "https://github.com/muhammadibrahim313/AI-Post-Creator2" },
-      { "name": "Sehat Connect", "description": "GPT-4 virtual doctor and nutritionist", "repository": "https://github.com/muhammadibrahim313/Sehat-Connect" },
-      { "name": "My Baby", "description": "Computer-vision infant monitoring", "repository": "https://github.com/muhammadibrahim313/My_Baby" },
-      { "name": "Deep Love", "description": "AI mental-wellness companion", "repository": "https://github.com/muhammadibrahim313/Deep-Love" },
-      { "name": "Third Chair", "description": "Legal-document guardian and contract analysis", "repository": "https://github.com/muhammadibrahim313/Third-Chair" },
-      { "name": "EduNexus", "description": "AI education platform with IBM watsonx", "repository": "https://github.com/muhammadibrahim313/EDUNEXUS-2.0" },
-      { "name": "Examinator", "description": "Automated exam generation and grading", "repository": "https://github.com/muhammadibrahim313/Examinator" },
-      { "name": "DataVue", "description": "Agentic data visualization and analytics", "repository": "https://github.com/muhammadibrahim313/DataVue" },
-      { "name": "OmniBoost", "description": "Business productivity agent", "repository": "https://github.com/muhammadibrahim313/OmniBoost" },
-      { "name": "Aurora AI", "description": "GPT-5 B2B lead generation", "repository": "https://github.com/muhammadibrahim313/aurora-ai" },
-      { "name": "GovEase", "description": "Citizen access to government services", "repository": "https://github.com/muhammadibrahim313/Llama_impact-3.2" },
-      { "name": "TeleGuide", "description": "AI telecommunications troubleshooting", "repository": "https://github.com/muhammadibrahim313/TeleGuide" },
-      { "name": "Network Log Translator", "description": "AI network-log analysis and translation", "repository": "https://github.com/muhammadibrahim313/Network-Log-Translator" },
-      { "name": "SPOT Connect", "description": "Predictive network resilience", "repository": "https://github.com/muhammadibrahim313/SPOT-CONNECT" },
-      { "name": "NemoTron Fine-tuning", "description": "Custom LLM optimization with NVIDIA NeMo", "repository": "https://github.com/muhammadibrahim313/Nvidia-ODSC-Hackathon" },
-      { "name": "Agent Force", "description": "Multi-agent coordination on Solana", "repository": "https://github.com/muhammadibrahim313/Agent-Force-" }
+      {
+        "name": "AI Post Creator Agent",
+        "description": "Automated social-media content creation",
+        "repository": "https://github.com/muhammadibrahim313/AI-Post-Creator2"
+      },
+      {
+        "name": "Sehat Connect",
+        "description": "GPT-4 virtual doctor and nutritionist",
+        "repository": "https://github.com/muhammadibrahim313/Sehat-Connect"
+      },
+      {
+        "name": "My Baby",
+        "description": "Computer-vision infant monitoring",
+        "repository": "https://github.com/muhammadibrahim313/My_Baby"
+      },
+      {
+        "name": "Deep Love",
+        "description": "AI mental-wellness companion",
+        "repository": "https://github.com/muhammadibrahim313/Deep-Love"
+      },
+      {
+        "name": "Third Chair",
+        "description": "Legal-document guardian and contract analysis",
+        "repository": "https://github.com/muhammadibrahim313/Third-Chair"
+      },
+      {
+        "name": "EduNexus",
+        "description": "AI education platform with IBM watsonx",
+        "repository": "https://github.com/muhammadibrahim313/EDUNEXUS-2.0"
+      },
+      {
+        "name": "Examinator",
+        "description": "Automated exam generation and grading",
+        "repository": "https://github.com/muhammadibrahim313/Examinator"
+      },
+      {
+        "name": "DataVue",
+        "description": "Agentic data visualization and analytics",
+        "repository": "https://github.com/muhammadibrahim313/DataVue"
+      },
+      {
+        "name": "OmniBoost",
+        "description": "Business productivity agent",
+        "repository": "https://github.com/muhammadibrahim313/OmniBoost"
+      },
+      {
+        "name": "Aurora AI",
+        "description": "GPT-5 B2B lead generation",
+        "repository": "https://github.com/muhammadibrahim313/aurora-ai"
+      },
+      {
+        "name": "GovEase",
+        "description": "Citizen access to government services",
+        "repository": "https://github.com/muhammadibrahim313/Llama_impact-3.2"
+      },
+      {
+        "name": "TeleGuide",
+        "description": "AI telecommunications troubleshooting",
+        "repository": "https://github.com/muhammadibrahim313/TeleGuide"
+      },
+      {
+        "name": "Network Log Translator",
+        "description": "AI network-log analysis and translation",
+        "repository": "https://github.com/muhammadibrahim313/Network-Log-Translator"
+      },
+      {
+        "name": "SPOT Connect",
+        "description": "Predictive network resilience",
+        "repository": "https://github.com/muhammadibrahim313/SPOT-CONNECT"
+      },
+      {
+        "name": "NemoTron Fine-tuning",
+        "description": "Custom LLM optimization with NVIDIA NeMo",
+        "repository": "https://github.com/muhammadibrahim313/Nvidia-ODSC-Hackathon"
+      },
+      {
+        "name": "Agent Force",
+        "description": "Multi-agent coordination on Solana",
+        "repository": "https://github.com/muhammadibrahim313/Agent-Force-"
+      }
+    ],
+    "research": [
+      {
+        "id": "cpm-bench",
+        "name": "CPM-Bench",
+        "category": "Benchmark · Multilingual token efficiency",
+        "description": "A multilingual token-efficiency benchmark built from 3,000 English prompt-output pairs across 40 task categories and 20 target languages. Uses NLLB translation, LaBSE semantic checks and tokenizer comparisons.",
+        "note": "Research software. The repository does not yet link a public manuscript.",
+        "repository": "https://github.com/muhammadibrahim313/cpm-bench",
+        "demo": null
+      },
+      {
+        "id": "neural-hydrology",
+        "name": "Neural Hydrology Explorer",
+        "category": "Research software · Reliable evaluation",
+        "description": "A reproducible LSTM/Transformer comparison on six CAMELS-US basins, using chronological splits and NSE/KGE evaluation, with a Streamlit explorer for inspecting predictions.",
+        "note": "A small-scale research project, not a deployed forecasting service. Peak-flow limitations are documented in the repository.",
+        "repository": "https://github.com/muhammadibrahim313/neural-hydrology-explorer",
+        "demo": null
+      },
+      {
+        "id": "akkadnmt",
+        "name": "AkkadNMT-75K",
+        "category": "Dataset · Low-resource NLP",
+        "description": "A 2026 Zenodo release of 75,562 Akkadian-English aligned rows, accompanied by validation scripts, metadata, documentation, checksums and provenance notes.",
+        "note": "Complete row-level provenance is not established. Source licensing needs verification before redistribution; this is not a fully human-validated gold standard.",
+        "repository": null,
+        "dataset": "https://zenodo.org/records/22170624"
+      }
     ]
   },
   "competitions": {
-    "profileUrl": "https://www.kaggle.com/ibrahimqasimi/competitions",
-    "kaggle": [
-      { "name": "Social Media Extremism Detection Challenge", "year": "2025", "result": "Gold Medal", "medal": "gold", "rank": "1st", "teams": "164", "url": "https://www.kaggle.com/ibrahimqasimi/competitions" },
-      { "name": "The 2026 NeuroGolf Championship", "year": "2026", "result": "Silver Medal", "medal": "silver", "rank": "26th", "teams": "2,963", "url": "https://www.kaggle.com/competitions/neurogolf-2026" },
-      { "name": "CSIRO - Image2Biomass Prediction", "year": "2025", "result": "Silver Medal", "medal": "silver", "rank": "35th", "teams": "3,805", "url": "https://www.kaggle.com/competitions/csiro-biomass" },
-      { "name": "Recod.ai/LUC - Scientific Image Forgery Detection", "year": "2025–26", "result": "Silver Medal", "medal": "silver", "rank": "65th", "teams": "1,564", "url": "https://www.kaggle.com/competitions/recodai-luc-scientific-image-forgery-detection" },
-      { "name": "The Deep Past Challenge", "year": "2025–26", "result": "Silver Medal", "medal": "silver", "rank": "80th", "teams": "2,674", "url": "https://www.kaggle.com/competitions/deep-past-initiative-machine-translation" },
-      { "name": "PhysioNet - Digitization of ECG Images", "year": "2025", "result": "Bronze Medal", "medal": "bronze", "rank": "137th", "teams": "1,424", "url": "https://www.kaggle.com/competitions/physionet-ecg-image-digitization" },
-      { "name": "Predicting Loan Payback", "year": "2025", "result": "Top 1%", "medal": null, "rank": "20th", "teams": "3,700+", "url": "https://www.kaggle.com/competitions/playground-series-s5e11" },
-      { "name": "Predicting Road Accident Risk", "year": "2025", "result": "Top 20%", "medal": null, "rank": "60th", "teams": "300+", "url": "https://www.kaggle.com/competitions/playground-series-s5e10" },
-      { "name": "Brain-to-Text 2025", "year": "2025", "result": "70th of 450 teams", "medal": null, "rank": "70th", "teams": "450", "url": "https://www.kaggle.com/competitions/brain-to-text-25" }
+    "awards": [
+      {
+        "name": "Kaggle Grandmaster",
+        "result": "3× Grandmaster",
+        "year": "",
+        "description": "Grandmaster in Notebooks, Datasets and Discussions. These are distinct from the Competitions category.",
+        "url": "https://www.kaggle.com/ibrahimqasimi",
+        "linkLabel": "Kaggle profile"
+      },
+      {
+        "name": "Topmate mentorship recognition",
+        "result": "Top 0.1% Mentor",
+        "year": "2025",
+        "description": "Featured on Times Square, New York, with 500+ mentoring hours supporting learners in AI and data science.",
+        "url": "https://topmate.io/ibrahim_qasmi",
+        "linkLabel": "Topmate profile"
+      },
+      {
+        "name": "Solafune: Precipitation Nowcasting From Space",
+        "result": "US$1,000 Solafune Award",
+        "year": "2026",
+        "description": "Co-authored a technical discussion exploring satellite-rainfall modeling, U-Net/ConvLSTM baselines, validation and physics-aligned approaches, recognized with the Solafune Award. Separately, our team earned bronze, finishing 51st.",
+        "url": "https://community.solafune.com/competitions/f87811b8-1964-4f4b-84b3-6fddd67ec4b1?menu=discussion&topicId=70544ec9-0e55-4bea-8f0c-078e5f49d845",
+        "linkLabel": "Technical discussion"
+      }
     ],
-    "coding": [
-      { "name": "Advent of Code 2024", "description": "Ranked 222nd globally and 2nd in Pakistan in the annual programming puzzle competition." },
-      { "name": "Meta Hacker Cup (2024/2025)", "description": "Advanced to Round 1 in Meta's global competitive programming event." },
-      { "name": "MIT Winter Informatics", "description": "Ranked 65th among 500+ teams as part of Team BeTa Degree, solving advanced algorithmic and optimization tasks." },
-      { "name": "UC Berkeley CALICO Fall", "description": "Earned Bronze Tier recognition as part of Team BeTa Force in Berkeley's competitive programming challenge." },
-      { "name": "Harvard CS50x Puzzle Day 2025", "description": "Completed all rounds and earned certification in Harvard's puzzle-solving competition." }
+    "kaggle": [
+      {
+        "name": "Social Media Extremism Detection Challenge",
+        "year": "",
+        "result": "First place · US$100",
+        "rank": "1st",
+        "medal": null,
+        "description": "Transformer ensembles and contextual augmentation for text classification.",
+        "url": "https://www.kaggle.com/competitions/social-media-extremism-detection-challenge/writeups/social-media-extremism-detection-1st-place-solut",
+        "linkLabel": "Solution write-up"
+      },
+      {
+        "name": "The 2026 NeuroGolf Championship",
+        "year": "2026",
+        "result": "Silver medal",
+        "medal": "silver",
+        "description": "Kaggle silver medal.",
+        "url": "https://www.kaggle.com/certification/competitions/ibrahimqasimi/neurogolf-2026",
+        "linkLabel": "Kaggle certificate"
+      },
+      {
+        "name": "CSIRO - Image2Biomass Prediction",
+        "year": "",
+        "result": "Silver medal",
+        "medal": "silver",
+        "description": "Kaggle silver medal.",
+        "url": "https://www.kaggle.com/certification/competitions/ibrahimqasimi/csiro-biomass",
+        "linkLabel": "Kaggle certificate"
+      },
+      {
+        "name": "Recod.ai/LUC - Scientific Image Forgery Detection",
+        "year": "",
+        "result": "Silver medal",
+        "medal": "silver",
+        "description": "Kaggle silver medal.",
+        "url": "https://www.kaggle.com/certification/competitions/ibrahimqasimi/recodai-luc-scientific-image-forgery-detection",
+        "linkLabel": "Kaggle certificate"
+      },
+      {
+        "name": "The Deep Past Challenge",
+        "year": "",
+        "result": "Silver medal",
+        "medal": "silver",
+        "description": "Akkadian-English machine translation. The link is to the competition, not an individual certificate.",
+        "url": "https://www.kaggle.com/competitions/deep-past-initiative-machine-translation",
+        "linkLabel": "Competition page"
+      },
+      {
+        "name": "Kaggriculture",
+        "year": "2026",
+        "result": "Bronze medal",
+        "medal": "bronze",
+        "rank": "1,010th",
+        "teams": "10,148",
+        "description": "Autonomous farm agent. Certificate is on the qasminumber account.",
+        "url": "https://www.kaggle.com/certification/competitions/qasminumber/kaggriculture",
+        "linkLabel": "Kaggle certificate"
+      },
+      {
+        "name": "PhysioNet - Digitization of ECG Images",
+        "year": "",
+        "result": "Bronze medal",
+        "medal": "bronze",
+        "description": "ECG image-to-signal reconstruction.",
+        "url": "https://www.kaggle.com/certification/competitions/ibrahimqasimi/physionet-ecg-image-digitization",
+        "linkLabel": "Kaggle certificate"
+      }
     ],
     "hackathons": [
-      { "name": "Cursor x Replit Hackathon", "description": "Gold Medal - 1st place among 836 participants and 109 teams.", "result": "1st Place" },
-      { "name": "AI Astronauts: Space Agents", "description": "Silver Medal - 2nd place among 1,056 participants and 126 teams.", "result": "2nd Place" },
-      { "name": "WordSprint Hackathon", "description": "2nd Place for a WordPress plugin that streamlines development workflows with automated code generation and optimization features.", "result": "2nd Place" },
-      { "name": "ULEFUSA Generative AI Training Hackathon", "description": "1st Place for Dr. Well AI healthcare platform among 100+ participants.", "result": "1st Place" },
-      { "name": "Women's Health Hackathon", "description": "PeriodCare, focused on AI-supported menstrual health tracking.", "result": null },
-      { "name": "Co-Creating with GPT-5", "description": "Most Liked Post Winner across 785 teams and 3,736 participants.", "result": "Most Liked Post Winner" },
-      { "name": "Aria & Allegro Multimodal Hackathon", "description": "Finalist among 511 participants and 63 teams.", "result": "Finalist" }
+      {
+        "name": "Cursor × Replit Hackathon",
+        "description": "PeriodCare, an AI-supported women's health application.",
+        "result": "First place",
+        "url": "https://lablab.ai/ai-hackathons/replit-and-cursor-hackathon"
+      },
+      {
+        "name": "ULEFUSA Generative AI Training Hackathon",
+        "description": "Dr. Well AI healthcare platform.",
+        "result": "First place"
+      },
+      {
+        "name": "AIstronauts: Space Agents on a Mission",
+        "description": "Humans to Mars, a project exploring AI agents for space applications.",
+        "result": "Second place",
+        "url": "https://lablab.ai/ai-hackathons/aistronauts-space-agents-on-a-mission"
+      },
+      {
+        "name": "WordSprint Hackathon",
+        "description": "WordSprint, a WordPress development plugin.",
+        "result": "Second place"
+      },
+      {
+        "name": "Women's Health Hackathon",
+        "description": "PeriodCare, focused on menstrual health tracking.",
+        "result": "Second place"
+      },
+      {
+        "name": "Co-Creating with GPT-5",
+        "description": "Aurora AI. Recognition for the most liked post, not an overall hackathon win.",
+        "result": "Most Liked Post Winner"
+      },
+      {
+        "name": "Aria & Allegro Multimodal Hackathon",
+        "description": "Pulse & Prism, an AI short-form video creation project.",
+        "result": "Finalist"
+      }
+    ],
+    "coding": [
+      {
+        "name": "UC Berkeley CALICO Fall 2024",
+        "description": "Bronze Tier with Team BeTa Force."
+      },
+      {
+        "name": "MIT Winter Informatics",
+        "description": "65th among 500+ teams with Team BeTa Degree."
+      },
+      {
+        "name": "Harvard CS50x Puzzle Day 2025 & 2026",
+        "description": "Participated in both editions; solved 9/9 puzzles in 2025."
+      },
+      {
+        "name": "Meta Hacker Cup 2024 & 2025",
+        "description": "Participated in both editions."
+      },
+      {
+        "name": "Advent of Code 2024",
+        "description": "Participated in the programming puzzle event."
+      }
     ]
   },
   "experience": [
     {
       "role": "Data Scientist",
-      "organization": "BluWhale",
-      "type": "Full-time",
-      "dates": "March 2025 – Present",
-      "location": "USA (Remote)",
-      "description": "Build and deploy data analytics solutions for business intelligence, full-stack applications, and machine-learning models for predictive analytics and automation.",
-      "responsibilities": [
-        "Build and deploy data analytics solutions for business intelligence.",
-        "Develop full-stack applications with modern web technologies.",
-        "Create machine learning models for predictive analytics and automation.",
-        "Collaborate with cross-functional teams to deliver scalable solutions.",
-        "Optimize application performance and maintain production code quality."
-      ]
+      "organization": "Blue Whale Studios",
+      "dates": "2025–present",
+      "location": "USA · Remote",
+      "description": "Develop analytics for financial datasets, predictive models, A/B tests and business-intelligence dashboards."
     },
     {
       "role": "AI/ML Engineer",
       "organization": "reimagine.dev",
+      "dates": "June–December 2025",
       "type": "Contract",
-      "dates": "June 2025 – December 2025",
       "location": "Remote",
-      "description": "Built production AI systems for web automation and intelligent assistance.",
-      "responsibilities": [
-        "Built production AI systems for web automation and intelligent assistance.",
-        "Developed AI agents that improved how users browse and interact with web content.",
-        "Contributed to product development, marketing campaigns, and user-acquisition strategy."
-      ]
+      "description": "Built AI agents and production systems for web automation and intelligent browsing assistance."
     },
     {
       "role": "AI Engineer",
       "organization": "Grinda.ai",
-      "type": "Full-time",
-      "dates": "October 2024 – March 2025",
-      "location": "South Korea (Remote)",
-      "description": "Developed and deployed AI pipelines for conversational agents and lead generation.",
-      "responsibilities": [
-        "Developed and deployed AI pipelines for conversational agents and lead generation.",
-        "Built backend machine-learning services with FastAPI and modern frameworks.",
-        "Integrated LangChain for advanced natural-language processing workflows.",
-        "Optimized AI model performance and scalability for production use."
-      ]
+      "dates": "October 2024–March 2025",
+      "location": "South Korea · Remote",
+      "description": "Developed conversational AI pipelines with LangChain and FastAPI, including retrieval-augmented generation and LLM fine-tuning for on-premises deployment."
+    },
+    {
+      "role": "Health Data Analyst",
+      "organization": "Eminent Enterprise Pakistan",
+      "dates": "2023–2024",
+      "location": "Pakistan",
+      "description": "Analyzed healthcare datasets and developed models for patient-outcome prediction."
     }
   ],
   "education": [
     {
       "degree": "Bachelor of Science in Information Technology",
-      "institution": "Bahauddin Zakariya University, Multan",
-      "dates": "2022 – 2026",
-      "status": "In Progress",
-      "cgpa": "3.52 / 4.0",
-      "focus": "Artificial Intelligence, Data Science, and Software Engineering",
-      "description": "A comprehensive information technology program with focused study and project work in AI, data science, and modern software systems.",
-      "courses": ["Machine Learning and Deep Learning", "Data Structures and Algorithms", "Database Management Systems", "Software Engineering Principles", "Computer Vision and Natural Language Processing", "Statistical Analysis and Data Mining"],
-      "highlights": "Strong performance in AI-related courses, active participation in university technology competitions, and a research focus on healthcare AI applications."
+      "institution": "Bahauddin Zakariya University, Multan, Pakistan",
+      "college": "Government Graduate College Sahiwal, Sahiwal, Pakistan (affiliated college)",
+      "dates": "2022–present",
+      "status": "Expected completion September 2027",
+      "cgpa": "3.50/4.00",
+      "description": "My research preparation has developed through independent study, controlled experiments, applied projects and collaboration with faculty researchers."
     }
   ],
   "community": [
-    { "name": "PEC Generative AI Cohort 3", "role": "Trainer & Judge", "description": "Trained 2,000+ engineering professionals and judged 65 teams in a 48-hour hackathon during a 6-week program sponsored by the Pakistan Engineering Council.", "url": null },
-    { "name": "WebMind Innovation Hackathon", "role": "Judge, Organizer & Host", "description": "Led operations for a national AI innovation hackathon, mentored teams, and evaluated solutions across multiple tracks.", "url": "https://webmind-innovation-hackathon.devpost.com/" },
-    { "name": "iCodeGuru", "role": "Technical Trainer & Moderator", "description": "Moderated a 6-week DSA bootcamp for 50+ students, led a 4-week Python course for 30+ beginners, and delivered an intensive Generative AI workshop.", "url": null },
-    { "name": "DataSeqo Webinar Series", "role": "Technical Speaker", "description": "Delivered four sessions on starting with Kaggle and progressing toward Grandmaster status for 200+ data-science enthusiasts.", "url": null },
-    { "name": "Topmate Mentorship", "role": "Top 0.1% Mentor", "description": "Conducted 70+ one-to-one sessions and 500+ mentorship hours on Kaggle, AI career growth, hackathon strategy, and technical interview preparation, with a reported 95% success rate.", "url": "https://topmate.io/ibrahim_qasmi" },
-    { "name": "DataKind - Financial Inclusion DataKit Event", "role": "Data Science Volunteer", "dates": "March–April 2025", "description": "Contributed to economic opportunity analysis using applied data science methods.", "url": null },
-    { "name": "UET Lahore", "role": "Guest Speaker", "description": "Delivered a session on latest technology trends in 2025 with focus on GenAI and AI agents.", "url": null }
+    {
+      "name": "BTAJI Crew",
+      "role": "Founder & Lead",
+      "dates": "2026",
+      "description": "Lead an AI/data science community. Co-led six research sessions in 2026 on paper reading, research gaps, experiment design and the path to publication, with public recordings and resources.",
+      "url": "https://btaji-crew.ibrahimqasmi.com/"
+    },
+    {
+      "name": "StormCost",
+      "role": "Co-host & Judge",
+      "dates": "2026",
+      "description": "Co-hosted and judged an NLP competition on property-damage estimation from weather-event descriptions.",
+      "url": "https://www.kaggle.com/competitions/storm-cost/overview"
+    },
+    {
+      "name": "Code in Place X, Stanford University",
+      "role": "Selected as Section Leader (Mentor)",
+      "dates": "2026",
+      "description": "Selected to support students in Python, problem-solving and debugging."
+    },
+    {
+      "name": "PEC / NCEAC-HEC",
+      "role": "Trainer, Mentor & Judge",
+      "dates": "2025",
+      "description": "Taught generative AI in a cohort serving 2,000+ engineering professionals, and mentored and judged 330+ hackathon submissions."
+    },
+    {
+      "name": "WebMind Innovation Hackathon",
+      "role": "Lead Organizer & Judge",
+      "dates": "October 2025",
+      "description": "Helped organize and judge an event with 256 participants across four tracks.",
+      "url": "https://webmind-innovation-hackathon.devpost.com/"
+    },
+    {
+      "name": "iCodeGuru",
+      "role": "Workshop Instructor",
+      "dates": "2024–present",
+      "description": "Delivered programming and AI workshops for 500+ students."
+    },
+    {
+      "name": "UET Lahore",
+      "role": "Guest Speaker",
+      "dates": "2025",
+      "description": "Spoke on generative AI and AI agents."
+    },
+    {
+      "name": "DataKind: Financial Inclusion DataKit",
+      "role": "Data Science Volunteer",
+      "dates": "March–April 2025",
+      "description": "Contributed data science work supporting financial inclusion."
+    },
+    {
+      "name": "Topmate Mentorship",
+      "role": "Top 0.1% Mentor",
+      "dates": "2025 recognition",
+      "description": "500+ mentoring hours supporting learners with AI, data science, projects and career development. Featured on Times Square, New York.",
+      "url": "https://topmate.io/ibrahim_qasmi"
+    },
+    {
+      "name": "DataSeqo Webinar Series",
+      "role": "Technical Speaker",
+      "description": "Delivered sessions on learning through Kaggle and developing a data science practice."
+    }
   ],
   "skills": [
-    { "category": "Languages", "items": ["Python", "JavaScript", "TypeScript", "SQL", "R", "Java", "C++"] },
-    { "category": "Libraries", "items": ["TensorFlow", "PyTorch", "Scikit-learn", "Pandas", "NumPy", "OpenCV", "Hugging Face"] },
-    { "category": "Frameworks", "items": ["React", "Next.js", "FastAPI", "Django", "Flask", "Streamlit", "Gradio"] },
-    { "category": "Machine Learning & AI", "items": ["Deep Learning", "Computer Vision", "NLP", "MLOps", "Time Series", "Reinforcement Learning"] },
-    { "category": "Data Visualization", "items": ["Matplotlib", "Seaborn", "Plotly", "Tableau", "Power BI", "D3.js"] },
-    { "category": "Platforms & Tools", "items": ["Docker", "Git", "AWS", "GCP", "Jupyter", "VS Code", "Linux"] }
+    {
+      "category": "Programming & analysis",
+      "items": [
+        "Python",
+        "SQL",
+        "C++",
+        "JavaScript",
+        "NumPy",
+        "pandas",
+        "Matplotlib"
+      ]
+    },
+    {
+      "category": "Model training & vision",
+      "items": [
+        "PyTorch",
+        "TensorFlow",
+        "scikit-learn",
+        "XGBoost",
+        "LightGBM",
+        "OpenCV"
+      ]
+    },
+    {
+      "category": "Language models & retrieval",
+      "items": [
+        "Hugging Face Transformers",
+        "LoRA",
+        "LangChain",
+        "RAG",
+        "Pinecone",
+        "Chroma"
+      ]
+    },
+    {
+      "category": "Experimental methods",
+      "items": [
+        "Ablations",
+        "Temporal validation",
+        "Subject-level validation",
+        "Explainable AI"
+      ]
+    },
+    {
+      "category": "Reproducible research & delivery",
+      "items": [
+        "Git",
+        "GitHub",
+        "Linux",
+        "Docker",
+        "Jupyter",
+        "LaTeX",
+        "Overleaf",
+        "FastAPI",
+        "Streamlit",
+        "Gradio"
+      ]
+    }
   ],
-  "sourceNotes": [
-    "Content transcribed from the nine English HTML pages in academic.website on 2026-09-08; outbound links are preserved but have not been independently checked here.",
-    "The three Grandmaster categories are Notebooks, Discussions and Datasets. The source does not specify the category or date for the historical #1 global rank.",
-    "The source headline says 7x Hackathon Winner; the biography describes seven international wins and finalist placements. Use selected results instead of treating all seven as outright wins.",
-    "PeriodCare is marked 1st Place in projects.html and 2nd Place in hackathons.html. Its award is omitted pending clarification.",
-    "Pulse & Prism is marked Top 5 in projects.html; the corresponding Aria & Allegro event says Top 6 in hackathons.html. Only Finalist is used.",
-    "Brain-to-Text is labelled Top 15% in the source but 70/450 is approximately 15.6%; the data preserves the exact placement instead.",
-    "Google Scholar and the linked manuscript records were checked on 2026-09-09. Seven public works are listed as preprints, not peer-reviewed journal publications. Dates use the public posting date, not the date written. The carbon-footprint entry was removed at the owner's request.",
-    "The four research-pipeline topics and statuses were supplied by the owner on 2026-09-09. They are descriptive working topics, not verified formal paper titles. The social-media paper is journal accepted according to the owner; the journal, acceptance date and final citation have not yet been supplied.",
-    "Most technical-writing links lead to the Medium profile rather than individual articles. The first Kaggle result links to the competitions profile rather than a specific result.",
-    "The public contact email was recovered from the owner's saved original portfolio export and is used by the website's contact links.",
-    "Education still says In Progress for 2022–2026; preserve that status until the owner confirms graduation.",
-    "Topmate percentile, mentorship totals, project totals and youngest/first-ever claims are supplied by the existing website and not independently substantiated by this inventory."
-  ]
+  "collaborations": [
+    {
+      "id": "skin-lesion-collaboration",
+      "title": "Explainable AI for Skin-Lesion Decision Support",
+      "dates": "2026",
+      "status": "First-author manuscript in major revision at Information",
+      "summary": "Co-developed a MedGemma-4B pipeline using LoRA and ABCDE-based clinical prompts. My contributions include data curation, experiments, image-only baseline comparisons, ablations, analysis and visualization, and checking manuscript claims against experiment logs.",
+      "collaborators": [
+        "Abdullah Wahbeh, Associate Professor, Slippery Rock University",
+        "Omar El-Gayar, Professor, Dakota State University",
+        "Tayyab Sajjad, Software Engineer, SAJCO, Saudi Arabia"
+      ]
+    },
+    {
+      "id": "kaggle-knowledge",
+      "title": "Generative AI and Knowledge Production on Kaggle",
+      "dates": "2026 · Ongoing",
+      "status": "Exploratory analysis; causal analyses planned",
+      "summary": "Proposed the study, reviewed literature and drafted manuscript sections. Analyzed approximately 1.9 million notebooks across 41 relational tables, produced exploratory figures and forum topic/sentiment analyses, and prepared panel datasets for planned causal and difference-in-differences analyses.",
+      "collaborators": [
+        "Minh Nguyen, Assistant Professor, Florida Atlantic University",
+        "Thi Tran, Assistant Professor, Binghamton University",
+        "Huan (Noah) Nguyen, PhD student, Virginia Tech"
+      ]
+    }
+  ],
+  "home": {
+    "paperIds": [
+      "lora-forgetting",
+      "lora-merging",
+      "ecg-robustness"
+    ],
+    "projectIds": [
+      "legal-buddy",
+      "dr-well",
+      "humans-to-mars",
+      "periodcare"
+    ]
+  }
 }
