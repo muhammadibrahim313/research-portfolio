@@ -1,43 +1,36 @@
-import { copyFile, mkdir, readFile, writeFile } from 'node:fs/promises';
+// Writes the lists from site/data.js into index.html and copies the site to dist/. No dependencies.
+import { cp, readFile, rm, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
-const root = fileURLToPath(new URL('../', import.meta.url));
-const output = path.join(root, 'dist');
-// An explicit public-file list keeps project notes, credentials and tooling out of deployments.
-const files = [
-  'index.html', 'archive.html', 'styles.css', 'app.js', 'content.js', 'theme.js', 'data.json',
-  'robots.txt', 'sitemap.xml',
-  'assets/favicon.png', 'assets/portrait-neutral.png', 'assets/My_CV.pdf',
-  'assets/instrument-serif.ttf', 'assets/instrument-serif-italic.ttf',
-  'assets/manrope-regular.ttf', 'assets/manrope-semibold.ttf',
-  'assets/Instrument-Serif-OFL.txt', 'assets/Manrope-OFL.txt'
-];
-await mkdir(path.join(output, 'assets'), { recursive: true });
-for (const file of files) await copyFile(path.join(root, file), path.join(output, file));
-// A new content version prevents a returning visitor from mixing new HTML with old styles or scripts.
-const versions = {};
-for (const asset of ['styles.css', 'app.js', 'content.js']) {
-  versions[asset] = createHash('sha256').update(await readFile(path.join(root, asset))).digest('hex').slice(0,12);
+const root = fileURLToPath(new URL('../', import.meta.url)), site = path.join(root, 'site'), dist = path.join(root, 'dist');
+const read = f => readFile(path.join(site, f), 'utf8');
+
+export async function load() {
+  const code = (await Promise.all(['tokens.js', 'data.js', 'lists.js'].map(read))).join('\n');
+  return new Function(code + '\nreturn { PARTS, SHELVES, PAPERS, TOPICS, KAGGLE, AWARDS, MADE, LESSONS, ROOMS, WRITING, SHELF, QUOTES, JOBS, TOKENS };')();
 }
-versions['app.js'] = createHash('sha256').update(versions['app.js'] + versions['content.js']).digest('hex').slice(0,12);
-const data = JSON.parse(await readFile(path.join(root, 'data.json'), 'utf8'));
-const escapeHTML = value => String(value).replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
-for (const page of ['index.html', 'archive.html']) {
-  let html = await readFile(path.join(root, page), 'utf8');
-  // Profile tokens include noscript/error links, so the canonical CV works without JS.
-  html = html.replace(/\{\{([a-zA-Z.]+)\}\}/g, (_, key) => {
-    const value = key.split('.').reduce((object, field) => object?.[field], data);
-    if (typeof value !== 'string') throw new Error(`Missing content token: ${key}`);
-    return escapeHTML(value);
-  });
-  for (const [asset, version] of Object.entries(versions)) {
-    html = html.replaceAll(`${asset}?v=20260909`, `${asset}?v=${version}`);
+
+export async function page() {
+  const { PARTS, TOKENS, QUOTES } = await load(); let html = await read('index.html');
+  const fill = (from, to) => { if (html.split(from).length !== 2) throw new Error(`Expected exactly one ${from} in index.html`); html = html.replace(from, () => to); };
+  for (const [id, make] of Object.entries(PARTS)) {
+    const tag = html.match(new RegExp(`<(\\w+)[^>]*\\bid="${id}"[^>]*></\\1>`))?.[0];
+    if (!tag) throw new Error(`No empty element with id "${id}" in index.html`);
+    fill(tag, tag.replace('></', () => '>' + make() + '</'));
   }
-  await writeFile(path.join(output, page), html);
+  fill('<div class="strips" aria-hidden="true"></div><p></p>', `<div class="strips" aria-hidden="true"></div><p>${TOKENS.q[0].English[0]}</p>`);
+  fill('<blockquote id="voice" aria-live="polite"></blockquote>', `<blockquote id="voice" aria-live="polite">${QUOTES[0].q}</blockquote>`);
+  // A new version on every change, so nobody gets a new page with an old script.
+  for (const f of ['style.css', 'tokens.js', 'data.js', 'lists.js', 'site.js']) fill(`"${f}"`, `"${f}?v=${createHash('sha256').update(await read(f)).digest('hex').slice(0, 10)}"`);
+  return html;
 }
-// Version the imported renderer as well as its entry point.
-const app = await readFile(path.join(root, 'app.js'), 'utf8');
-await writeFile(path.join(output, 'app.js'), app.replace("'./content.js'", `'./content.js?v=${versions['content.js']}'`));
-console.log(`Built ${files.length} public files into dist/.`);
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const html = await page();
+  await rm(dist, { recursive: true, force: true });
+  await cp(site, dist, { recursive: true, filter: f => !path.basename(f).startsWith('.') });
+  await writeFile(path.join(dist, 'index.html'), html);
+  console.log(`Built dist/ (index.html ${Math.round(html.length / 1024)} KB)`);
+}

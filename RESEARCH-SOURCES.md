@@ -1,4 +1,21 @@
-# Content reconciliation: 23 October 2026
+# Content sources
+
+Maintainer notes. This file is not part of the published site.
+
+## December 2026 update
+
+These entries replace the October notes below wherever the two differ.
+
+- DATE is published: [Scientific Reports, 10.1038/s41598-026-80011-4](https://doi.org/10.1038/s41598-026-80011-4). The journal's early version misspells the author's surname.
+- The generative AI and Kaggle paper is submitted to Information Systems Research, confirmed by the owner. The exact title and co-authors stay off the site during review.
+- The final-year project (brain aneurysms, RSNA 2025 data, with Muhammad Awais) is listed as work in progress. No results are claimed.
+- "First from Pakistan and 88th in the world" and the first place in Datasets link to the owner's dated posts from 2024 and June 2026.
+- Kaggle ranks follow the certificates: CSIRO 33rd, Deep Past 79th, PhysioNet 141st. Team counts are rounded down and shown with a plus.
+- Token costs come from the CPM-Bench data on Zenodo. ECG scores come from Figure 2 and the results of the engrXiv preprint.
+
+---
+
+## Content reconciliation: 23 October 2026
 
 Maintainer notes only. This file is excluded from the public build.
 
@@ -64,7 +81,3 @@ Destination checks:
 - Code in Place X is selection only, not completed teaching or university employment.
 - PEC describes a cohort serving 2,000+ and 330+ submissions, not personally teaching every individual or 65 teams.
 - Medium profile URLs are explicitly labeled Medium profile. The legitimate Devpost username oppoibrahim23 is preserved.
-
-## Maintenance
-
-Edit `data.json`, then run `npm run build`. Shared renderers in `content.js` feed both pages. HTML profile tokens resolve at build time, including no-JavaScript and load-error links. No source notes or internal CV paths are published.

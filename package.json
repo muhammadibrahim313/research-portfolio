@@ -1,11 +1,11 @@
 {
   "name": "research-portfolio",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "type": "module",
-  "description": "Muhammad Ibrahim Qasmi's research and applied AI portfolio",
+  "description": "Research website of Muhammad Ibrahim Qasmi",
   "scripts": {
-    "check": "node --check app.js && node --check content.js && node --check theme.js && node scripts/check.mjs",
+    "check": "node --check site/site.js && node scripts/check.mjs",
     "build": "npm run check && node scripts/build.mjs",
     "preview": "npm run build && python3 -m http.server 4175 --bind 127.0.0.1 --directory dist"
   },
