@@ -37,11 +37,20 @@ const hold = k => {
 const sayPhrase = k => $$('.bio span').forEach(s => s.classList.toggle('in', k === 'write' || s.dataset.pen === k));
 $$('.pen').forEach(b => {
   const k = b.dataset.pen;
-  b.onclick = () => { if (held === k) return hold(null); hold(k); $('#' + k).scrollIntoView({ behavior: calm ? 'auto' : 'smooth' }); };
+  // With a mouse you also pick the pen up, to mark text with. On a phone the pens are only the menu.
+  b.onclick = () => { if (matchMedia('(hover:hover) and (min-width:821px)').matches) { if (held === k && here === k) return hold(null); hold(k); } $('#' + k).scrollIntoView({ behavior: calm ? 'auto' : 'smooth' }); };
   if (b.closest('#pens')) { b.onpointerenter = b.onfocus = () => sayPhrase(k); b.onpointerleave = b.onblur = () => sayPhrase(null); }
 });
 addEventListener('keydown', e => e.key === 'Escape' && hold(null));
-const dockWhen = () => $('#dock').classList.toggle('out', innerWidth <= 820 ? scrollY > innerHeight * .45 : $('#pens').getBoundingClientRect().bottom < 0);
+// The menu comes in once the pens at the top have scrolled away, and shows which section you are in.
+let here = null;
+const dockWhen = () => {
+  $('#dock').classList.toggle('out', $('#pens').getBoundingClientRect().bottom < 0);
+  const y = innerHeight * .4, top = e => $(e).getBoundingClientRect().top; let k = null;
+  for (const id in PENS) if (top('#' + id) <= y) k = id;
+  if (top('footer') <= y) k = null;
+  if (k !== here) { here = k; $$('#dock .pen').forEach(b => b.dataset.pen === k ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current')); }
+};
 addEventListener('scroll', dockWhen, { passive: true }); addEventListener('resize', dockWhen); dockWhen();
 
 /* ---------- visitors can mark the page with the pen they hold ---------- */
@@ -115,7 +124,7 @@ const voice = i => { $$('#voices button').forEach((b, j) => b.classList.toggle('
 $$('#voices button').forEach((b, i) => { b.onpointerenter = e => e.pointerType === 'mouse' && voice(i); b.onfocus = b.onclick = () => voice(i); }); voice(0);
 
 /* ---------- search ---------- */
-const opened = new Set(), FEW = 9;
+const opened = new Set(), FEW = innerWidth <= 820 ? 4 : 9;
 function shelve() {
   const words = $('#q').value.toLowerCase().trim().split(/\s+/).filter(Boolean); let hits = 0, all = 0;
   $('#index').innerHTML = SHELVES.map(([k, name, list], i) => {
@@ -145,3 +154,9 @@ document.fonts.ready.then(async () => {
 /* ---------- links to sections of the site before December 2026 ---------- */
 const OLD = { contact: 'write-to-me', education: 'write-to-me', work: 'build', recognition: 'compete', collaborations: 'research', explore: 'write' };
 if (OLD[location.hash.slice(1)]) location.replace('#' + OLD[location.hash.slice(1)]);
+
+/* ---------- links that open something further down this page ---------- */
+const openLine = hash => { const line = /^#paper-/.test(hash) && document.getElementById(hash.slice(1)); if (line) line.open = true; };
+document.addEventListener('click', e => { const a = e.target.closest('.area a[href^="#"], .also a[href^="#"]'); if (!a) return; openLine(a.hash); if (a.hash === '#build') card(0); });
+openLine(location.hash);
+document.addEventListener('touchstart', () => {}, { passive: true }); // lets iPhones show the pressed state

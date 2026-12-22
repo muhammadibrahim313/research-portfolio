@@ -1,5 +1,5 @@
 // Writes the lists from site/data.js into index.html and copies the site to dist/. No dependencies.
-import { cp, readFile, rm, writeFile } from 'node:fs/promises';
+import { cp, readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
@@ -29,7 +29,6 @@ export async function page() {
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const html = await page();
-  await rm(dist, { recursive: true, force: true });
   await cp(site, dist, { recursive: true, filter: f => !path.basename(f).startsWith('.') });
   await writeFile(path.join(dist, 'index.html'), html);
   console.log(`Built dist/ (index.html ${Math.round(html.length / 1024)} KB)`);

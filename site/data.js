@@ -8,28 +8,28 @@ const PAPERS = [
   {q: "What is a model looking at when it reads a retina?", t: "A Clinically-Aligned Multi-Family Explainable AI Framework for Diabetic Retinopathy Detection on Fundus Images", by: "With A. R. Pirzada and S. A. Mughal", at: "Preprints.org, May 2026", s: "Preprints", u: "https://doi.org/10.20944/preprints202605.1128.v2"},
   {q: "Which part of this research image was copied?", t: "Exploiting Frozen Self-Supervised Features for Copy-Move Forgery Localisation in Biomedical Research Images", at: "Preprints.org, May 2026", s: "Preprints", u: "https://doi.org/10.20944/preprints202605.0174.v1"},
   {q: "Can you guess good settings for data you’ve never seen?", t: "Cross-dataset Prediction of Hyperparameter Performance: A Leave-One-Dataset-Out Study on OpenML-CC18", by: "With Tayyab Sajjad, Zulqarnain Ali and Hassan Mehmood", at: "SSRN, August 2026", s: "Preprints", u: "https://doi.org/10.2139/ssrn.7358802"},
-  {q: "Can a model explain a skin lesion the way a doctor would?", t: "ABCDE-Guided Vision-Language Modeling for Explainable Skin Lesion Classification", by: "With Tayyab Sajjad, Abdullah Wahbeh and Omar El-Gayar", at: "Major revision at Information", s: "In review"},
-  {q: "What did generative AI do to 1.9 million Kaggle notebooks?", t: "The journal reviews papers without author names, so the title stays off this page until that’s done.", at: "Submitted, Information Systems Research", s: "In review"},
-  {q: "Can a wristband notice habits like hair pulling?", t: "Phase-Aware Hierarchical Sensor Fusion for Body-Focused Repetitive Behavior Detection", by: "With Zulqarnain Ali", at: "Under review", s: "In review"},
-  {q: "What decides how much corn a county grows?", t: "Predicting County-Level Crop Yields and Identifying Key Drivers with Remote Sensing and Machine Learning", by: "With M. Umair and four others", at: "In revision", s: "In review"},
+  {id: "skin", q: "Can a model explain a skin lesion the way a doctor would?", t: "ABCDE-Guided Vision-Language Modeling for Explainable Skin Lesion Classification", by: "With Tayyab Sajjad, Abdullah Wahbeh and Omar El-Gayar", at: "Major revision at Information", s: "In review"},
+  {id: "kaggle", q: "What did generative AI do to 1.9 million Kaggle notebooks?", t: "The journal reviews papers without author names, so the title stays off this page until that’s done.", at: "Submitted, Information Systems Research", s: "In review"},
+  {id: "wristband", q: "Can a wristband notice habits like hair pulling?", t: "Phase-Aware Hierarchical Sensor Fusion for Body-Focused Repetitive Behavior Detection", by: "With Zulqarnain Ali", at: "Under review", s: "In review"},
+  {id: "corn", q: "What decides how much corn a county grows?", t: "Predicting County-Level Crop Yields and Identifying Key Drivers with Remote Sensing and Machine Learning", by: "With M. Umair and four others", at: "In revision", s: "In review"},
 ];
 
 const TOPICS = {
  medical: [
-  ["Brain aneurysms in CT and MR scans", "Final-year project"],
+  ["Brain aneurysms in CT and MR scans", "Final-year project", "#build"],
   ["ECGs on damaged paper", "Preprint", "https://doi.org/10.31224/8013"],
   ["Diabetic damage in the retina", "Preprint", "https://doi.org/10.20944/preprints202605.1128.v2"],
-  ["Skin lesions, with reasons a doctor can check", "In revision"],
+  ["Skin lesions, with reasons a doctor can check", "In revision", "#paper-skin"],
   ["How children walk, from video", "Preprint", "https://doi.org/10.31224/7975"],
   ["Copied parts in biomedical images", "Preprint", "https://doi.org/10.20944/preprints202605.0174.v1"],
-  ["Habits a wristband can sense", "In review"],
+  ["Habits a wristband can sense", "In review", "#paper-wristband"],
  ],
  language: [
   ["Extremist posts, and when to trust the model", "Scientific Reports", "https://doi.org/10.1038/s41598-026-80011-4"],
   ["What fine-tuning makes a model forget", "Preprint", "https://doi.org/10.2139/ssrn.7343678"],
   ["What survives when you merge two adapters", "Preprint", "https://doi.org/10.2139/ssrn.7355022"],
   ["What the same question costs in 20 languages", "Open data", "https://doi.org/10.5281/zenodo.20380913"],
-  ["What generative AI changed on Kaggle", "Submitted"],
+  ["What generative AI changed on Kaggle", "Submitted", "#paper-kaggle"],
  ]
 };
 
