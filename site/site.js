@@ -2,8 +2,9 @@ const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [..
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 /* ---------- pens ---------- */
 // One hand-drawn stroke, tinted per pen. Slanted chisel ends, uneven edges, a darker patch where the pen stops.
-for (const [k, [, hex, p3]] of Object.entries(PENS)) {
-  const fill = `fill='${hex}' style='fill:color(display-p3 ${p3})'`;
+const colour = k => getComputedStyle(document.documentElement).getPropertyValue('--' + k).trim();
+for (const k in PENS) {
+  const fill = `fill='${colour(k)}'`;
   const shapes = [
     ["M1.6 3.2C30 1.4 62 2.6 96 1.7s72 .6 103-.5L198 37.6c-26 1.5-58 .3-92 1.3S36 37.7 0 39Z", "M196.4 1.4 199 1.2 198 37.6 194.8 37.8ZM1.6 3.2 4 3 2.6 38.9 0 39Z", "M118 6.1C142 5.5 171 5.9 197 5.200L197 6C170 6.800 143 6.200 118 6.500Z"],
     ["M.4 2.1C28 3 70 .9 110 1.900S170 3.200 199.600 2.600L198.200 38.800C160 37.400 120 39.300 84 38.300S24 39.200 1.400 37.500Z", "M197 2.700 199.600 2.600 198.200 38.800 195.600 38.600ZM.4 2.100 2.600 2.200 3.500 37.700 1.400 37.500Z", "M40 33.600C90 34.700 150 33.200 198 34L198 34.900C150 34.200 92 35.500 40 34Z"],
@@ -13,10 +14,6 @@ for (const [k, [, hex, p3]] of Object.entries(PENS)) {
     const svg = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 40' preserveAspectRatio='none'><path ${fill} d='${body}'/><path fill='#000' opacity='.06' d='${ends}'/><path fill='#fff' opacity='.5' d='${dry}'/></svg>`;
     document.documentElement.style.setProperty('--s-' + k + (i || ''), `url("data:image/svg+xml,${encodeURIComponent(svg)}")`);
   });
-}
-{ // the same pen, wide enough to colour a whole section
-  const svg = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 100' preserveAspectRatio='none'><path fill='${PENS.teach[1]}' style='fill:color(display-p3 ${PENS.teach[2]})' d='M0 .9C40 .1 74 1 112 .5s60 .3 88-.4V99.200C160 100 120 99 84 99.600S30 99.200 0 99.900Z'/></svg>`;
-  document.documentElement.style.setProperty('--s-sweep', `url("data:image/svg+xml,${encodeURIComponent(svg)}")`);
 }
 // No two strokes in a row are the same shape.
 $$('.mark').forEach((m, i) => i % 3 && m.style.setProperty('--ink-stroke', `var(--s-${m.dataset.pen}${i % 3})`));
@@ -34,7 +31,7 @@ const hold = k => {
   const r = document.documentElement.style;
   if (!k) { r.removeProperty('--sel'); $('main').style.cursor = ''; return; }
   r.setProperty('--sel', `var(--${k})`);
-  const c = `<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32'><g transform='rotate(45 16 16)' stroke='#131313' stroke-width='1.3' stroke-linejoin='round'><path fill='${PENS[k][1]}' d='M-1 13 5 11v10l-4-1Z'/><path fill='#1c1c1c' d='M5 11 10 9v14L5 21Z'/><path fill='${PENS[k][1]}' d='M10 9h20v14H10Z'/></g></svg>`;
+  const c = `<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32'><g transform='rotate(45 16 16)' stroke='#131313' stroke-width='1.3' stroke-linejoin='round'><path fill='${colour('pen-' + k)}' d='M-1 13 5 11v10l-4-1Z'/><path fill='#1c1c1c' d='M5 11 10 9v14L5 21Z'/><path fill='${colour('pen-' + k)}' d='M10 9h20v14H10Z'/></g></svg>`;
   $('main').style.cursor = `url("data:image/svg+xml,${encodeURIComponent(c)}") 5 27, text`;
 };
 const sayPhrase = k => $$('.bio span').forEach(s => s.classList.toggle('in', k === 'write' || s.dataset.pen === k));
@@ -66,7 +63,6 @@ if (window.Highlight && CSS.highlights) {
 }
 
 /* ---------- tokens ---------- */
-const INKS = ['research', 'compete', 'teach', 'build', 'write'];
 // Paints one strip per token behind the text. Tokens smaller than a letter share that letter's width.
 function paint(box, [text, spans], lang, { tall = 1.12, shift = 0 } = {}) {
   const p = $('p', box), layer = $('.strips', box), node = p.firstChild, base = box.getBoundingClientRect(), em = parseFloat(getComputedStyle(p).fontSize), rtl = getComputedStyle(p).direction === 'rtl';
@@ -83,7 +79,7 @@ function paint(box, [text, spans], lang, { tall = 1.12, shift = 0 } = {}) {
     const total = lines.reduce((t, l) => t + l.b - l.a, 0) || 1; let left = g.n;
     lines.forEach((l, j) => {
       const n = j === lines.length - 1 ? left : Math.min(left - (lines.length - 1 - j), Math.max(1, Math.round(g.n * (l.b - l.a) / total))); if (n < 1) return; left -= n; const w = (l.b - l.a) / n;
-      for (let k = 0; k < n; k++, i++) html.push(`<i style="left:${((rtl ? l.b - (k + 1) * w : l.a + k * w) - base.left).toFixed(1)}px;top:${(l.y - base.top - em * (tall / 2 - shift)).toFixed(1)}px;width:${(w + .4).toFixed(1)}px;height:${(em * tall).toFixed(1)}px;background:var(--${INKS[i % 5]});animation-delay:${Math.round(i / spans.length * 850)}ms"></i>`);
+      for (let k = 0; k < n; k++, i++) html.push(`<i style="left:${((rtl ? l.b - (k + 1) * w : l.a + k * w) - base.left).toFixed(1)}px;top:${(l.y - base.top - em * (tall / 2 - shift)).toFixed(1)}px;width:${(w + .4).toFixed(1)}px;height:${(em * tall).toFixed(1)}px;background:var(--strip-${i % 5});animation-delay:${Math.round(i / spans.length * 850)}ms"></i>`);
     });
   }
   layer.innerHTML = html.join('');

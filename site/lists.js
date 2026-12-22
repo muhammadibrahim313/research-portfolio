@@ -3,12 +3,9 @@
 const file = n => 'assets/' + n;
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const out = u => u && !u.startsWith('#') ? ` href="${esc(u)}" target="_blank" rel="noopener"` : ` href="${esc(u)}"`;
-const PENS = {
-  research: ['Research', '#fff200', '1 .95 .1'], compete: ['Competitions', '#ff8fcd', '1 .55 .79'], build: ['Projects', '#5ff58b', '.4 .97 .5'],
-  teach: ['Teaching', '#84e3ff', '.55 .9 1'], write: ['Everything', '#ffb84a', '1 .71 .25']
-};
-const penArt = `<svg viewBox="0 0 232 40" preserveAspectRatio="none" aria-hidden="true"><path d="M1 12 17 8v24L8 31Z" style="fill:var(--pen)"/><path d="M17 8h9l13-5v34l-13-5h-9Z" fill="#1c1c1c"/><path d="M39 2h193v36H39Z" style="fill:var(--pen)"/><path d="M39 2h193v7H39Z" fill="#fff" opacity=".45"/><path d="M39 31h193v7H39Z" opacity=".1"/><path d="M45 2h2v36h-2Z" opacity=".16"/></svg>`;
-const pen = k => `<button class="pen" data-pen="${k}" aria-pressed="false">${penArt}<span>${PENS[k][0]}</span></button>`;
+const PENS = { research: 'Research', compete: 'Competitions', build: 'Projects', teach: 'Teaching', write: 'Everything' }; // their colours are in style.css
+const penArt = `<svg viewBox="0 0 232 40" preserveAspectRatio="none" aria-hidden="true"><path d="M1 12 17 8v24L8 31Z" style="fill:var(--pen)"/><path d="M17 8h9l13-5v34l-13-5h-9Z" fill="#1c1c1c"/><path d="M39 2h193v36H39Z" style="fill:var(--pen)"/><path d="M39 2h193v7H39Z" fill="#fff" opacity=".16"/><path d="M39 31h193v7H39Z" opacity=".1"/><path d="M45 2h2v36h-2Z" opacity=".16"/></svg>`;
+const pen = k => `<button class="pen" data-pen="${k}" aria-pressed="false">${penArt}<span>${PENS[k]}</span></button>`;
 const LANG = {
   English: ['en', 'Anek'], Chinese: ['zh', 'Zh'], Spanish: ['es', 'Anek'], Portuguese: ['pt', 'Anek'], French: ['fr', 'Anek'], Vietnamese: ['vi', 'Anek'], German: ['de', 'Anek'], Japanese: ['ja', 'Ja'], Indonesian: ['id', 'Anek'],
   Arabic: ['ar', 'Ar', 1.6], Korean: ['ko', 'Ko'], Russian: ['ru', 'Ru'], Turkish: ['tr', 'Anek'], Persian: ['fa', 'Ar', 1.6], Urdu: ['ur', 'Ur', 2.15], Marathi: ['mr', 'Hi', 1.45], Hindi: ['hi', 'Hi', 1.45], Bengali: ['bn', 'Bn', 1.45], Tamil: ['ta', 'Ta', 1.4], Telugu: ['te', 'Te', 1.5], Punjabi: ['pa', 'Pa', 1.45]
