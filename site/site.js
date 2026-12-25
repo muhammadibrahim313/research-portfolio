@@ -116,7 +116,7 @@ $('#another').onclick = () => { touched = true; ask = (ask + 1) % TOKENS.q.lengt
 /* ---------- lists ---------- */
 $$('[data-proof]').forEach(b => b.onclick = () => { const d = $('#proof'); $('img', d).src = file(b.dataset.proof); $('img', d).alt = 'Certificate: ' + b.textContent; $('p', d).textContent = b.textContent; d.showModal(); });
 $('#proof').onclick = e => (e.target.id === 'proof' || e.target.tagName === 'BUTTON') && $('#proof').close();
-const card = i => { const m = MADE[i]; $$('#names a').forEach((b, j) => b.classList.toggle('on', i === j)); $('#card').innerHTML = `<h3>${esc(m.t)}</h3><p>${esc(m.d)}</p>${m.demo ? `<a${out(m.demo)}>${/doi|zenodo/.test(m.demo) ? 'Data' : /pypi/.test(m.demo) ? 'Install' : 'Open it'}</a>` : ''}${m.code ? `<a${out(m.code)}>Code</a>` : ''}`; };
+const card = i => { const m = MADE[i]; $$('#names a').forEach((b, j) => b.classList.toggle('on', i === j)); $('#card').innerHTML = `<h3>${esc(m.t)}</h3><p>${esc(m.d)}</p>${m.demo && !naps(m) ? `<a${out(m.demo)}>${/doi|zenodo/.test(m.demo) ? 'Data' : /pypi/.test(m.demo) ? 'Install' : 'Open it'}</a>` : ''}${m.code ? `<a${out(m.code)}>Code</a>` : ''}${naps(m) ? `<a${out(m.demo)}>Wake it up</a><small>Asleep until you open it. Takes a minute.</small>` : ''}`; };
 // Mouse: point to read, click to open. Touch: tap to read, then open it from the card.
 let touch = false; addEventListener('pointerdown', e => touch = e.pointerType !== 'mouse', true);
 $$('#names a').forEach((b, i) => { b.onpointerenter = e => e.pointerType === 'mouse' && card(i); b.onfocus = () => card(i); b.onclick = e => { if (touch) { e.preventDefault(); card(i); } }; }); card(0);

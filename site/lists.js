@@ -15,11 +15,14 @@ const db = x => x.toFixed(2).replace('-', '−');
 const about = n => { const s = 10 ** (String(n).length - 2); return (Math.floor(n / s) * s).toLocaleString('en') + '+'; };
 const nth = n => n + (n % 100 > 10 && n % 100 < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th'), big = Math.max(...KAGGLE.map(k => k.of));
 
+// Free Streamlit apps fall asleep when nobody uses them, and then a visitor sees only a button. For these the name opens the code, and the app has its own link.
+const naps = m => /streamlit\.app/.test(m.demo || ''), door = m => naps(m) ? m.code || m.demo : m.demo || m.code;
+
 /* Everything on the page, grouped for search. Built from the same lists, so nothing is typed twice. */
 const SHELVES = [
   ['research', 'Papers', PAPERS.map(p => ({ t: p.q, d: p.at, u: p.u, x: p.t + ' ' + (p.by || '') }))],
   ['compete', 'Competitions', [...KAGGLE.map(k => ({ t: k.t, d: `${nth(k.rank)} of ${about(k.of)} teams`, u: k.links[0]?.[1], x: k.say + ' kaggle ' + k.medal })), ...AWARDS.map(a => ({ t: a.t, d: a.d, u: a.u, y: a.y, proof: a.proof, x: a.k + ' ' + (a.made || '') }))]],
-  ['build', 'Projects', MADE.map(m => ({ t: m.t, d: m.d, u: m.demo || m.code, y: m.y }))],
+  ['build', 'Projects', MADE.map(m => ({ t: m.t, d: m.d, u: door(m), y: m.y }))],
   ['teach', 'Lessons and talks', [...LESSONS.map(l => ({ t: l.t, d: 'Research lesson, ' + l.len, u: l.u, y: 2026, x: 'urdu hindi video' })), ...ROOMS]],
   ['write', 'Writing', WRITING.map(w => ({ ...w, y: '' }))],
   ['compete', 'Notebooks and data', SHELF]
@@ -36,7 +39,7 @@ const PARTS = {
   .map(([f, t, a, b]) => `<div class="beat"><div>${t}<img src="${file(`ecg-${f}.jpg`)}" width="1000" height="168" alt="ECG trace, ${t.toLowerCase()}" loading="lazy"></div><em>${db(a)}</em><em><mark>${db(b)}</mark></em></div>`).join(''),
   field: () => KAGGLE.map(k => `<div class="run"><b>${nth(k.rank)}</b><div><p><strong>${esc(k.t)}</strong><span>of ${about(k.of)} teams${k.medal ? ', ' + k.medal.toLowerCase() : ''}</span>${k.links.map(([t, u]) => `<a${out(u)}>${t}</a>`).join('')}</p><p>${esc(k.say)}</p><i data-draw style="--w:${k.of / big};--r:${k.rank / k.of}"></i></div></div>`).join(''),
   awards: () => [['Hackathon', 'Hackathons'], ['Contest', 'Programming contests'], ['Award', 'More awards']].map(([k, h]) => `<div><h3>${h}</h3><ul>${AWARDS.filter(a => a.k === k).map(a => `<li>${a.proof ? `<button data-proof="${a.proof}">${esc(a.t)}</button>` : `<a${out(a.u)}>${esc(a.t)}</a>`}<span>${esc(a.d)}${a.made ? ', with ' + esc(a.made) : ''}</span></li>`).join('')}</ul></div>`).join(''),
-  names: () => MADE.map((m, i) => `<a${m.demo || m.code ? out(m.demo || m.code) : ' tabindex="0"'}>${esc(m.t)}</a>`).join(', ') + '.',
+  names: () => MADE.map((m, i) => `<a${door(m) ? out(door(m)) : ' tabindex="0"'}>${esc(m.t)}</a>`).join(', ') + '.',
   lessons: () => LESSONS.map(l => `<li><a${out(l.u)}>${esc(l.t)}</a><span>${l.len}</span><span><a${out(l.slides)}>Slides</a>&ensp;<a${out(l.notes)}>Notes</a></span></li>`).join(''),
   voices: () => QUOTES.map((q, i) => `<span><button>${esc(q.by)}</button>${i < QUOTES.length - 1 ? ',' : '.'}</span>`).join(' '),
   rooms: () => ROOMS.map(r => `<p><b>${r.u ? `<a${out(r.u)}>${esc(r.t)}</a>` : esc(r.t)}</b>${esc(r.d)}${r.y ? ', ' + r.y : ''}</p>`).join(''),
