@@ -50,7 +50,7 @@ const AWARDS = [
   {t: "Women’s Health Hackathon", d: "2nd place", made: "PeriodCare", proof: "proof-4.jpg", k: "Hackathon"},
   {t: "Co-Creating with GPT-5", d: "Most liked post, 780+ teams", made: "Aurora AI", proof: "proof-5.jpg", k: "Hackathon"},
   {t: "Aria & Allegro Multimodal", d: "Top 6 of 60+ teams", made: "Pulse & Prism", proof: "proof-6.jpg", k: "Hackathon"},
-  {t: "AsterHacks 2025", d: "Asters Achievement Award, top 30", u: "https://asterhacks-2025.devpost.com/", k: "Hackathon"},
+  {t: "AsterHacks 2025", d: "Asters Achievement Award, top 30", proof: "proof-asterhacks.jpg", event: "https://asterhacks-2025.devpost.com/", k: "Hackathon"},
   {t: "Solafune Award, US$1,000", d: "For a write-up on predicting rain from satellites", y: 2026, k: "Award", u: "https://community.solafune.com/competitions/f87811b8-1964-4f4b-84b3-6fddd67ec4b1?menu=discussion&topicId=70544ec9-0e55-4bea-8f0c-078e5f49d845"},
   {t: "Kaggriculture", d: "Bronze, 1,010th of 10,000+ teams", y: 2026, k: "Award", u: "https://www.kaggle.com/certification/competitions/qasminumber/kaggriculture"},
   {t: "UC Berkeley CALICO", d: "Bronze tier, with team BeTa Force", proof: "proof-7.jpg", k: "Contest"},
