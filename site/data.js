@@ -55,7 +55,7 @@ const AWARDS = [
   {t: "Kaggriculture", d: "Bronze, 1,010th of 10,000+ teams", y: 2026, k: "Award", u: "https://www.kaggle.com/certification/competitions/qasminumber/kaggriculture"},
   {t: "UC Berkeley CALICO", d: "Bronze tier, with team BeTa Force", proof: "proof-7.jpg", k: "Contest"},
   {t: "Harvard CS50x Puzzle Day", d: "Completed, 2025", proof: "proof-8.jpg", k: "Contest", check: "https://cs50.harvard.edu/certificates/e9f7c238-bbd4-4277-94fe-a6b30836cc7f"},
-  {t: "Meta Hacker Cup", d: "Reached Round 1", proof: "proof-9.jpg", k: "Contest"},
+  {t: "Meta Hacker Cup", d: "Round 2 in 2024, Round 1 in 2025", proof: "proof-9.jpg", k: "Contest"},
   {t: "MIT Winter Informatics", d: "65th, with team BeTa Degree", proof: "proof-10.jpg", k: "Contest"},
   {t: "Advent of Code 2024", d: "2nd in Pakistan", proof: "proof-11.jpg", k: "Contest"},
   {t: "NASA Space Apps Challenge 2025", d: "Galactic Problem Solver", proof: "proof-nasa-2025.jpg", k: "Part"},
