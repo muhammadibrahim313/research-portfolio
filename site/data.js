@@ -78,7 +78,7 @@ const MADE = [
   {t: "Global Buyer Scout", d: "A tool for identifying potential buyers in international markets.", code: "https://github.com/muhammadibrahim313/Global_Buyer_Scout", y: 2025},
   {t: "Humans to Mars", d: "A simulation of the decisions involved in settling on Mars. Second place at AIstronauts.", pic: "app-humans-to-mars.webp", demo: "https://marsapp.streamlit.app/", code: "https://github.com/muhammadibrahim313/Humans-to-Mars", y: 2025},
   {t: "WordSprint plugin", d: "A maintenance notice for WordPress that you switch on page by page. Second place at WordSprint.", code: "https://github.com/muhammadibrahim313/WP-Maintenance-Pro"},
-  {t: "Pulse & Prism", d: "Turns a few words into a video: it writes a poem, reads it aloud and makes the pictures.", code: "https://github.com/bilal77511/aria-and-allegro-hackathon"},
+  {t: "Pulse & Prism", d: "Turns a few words into a video: it writes a poem, reads it aloud and makes the pictures.", pic: "app-pulse-prism.webp", demo: "https://aria-and-allegro-hack.streamlit.app/", code: "https://github.com/muhammadibrahim313/aria-and-allegro-hackathon"},
   {t: "Legal Buddy", d: "Reads legal documents: a summary, the risks, and answers to your questions.", pic: "app-legal-buddy.webp", demo: "https://legal-buddy-v3-frontend-deployed.vercel.app/", code: "https://github.com/muhammadibrahim313/legalbuddy-black-ponds-hack", y: 2025},
   {t: "AI Post Creator", d: "Give it a news topic. It looks into the story, checks it and writes the post.", pic: "app-ai-post-creator.webp", demo: "https://ai-post-creator2-btaji.streamlit.app/", code: "https://github.com/muhammadibrahim313/AI-Post-Creator2", y: 2024},
   {t: "Sehat Connect", d: "A prototype for virtual health and nutrition consultations.", pic: "app-sehat-connect.webp", demo: "https://sehat-connect-b-taji.streamlit.app/", code: "https://github.com/muhammadibrahim313/Sehat-Connect", y: 2025},
@@ -119,7 +119,7 @@ const ROOMS = [
   {t: "UET Lahore", d: "Guest talk on generative AI and agents", u: "https://www.uet.edu.pk/", y: 2025, proof: "proof-uet.jpg", linkedin: "https://www.linkedin.com/in/ibrahimqasmi313/overlay/Certifications/1310618744/treasury/?profileId=ACoAAEfTrjcBlb-ZwzHbQjBxva8tKrQskChp8Ws"},
   {t: "DataKind", d: "Volunteer data scientist, financial inclusion", u: "https://www.datakind.org/", y: 2025, proof: "proof-datakind.jpg"},
   {t: "iCodeGuru", d: "Trainer and moderator for 500+ students", u: "https://icode.guru/", y: "2024 to 2025", links: [["Python", "https://github.com/muhammadibrahim313/Python-Deep-Dive-Course"], ["Data science", "https://github.com/muhammadibrahim313/Start-Your-Data-Science-Journey"], ["Algorithms", "https://github.com/muhammadibrahim313/Learn-Data-Structures-and-Algorithms-from-Scratch"], ["Generative AI", "https://github.com/muhammadibrahim313/genai-cohort-labs"]]},
-  {t: "Data Seekho", d: "Webinars on learning through Kaggle", u: "https://dataseekho.com/"},
+  {t: "Data Seekho", d: "Webinars on learning through Kaggle", u: "https://dataseekho.com/", y: 2025, links: [["How to master Kaggle", "https://www.youtube.com/watch?v=gAiWzB0RuLs"]]},
 ];
 
 const WRITING = [
