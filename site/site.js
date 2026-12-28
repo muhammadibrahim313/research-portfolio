@@ -116,10 +116,12 @@ $('#another').onclick = () => { touched = true; ask = (ask + 1) % TOKENS.q.lengt
 /* ---------- lists ---------- */
 $$('[data-proof]').forEach(b => b.onclick = () => { const d = $('#proof'); $('img', d).src = file(b.dataset.proof); $('img', d).alt = 'Certificate: ' + b.textContent; $('p', d).textContent = b.textContent; d.showModal(); });
 $('#proof').onclick = e => (e.target.id === 'proof' || e.target.tagName === 'BUTTON') && $('#proof').close();
-const card = i => { const m = MADE[i]; $$('#names a').forEach((b, j) => b.classList.toggle('on', i === j)); $('#card').innerHTML = `<h3>${esc(m.t)}</h3><p>${esc(m.d)}</p>${m.demo && !naps(m) ? `<a${out(m.demo)}>${/doi|zenodo/.test(m.demo) ? 'Data' : /pypi/.test(m.demo) ? 'Install' : 'Open it'}</a>` : ''}${m.code ? `<a${out(m.code)}>Code</a>` : ''}${naps(m) ? `<a${out(m.demo)}>Wake it up</a><small>Asleep until you open it. Takes a minute.</small>` : ''}`; };
+const card = i => { const m = MADE[i]; $$('#names a').forEach((b, j) => b.classList.toggle('on', i === j)); $('#card').innerHTML = `<h3>${esc(m.t)}</h3><p>${esc(m.d)}</p>${m.demo && !naps(m) ? `<a${out(m.demo)}>${/doi|zenodo/.test(m.demo) ? 'Data' : /pypi/.test(m.demo) ? 'Install' : 'Open it'}</a>` : ''}${m.code ? `<a${out(m.code)}>Code</a>` : ''}${naps(m) ? `<a${out(m.demo)}>Wake it up</a><small>Asleep until you open it. Takes a minute.</small>` : ''}`; level(i); };
+// Beside the names, the text stands level with the name it belongs to. On a phone it stays above them.
+const level = i => { const c = $('#card'), a = $$('#names a')[i], b = $('.bench'); c.style.translate = innerWidth > 820 ? `0 ${Math.max(0, Math.min(a.getClientRects()[0].top - b.getBoundingClientRect().top, b.offsetHeight - c.offsetHeight + 90))}px` : ''; };
 // Mouse: point to read, click to open. Touch: tap to read, then open it from the card.
-let touch = false; addEventListener('pointerdown', e => touch = e.pointerType !== 'mouse', true);
-$$('#names a').forEach((b, i) => { b.onpointerenter = e => e.pointerType === 'mouse' && card(i); b.onfocus = () => card(i); b.onclick = e => { if (touch) { e.preventDefault(); card(i); } }; }); card(0);
+let rest, touch = false; addEventListener('pointerdown', e => touch = e.pointerType !== 'mouse', true);
+$$('#names a').forEach((b, i) => { b.onpointermove = e => { clearTimeout(rest); if (e.pointerType === 'mouse' && !b.classList.contains('on')) rest = setTimeout(card, 70, i); }; b.onpointerleave = () => clearTimeout(rest); b.onfocus = () => card(i); b.onclick = e => { if (touch) { e.preventDefault(); card(i); } }; }); card(0);
 const voice = i => { $$('#voices button').forEach((b, j) => b.classList.toggle('on', i === j)); $('#voice').className = QUOTES[i].q.length > 210 ? 'long' : ''; $('#voice').innerHTML = `<span>${esc(QUOTES[i].q)}</span>`; };
 $$('#voices button').forEach((b, i) => { b.onpointerenter = e => e.pointerType === 'mouse' && voice(i); b.onfocus = b.onclick = () => voice(i); }); voice(0);
 
@@ -148,7 +150,7 @@ document.fonts.ready.then(async () => {
   seen([$('.bill')], async () => { for (const l of ['English', 'Urdu']) { if (touched) return; await say(l); await new Promise(r => setTimeout(r, calm ? 0 : 1900)); } });
   const names = () => { paint($('#name-en'), TOKENS.name.en, 'en'); paint($('#name-ur'), TOKENS.name.ur, 'ur', { tall: 1.62, shift: -.2 }); };
   seen([$('.names2')], names, { threshold: .3 });
-  let w = innerWidth, t; addEventListener('resize', () => { if (w === innerWidth) return; w = innerWidth; clearTimeout(t); t = setTimeout(() => { say(lang, { count: false }); names(); }, 120); });
+  let w = innerWidth, t; addEventListener('resize', () => { if (w === innerWidth) return; w = innerWidth; clearTimeout(t); t = setTimeout(() => { say(lang, { count: false }); names(); level($$('#names a').findIndex(a => a.classList.contains('on'))); }, 120); });
 });
 
 /* ---------- links to sections of the site before December 2026 ---------- */
