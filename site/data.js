@@ -73,7 +73,7 @@ const MADE = [
   {t: "Global Buyer Scout", d: "A tool for identifying potential buyers in international markets.", code: "https://github.com/muhammadibrahim313/Global_Buyer_Scout", y: 2025},
   {t: "Humans to Mars", d: "A simulation of the decisions involved in settling on Mars. Second place at AIstronauts.", demo: "https://marsapp.streamlit.app/", code: "https://github.com/muhammadibrahim313/Humans-to-Mars", y: 2025},
   {t: "WordSprint plugin", d: "A maintenance notice for WordPress that you switch on page by page. Second place at WordSprint.", code: "https://github.com/muhammadibrahim313/WP-Maintenance-Pro"},
-  {t: "Pulse & Prism", d: "Turns a few words into a video: it writes a poem, reads it aloud and makes the pictures.", demo: "https://pulse-and-prism.streamlit.app/", code: "https://github.com/bilal77511/aria-and-allegro-hackathon"},
+  {t: "Pulse & Prism", d: "Turns a few words into a video: it writes a poem, reads it aloud and makes the pictures.", code: "https://github.com/bilal77511/aria-and-allegro-hackathon"},
   {t: "Legal Buddy", d: "Reads legal documents: a summary, the risks, and answers to your questions.", demo: "https://legal-buddy-v3-frontend-deployed.vercel.app/", code: "https://github.com/muhammadibrahim313/legalbuddy-black-ponds-hack", y: 2025},
   {t: "AI Post Creator", d: "Give it a news topic. It looks into the story, checks it and writes the post.", demo: "https://ai-post-creator2-btaji.streamlit.app/", code: "https://github.com/muhammadibrahim313/AI-Post-Creator2", y: 2024},
   {t: "Sehat Connect", d: "A prototype for virtual health and nutrition consultations.", demo: "https://sehat-connect-b-taji.streamlit.app/", code: "https://github.com/muhammadibrahim313/Sehat-Connect", y: 2025},
