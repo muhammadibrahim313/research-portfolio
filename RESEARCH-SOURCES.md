@@ -81,3 +81,4 @@ Destination checks:
 - Code in Place X is selection only, not completed teaching or university employment.
 - PEC describes a cohort serving 2,000+ and 330+ submissions, not personally teaching every individual or 65 teams.
 - Medium profile URLs are explicitly labeled Medium profile. The legitimate Devpost username oppoibrahim23 is preserved.
+- Certificates added on 28 December 2026 were supplied by the owner: NASA Space Apps 2025 (participant) and 2026 (local judge), NVIDIA ODSC Hackathon, United Hacks V4, Cohere Labs ML Summer School, DataKind, Pakistan Engineering Council and UET Lahore. Participation is listed apart from prizes. The issuer's page confirms the Pakistan Engineering Council certificate ID.

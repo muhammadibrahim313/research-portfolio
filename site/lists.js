@@ -15,7 +15,7 @@ const db = x => x.toFixed(2).replace('-', '−');
 const about = n => { const s = 10 ** (String(n).length - 2); return (Math.floor(n / s) * s).toLocaleString('en') + '+'; };
 const nth = n => n + (n % 100 > 10 && n % 100 < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th'), big = Math.max(...KAGGLE.map(k => k.of));
 
-// Free Streamlit apps fall asleep when nobody uses them, and then a visitor sees only a button. For these the name opens the code, and the app has its own link.
+// A free Streamlit app can need a minute to start. For these the name opens the code, and the card has the demo.
 const naps = m => /streamlit\.app/.test(m.demo || ''), door = m => naps(m) ? m.code || m.demo : m.demo || m.code;
 
 /* Everything on the page, grouped for search. Built from the same lists, so nothing is typed twice. */
@@ -38,11 +38,11 @@ const PARTS = {
   ecg: () => '<div class="beat head"><span></span><span>Classic tracing</span><span>Our pipeline</span></div>' + [['clean', 'Clean scan', -1.95, 25.7], ['phone', 'Phone photo', -6.25, 25.66], ['screen', 'Photo of a screen', -7.17, 25.24], ['stained', 'Stained', -5.84, 25.5], ['damaged', 'Badly damaged', -5.12, 25.67]]
   .map(([f, t, a, b]) => `<div class="beat"><div>${t}<img src="${file(`ecg-${f}.jpg`)}" width="1000" height="168" alt="ECG trace, ${t.toLowerCase()}" loading="lazy"></div><em>${db(a)}</em><em><mark>${db(b)}</mark></em></div>`).join(''),
   field: () => KAGGLE.map(k => `<div class="run"><b>${nth(k.rank)}</b><div><p><strong>${esc(k.t)}</strong><span>of ${about(k.of)} teams${k.medal ? ', ' + k.medal.toLowerCase() : ''}</span>${k.links.map(([t, u]) => `<a${out(u)}>${t}</a>`).join('')}</p><p>${esc(k.say)}</p><i data-draw style="--w:${k.of / big};--r:${k.rank / k.of}"></i></div></div>`).join(''),
-  awards: () => [['Hackathon', 'Hackathons'], ['Contest', 'Programming contests'], ['Award', 'More awards']].map(([k, h]) => `<div><h3>${h}</h3><ul>${AWARDS.filter(a => a.k === k).map(a => `<li>${a.proof ? `<button data-proof="${a.proof}">${esc(a.t)}</button>` : `<a${out(a.u)}>${esc(a.t)}</a>`}<span>${esc(a.d)}${a.made ? ', with ' + esc(a.made) : ''}</span></li>`).join('')}</ul></div>`).join(''),
+  awards: () => [[['Hackathon', 'Hackathons']], [['Contest', 'Programming contests']], [['Award', 'More awards'], ['Part', 'Also took part in']]].map(col => `<div>${col.map(([k, h]) => `<h3>${h}</h3><ul>${AWARDS.filter(a => a.k === k).map(a => `<li>${a.proof ? `<button data-proof="${a.proof}">${esc(a.t)}</button>` : `<a${out(a.u)}>${esc(a.t)}</a>`}<span>${esc(a.d)}${a.made ? ', with ' + esc(a.made) : ''}</span></li>`).join('')}</ul>`).join('')}</div>`).join(''),
   names: () => MADE.map((m, i) => `<a${door(m) ? out(door(m)) : ' tabindex="0"'}>${esc(m.t)}</a>`).join(', ') + '.',
   lessons: () => LESSONS.map(l => `<li><a${out(l.u)}>${esc(l.t)}</a><span>${l.len}</span><span><a${out(l.slides)}>Slides</a>&ensp;<a${out(l.notes)}>Notes</a></span></li>`).join(''),
   voices: () => QUOTES.map((q, i) => `<span><button>${esc(q.by)}</button>${i < QUOTES.length - 1 ? ',' : '.'}</span>`).join(' '),
-  rooms: () => ROOMS.map(r => `<p><b>${r.u ? `<a${out(r.u)}>${esc(r.t)}</a>` : esc(r.t)}</b>${esc(r.d)}${r.y ? ', ' + r.y : ''}${r.cert ? `. <a${out(r.cert)}>Certificate</a>` : ''}</p>`).join(''),
+  rooms: () => ROOMS.map(r => `<p><b>${r.u ? `<a${out(r.u)}>${esc(r.t)}</a>` : esc(r.t)}</b>${esc(r.d)}${r.y ? ', ' + r.y : ''}${r.proof ? ` <button data-proof="${r.proof}">Certificate</button>` : ''}</p>`).join(''),
   jobs: () => JOBS.map(j => `<dt>${j.y}</dt><dd><b>${esc(j.t)}</b>, ${esc(j.d)}</dd>`).join(''),
   langs: () => [['English', 1], ...Object.entries(TOKENS.ter)].sort((a, b) => a[1] - b[1]).map(([l, v]) => `<button class="lang" data-l="${l}" aria-pressed="false" style="--v:${v}"><span>${l}</span><i></i><em>${v.toFixed(2)}×</em></button>`).join('')
 };

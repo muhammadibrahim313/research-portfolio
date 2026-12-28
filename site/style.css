@@ -117,7 +117,7 @@ a.paper:is(:hover,:focus-visible,:target) b span{background-size:100% 90%}
 .run i.in{background-size:100% 100%}
 .run i::after{content:"";position:absolute;top:-.2rem;bottom:-.2rem;left:calc(var(--r)*100%);width:3px;background:var(--ink)}
 .awards{display:grid;grid-template-columns:repeat(3,30%);justify-content:space-between;margin-top:clamp(3rem,6vw,8rem)}
-.awards h3{margin-bottom:1rem}
+.awards h3{margin-bottom:1rem}.awards ul+h3{margin-top:2.2rem}
 .awards li{padding-block:.42rem;line-height:1.35}
 .awards li span{display:block;color:var(--soft)}
 .awards button,.awards a{font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
@@ -129,10 +129,12 @@ a.paper:is(:hover,:focus-visible,:target) b span{background-size:100% 90%}
 .names a:is(:hover,.on){background-size:100% 88%}
 @media (hover:hover){.names:hover a:not(:hover){color:#a3a3a3}}
 @media (min-width:821px){#names a{white-space:nowrap}}
-.card{border-top:2px solid var(--ink);padding-top:1rem;transition:translate .35s var(--ease)}
+.card{display:flex;flex-direction:column;gap:1.3rem;transition:translate .35s var(--ease)}.card.up{flex-direction:column-reverse}
+.card>div{border-top:2px solid var(--ink);padding-top:1rem}
+.card .go{display:inline-block;border:2px solid var(--navy);background:var(--navy);color:#fff;font-weight:600;text-decoration:none;padding:.42rem 1.15rem .32rem;margin:0 .6rem 0 0;transition:background .2s,color .2s}
+.card .code{background:none;color:var(--navy)}.card .go:hover{background:var(--research);border-color:var(--research);color:#131313}
+.peek{display:block;overflow:hidden;border:1px solid var(--line)}.peek img{display:block;width:100%;height:auto;transition:scale .5s var(--ease)}.peek:hover img{scale:1.04}
 .card p{margin-block:.6rem 1rem;font-size:1.12rem}
-.card a{margin-right:1.1em}
-.card small{display:block;margin-top:.7rem;font-size:.95rem;line-height:1.4;color:var(--soft)}
 
 /* teaching */
 .teach{background:var(--navy);color:#fff;--ink:#fff;--soft:#c9d6e6;margin-top:clamp(4.5rem,9vw,12rem);padding-bottom:clamp(4.5rem,8vw,11rem);isolation:isolate}
@@ -147,7 +149,8 @@ a.paper:is(:hover,:focus-visible,:target) b span{background-size:100% 90%}
 .mentor p{margin-top:1.1rem;font-size:1.12rem}
 .book{display:inline-block;background:#fff;color:var(--navy);font-weight:600;font-size:1.12rem;padding:.75rem 1.4rem .65rem;text-decoration:none}.book:hover{background:var(--research);color:#131313}
 .rooms{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr));gap:1.4rem 5%;margin-top:clamp(2.5rem,5vw,6rem);border-top:2px solid var(--ink);padding-top:1.2rem}
-.rooms b{font-weight:600;display:block}
+.rooms b{font-weight:600;display:block}.rooms button{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+dialog p a{margin-left:1em}
 
 /* index */
 .find{display:grid;grid-template-columns:auto 1fr;align-items:baseline;gap:0 4%}
@@ -250,7 +253,7 @@ header nav a:last-child svg{left:auto;right:0;transform:translateY(-.7rem) rotat
   .run>b{margin-bottom:.4rem}
   #lessons li{grid-template-columns:1fr auto;gap:.2rem 1em}#lessons li span:last-child{grid-column:1/-1}
   .voices{gap:1.6rem}.shelf ul{columns:1}
-  .lang{height:2.05rem}.card{position:sticky;top:0;z-index:2;translate:0;order:-1;background:#fff;min-height:12rem;padding-block:.8rem}.card p{margin-block:.35rem .5rem;line-height:1.35}
+  .lang{height:2.05rem}.card{position:sticky;top:0;z-index:2;translate:0;order:-1;background:#fff;min-height:12rem;padding-block:.8rem;border-top:2px solid var(--ink);display:grid;grid-template-columns:1fr;align-content:start;gap:1rem}.card:has(.peek){grid-template-columns:1fr 36%}.peek{align-self:start;margin-top:.3rem}.card>div{border:0;padding:0}.card p{margin-block:.35rem .5rem;line-height:1.35}
   .jobs img{width:38%;margin-bottom:1.4rem}.jobs dl{grid-template-columns:1fr;gap:0}.jobs dd{padding-bottom:.9rem}
   .tray{bottom:5.2rem;width:max-content}
   footer{padding-bottom:7rem}
