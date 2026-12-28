@@ -43,13 +43,14 @@ const KAGGLE = [
 ];
 
 const AWARDS = [
-  {t: "Cursor × Replit", d: "1st of 100+ teams", made: "PeriodCare", proof: "proof-0.jpg", k: "Hackathon"},
+  {t: "Cursor × Replit", d: "1st of 100+ teams", made: "PeriodCare", proof: "proof-0.jpg", event: "https://starfieldlabs.ai/ai-hackathons/replit-and-cursor-hackathon", k: "Hackathon"},
   {t: "AIstronauts: Space Agents on a Mission", d: "2nd of 120+ teams", made: "Humans to Mars", proof: "proof-1.jpg", k: "Hackathon"},
   {t: "WordSprint", d: "2nd place", made: "WordSprint Hack Plugin", proof: "proof-2.jpg", k: "Hackathon"},
   {t: "ULEFUSA Generative AI Training", d: "1st place", made: "Dr. Well", proof: "proof-3.jpg", k: "Hackathon"},
   {t: "Women’s Health Hackathon", d: "2nd place", made: "PeriodCare", proof: "proof-4.jpg", k: "Hackathon"},
   {t: "Co-Creating with GPT-5", d: "Most liked post, 780+ teams", made: "Aurora AI", proof: "proof-5.jpg", k: "Hackathon"},
   {t: "Aria & Allegro Multimodal", d: "Top 6 of 60+ teams", made: "Pulse & Prism", proof: "proof-6.jpg", k: "Hackathon"},
+  {t: "AsterHacks 2025", d: "Asters Achievement Award, top 30", u: "https://asterhacks-2025.devpost.com/", k: "Hackathon"},
   {t: "Solafune Award, US$1,000", d: "For a write-up on predicting rain from satellites", y: 2026, k: "Award", u: "https://community.solafune.com/competitions/f87811b8-1964-4f4b-84b3-6fddd67ec4b1?menu=discussion&topicId=70544ec9-0e55-4bea-8f0c-078e5f49d845"},
   {t: "Kaggriculture", d: "Bronze, 1,010th of 10,000+ teams", y: 2026, k: "Award", u: "https://www.kaggle.com/certification/competitions/qasminumber/kaggriculture"},
   {t: "UC Berkeley CALICO", d: "Bronze tier, with team BeTa Force", proof: "proof-7.jpg", k: "Contest"},
@@ -117,7 +118,7 @@ const ROOMS = [
   {t: "WebMind Innovation Hackathon", d: "Lead organiser and judge. 256 participants", u: "https://webmind-innovation-hackathon.devpost.com/", y: 2025},
   {t: "UET Lahore", d: "Guest talk on generative AI and agents", u: "https://www.uet.edu.pk/", y: 2025, proof: "proof-uet.jpg", linkedin: "https://www.linkedin.com/in/ibrahimqasmi313/overlay/Certifications/1310618744/treasury/?profileId=ACoAAEfTrjcBlb-ZwzHbQjBxva8tKrQskChp8Ws"},
   {t: "DataKind", d: "Volunteer data scientist, financial inclusion", u: "https://www.datakind.org/", y: 2025, proof: "proof-datakind.jpg"},
-  {t: "iCodeGuru", d: "Workshops in Python, algorithms and AI. 500+ students", u: "https://icode.guru/", y: 2024},
+  {t: "iCodeGuru", d: "Trainer and moderator for 500+ students", u: "https://icode.guru/", y: "2024 to 2025", links: [["Python", "https://github.com/muhammadibrahim313/Python-Deep-Dive-Course"], ["Data science", "https://github.com/muhammadibrahim313/Start-Your-Data-Science-Journey"], ["Algorithms", "https://github.com/muhammadibrahim313/Learn-Data-Structures-and-Algorithms-from-Scratch"], ["Generative AI", "https://github.com/muhammadibrahim313/genai-cohort-labs"]]},
   {t: "Data Seekho", d: "Webinars on learning through Kaggle", u: "https://dataseekho.com/"},
 ];
 

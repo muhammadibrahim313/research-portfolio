@@ -23,7 +23,7 @@ const SHELVES = [
   ['research', 'Papers', PAPERS.map(p => ({ t: p.q, d: p.at, u: p.u, x: p.t + ' ' + (p.by || '') }))],
   ['compete', 'Competitions', [...KAGGLE.map(k => ({ t: k.t, d: `${nth(k.rank)} of ${about(k.of)} teams`, u: k.links[0]?.[1], x: k.say + ' kaggle ' + k.medal })), ...AWARDS.map(a => ({ t: a.t, d: a.d, u: a.u, y: a.y, proof: a.proof, x: a.k + ' ' + (a.made || '') }))]],
   ['build', 'Projects', MADE.map(m => ({ t: m.t, d: m.d, u: door(m), y: m.y }))],
-  ['teach', 'Lessons and talks', [...LESSONS.map(l => ({ t: l.t, d: 'Research lesson, ' + l.len, u: l.u, y: 2026, x: 'urdu hindi video' })), ...ROOMS]],
+  ['teach', 'Lessons and talks', [...LESSONS.map(l => ({ t: l.t, d: 'Research lesson, ' + l.len, u: l.u, y: 2026, x: 'urdu hindi video' })), ...ROOMS.map(r => ({ ...r, x: (r.links || []).map(l => l[0]).join(' ') }))]],
   ['write', 'Writing', WRITING.map(w => ({ ...w, y: '' }))],
   ['compete', 'Notebooks and data', SHELF]
 ];
@@ -42,7 +42,7 @@ const PARTS = {
   names: () => MADE.map((m, i) => `<a${door(m) ? out(door(m)) : ' tabindex="0"'}>${esc(m.t)}</a>`).join(', ') + '.',
   lessons: () => LESSONS.map(l => `<li><a${out(l.u)}>${esc(l.t)}</a><span>${l.len}</span><span><a${out(l.slides)}>Slides</a>&ensp;<a${out(l.notes)}>Notes</a></span></li>`).join(''),
   voices: () => QUOTES.map((q, i) => `<span><button>${esc(q.by)}</button>${i < QUOTES.length - 1 ? ',' : '.'}</span>`).join(' '),
-  rooms: () => ROOMS.map(r => `<p><b>${r.u ? `<a${out(r.u)}>${esc(r.t)}</a>` : esc(r.t)}</b>${esc(r.d)}${r.y ? ', ' + r.y : ''}${r.proof ? ` <button data-proof="${r.proof}">Certificate</button>` : ''}</p>`).join(''),
+  rooms: () => ROOMS.map(r => `<p><b>${r.u ? `<a${out(r.u)}>${esc(r.t)}</a>` : esc(r.t)}</b>${esc(r.d)}${r.y ? ', ' + r.y : ''}${r.proof ? ` <button data-proof="${r.proof}">Certificate</button>` : ''}${r.links ? ` <span class="more">${r.links.map(([t, u]) => `<a${out(u)}>${esc(t)}</a>`).join('')}</span>` : ''}</p>`).join(''),
   jobs: () => JOBS.map(j => `<dt>${j.y}</dt><dd><b>${esc(j.t)}</b>, ${esc(j.d)}</dd>`).join(''),
   langs: () => [['English', 1], ...Object.entries(TOKENS.ter)].sort((a, b) => a[1] - b[1]).map(([l, v]) => `<button class="lang" data-l="${l}" aria-pressed="false" style="--v:${v}"><span>${l}</span><i></i><em>${v.toFixed(2)}×</em></button>`).join('')
 };
