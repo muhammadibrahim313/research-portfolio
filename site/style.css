@@ -149,7 +149,7 @@ a.paper:is(:hover,:focus-visible,:target) b span{background-size:100% 90%}
 .mentor p{margin-top:1.1rem;font-size:1.12rem}
 .book{display:inline-block;background:#fff;color:var(--navy);font-weight:600;font-size:1.12rem;padding:.75rem 1.4rem .65rem;text-decoration:none}.book:hover{background:var(--research);color:#131313}
 .rooms{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr));gap:1.4rem 5%;margin-top:clamp(2.5rem,5vw,6rem);border-top:2px solid var(--ink);padding-top:1.2rem}
-.rooms b{font-weight:600;display:block}.rooms .more{display:block}.rooms .more a{margin-right:.9em}.rooms button{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+.rooms b{font-weight:600;display:block}.rooms .more{display:block}.rooms .more a{display:inline-block;margin-right:.9em}.rooms button{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
 dialog p a{margin-left:1em}
 
 /* index */
