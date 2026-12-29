@@ -99,6 +99,9 @@ const MADE = [
   {t: "SPOT Connect", d: "Time-series analysis for anticipating network outages.", pic: "app-spot-connect.webp", demo: "https://spotconnect-two.vercel.app/", code: "https://github.com/muhammadibrahim313/SPOT-CONNECT", y: 2025},
   {t: "NemoTron Fine-tuning", d: "A fine-tuning project using NVIDIA NeMo.", code: "https://github.com/muhammadibrahim313/Nvidia-ODSC-Hackathon", y: 2025},
   {t: "TechFlow AI", d: "Shopping on WhatsApp by voice note, in your own language. This demo shows the idea.", pic: "app-techflow-ai.webp", code: "https://github.com/muhammadibrahim313/Tech-Flow-ai", y: 2025},
+  {t: "Clinic Que", d: "Patients join the queue of a free clinic by text message, and see their place in it.", code: "https://github.com/muhammadibrahim313/Clinic_Que", y: 2025},
+  {t: "VibeArchitect CLI", d: "Writes code from your voice. You approve each step with a gesture.", code: "https://github.com/HassanMehmood413/VibeArchitect-CLI", y: 2025},
+  {t: "AutoShip", d: "Moves products from Amazon to eBay in one click.", demo: "https://auto-ship-frontend.vercel.app/", code: "https://github.com/HassanMehmood413/AutoShip", y: 2025},
   {t: "Agent Force", d: "Type a question. A team of AI agents researches it, and one of them writes the report.", code: "https://github.com/muhammadibrahim313/Agent-Force-", y: 2025},
 ];
 
