@@ -24,12 +24,14 @@ const SHELVES = [
   ['compete', 'Competitions', [...KAGGLE.map(k => ({ t: k.t, d: `${nth(k.rank)} of ${about(k.of)} teams`, u: k.links[0]?.[1], x: k.say + ' kaggle ' + k.medal })), ...AWARDS.map(a => ({ t: a.t, d: a.d, u: a.u, y: a.y, proof: a.proof, x: a.k + ' ' + (a.made || '') }))]],
   ['build', 'Projects', MADE.map(m => ({ t: m.t, d: m.d, u: door(m), y: m.y }))],
   ['teach', 'Lessons and talks', [...LESSONS.map(l => ({ t: l.t, d: 'Research lesson, ' + l.len, u: l.u, y: 2026, x: 'urdu hindi video' })), ...ROOMS.map(r => ({ ...r, x: (r.links || []).map(l => l[0]).join(' ') }))]],
+  ['write', 'News', NEWS.map(n => ({ t: n.t, d: n.y, u: n.u }))],
   ['write', 'Writing', WRITING.map(w => ({ ...w, y: '' }))],
   ['compete', 'Notebooks and data', SHELF]
 ];
 
 /* One entry per element id in index.html. */
 const PARTS = {
+  'news-list': () => NEWS.map(n => `<li><time>${esc(n.y)}</time><a${out(n.u)}>${esc(n.t)}</a></li>`).join(''),
   pens: () => Object.keys(PENS).map(pen).join(''),
   dock: () => Object.keys(PENS).map(pen).join(''),
   'topics-medical': () => topics(TOPICS.medical),

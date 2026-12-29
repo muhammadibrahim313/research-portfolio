@@ -1,4 +1,15 @@
 // Everything on the site comes from these lists. Add a line and the page updates itself.
+// News, newest first. Add a line at the top: it shows here and on ibrahimqasmi.com.
+const NEWS = [
+  {y: "December 2026", t: "I am one of the judges of the Teens in AI Global Challenge 2027", u: "https://teens-in-ai.devpost.com/"},
+  {y: "November 2026", t: "Our paper on extremist posts is out in Scientific Reports", u: "https://doi.org/10.1038/s41598-026-80011-4"},
+  {y: "November 2026", t: "Local judge at the NASA Space Apps Challenge", u: "https://research.ibrahimqasmi.com/assets/proof-nasa-2026.jpg"},
+  {y: "August 2026", t: "Five preprints in one month, on ECGs, children’s gait and language models", u: "https://research.ibrahimqasmi.com/#papers-list"},
+  {y: "August 2026", t: "The organisers of the CVPR gait challenge describe our method: 2nd in gait scoring", u: "https://arxiv.org/abs/2608.00356"},
+  {y: "July 2026", t: "Silver medal in NeuroGolf 2026, 26th of 2,900+ teams", u: "https://www.kaggle.com/certification/competitions/ibrahimqasimi/neurogolf-2026"},
+  {y: "June 2026", t: "My datasets reached number one in the world on Kaggle", u: "https://kaggle.ibrahimqasmi.com/journey"},
+];
+
 const PAPERS = [
   {q: "Can a model tell you when to trust it on extremist posts?", t: "DATE: domain-aware transformer ensembles for reliable extremism detection in social media", by: "With Zulqarnain Ali and five others", at: "Scientific Reports, 2026", s: "Published", u: "https://doi.org/10.1038/s41598-026-80011-4"},
   {q: "What does a model forget when you teach it something new?", t: "LoRA Rank as a Plasticity-Stability Lever: A Systematic Study of Catastrophic Forgetting in Sequential Fine-Tuning of Llama-3.1-8B", at: "SSRN, August 2026", s: "Preprints", u: "https://doi.org/10.2139/ssrn.7343678", id: "forget"},
