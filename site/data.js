@@ -42,6 +42,16 @@ const KAGGLE = [
   {t: "PhysioNet ECG digitization", rank: 141, of: 1428, medal: "Bronze medal", say: "Getting the signal back out of a photographed printout.", links: [["Certificate","https://www.kaggle.com/certification/competitions/ibrahimqasimi/physionet-ecg-image-digitization"]]},
 ];
 
+// My rank in Kaggle's datasets on the days I posted about it. Every rank is on the screenshot in that post.
+const CLIMB = [
+  {rank: 392, t: "Datasets Expert", y: "10 April 2024", u: "https://www.linkedin.com/posts/ibrahimqasmi313_kaggle-datasetexpert-keeplearning-share-7183846370456264706-vCpI/"},
+  {rank: 160, t: "Master in datasets and notebooks", y: "21 April 2024", u: "https://www.linkedin.com/posts/ibrahimqasmi313_2xmaster-share-7187654986653175809-OJ8o/"},
+  {rank: 97, t: "Master in discussions too", y: "26 April 2024", u: "https://www.linkedin.com/posts/ibrahimqasmi313_3x-share-7189575829926924290-SKzj/"},
+  {rank: 22, t: "Grandmaster in discussions and datasets", y: "7 May 2024", u: "https://www.linkedin.com/posts/ibrahimqasmi313_2xgrandmaster-share-7193641222299627520-w4IC/"},
+  {rank: 18, t: "Grandmaster in all three", y: "30 May 2024", u: "https://www.linkedin.com/posts/ibrahimqasmi313_1stpakistani-88th-python-share-7201843356413444098-rF8B/"},
+  {rank: 1, t: "Number one in the world", y: "4 June 2026", u: "https://www.linkedin.com/posts/ibrahimqasmi313_rank-1-globally-on-kaggle-i-am-a-youngest-activity-7468230944433340419-kPrz"},
+];
+
 const AWARDS = [
   {t: "Cursor × Replit", d: "1st of 100+ teams", made: "PeriodCare", proof: "proof-0.jpg", event: "https://starfieldlabs.ai/ai-hackathons/replit-and-cursor-hackathon", k: "Hackathon"},
   {t: "AIstronauts: Space Agents on a Mission", d: "2nd of 120+ teams", made: "Humans to Mars", proof: "proof-1.jpg", k: "Hackathon"},

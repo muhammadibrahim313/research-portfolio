@@ -9,7 +9,7 @@ const read = f => readFile(path.join(site, f), 'utf8');
 
 export async function load() {
   const code = (await Promise.all(['tokens.js', 'data.js', 'lists.js'].map(read))).join('\n');
-  return new Function(code + '\nreturn { PARTS, SHELVES, PAPERS, TOPICS, KAGGLE, AWARDS, MADE, LESSONS, ROOMS, WRITING, SHELF, QUOTES, JOBS, TOKENS };')();
+  return new Function(code + '\nreturn { PARTS, SHELVES, PAPERS, TOPICS, KAGGLE, CLIMB, AWARDS, MADE, LESSONS, ROOMS, WRITING, SHELF, QUOTES, JOBS, TOKENS };')();
 }
 
 export async function page() {
