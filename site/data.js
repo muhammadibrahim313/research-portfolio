@@ -264,8 +264,7 @@ const QUOTES = [
 
 const JOBS = [
   {y: "2025 to now", t: "Data scientist", d: "Blu Whale Studios, USA, remote"},
-  {y: "2025", t: "AI engineer", d: "reimagine.dev, remote, contract"},
   {y: "2024 to 2025", t: "AI engineer", d: "Grinda.ai, South Korea, remote"},
-  {y: "2023 to 2024", t: "Health data analyst", d: "Eminent Enterprise Pakistan"},
+  {y: "2024", t: "Health data analyst", d: "Eminent Enterprise Pakistan"},
   {y: "2022 to 2027", t: "BS Information Technology", d: "Four-year degree, expected in 2027. Bahauddin Zakariya University, at Government Graduate College Sahiwal. 3.50 of 4.00"},
 ];
