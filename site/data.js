@@ -255,7 +255,6 @@ const QUOTES = [
   {q: "I had some questions regarding Kaggle and Ibrahim cleared all my concerns. he gave me a full roadmap on how I can also become a Kaglle grandmaster. Thanks, Ibrahim for the time highly recommend.", by: "Muhammad Bilal"},
   {q: "I like how easy your session are. I use to be so unclear about research, now finding my way slowly, all thanks to you.", by: "Mahrukh Baig"},
   {q: "Had a great session with Ibrahim Qasmi Bhai. he was incredibly humble, kind, and genuinely helpful. Really appreciate his time and guidance", by: "Abdullah"},
-  {q: "i had a conversation with him about ML , his explanation is clear and easy to understand . it was a wonderful experience to have a conversation with Ai engineer like him", by: "Nuth Lovely"},
   {q: "I loved the way you answered all my questions and told me how to learn anything from scratch, how to be unbeatable, and how to strengthen the fundamentals, EDA, and Preprocessing. At last, how to learn by creating notebooks and participating in Kaggle competitions. I highly recommend @Ibrahim for building a career in Data Science.", by: "Ahmad Raza"},
   {q: "I had a very insightful conversation with Ibrahim he is an amazing mentor the way he elaborated strategies to achieve my goals was awesome I really enjoyed my session with him.", by: "Mohammad Hassan"},
   {q: "I just loved , how he explains the things to me, including importance of slow learning, machine learning, maths and statistics, Eda . I would highly suggest everyone to look up to him", by: "Jibransaleem"},
