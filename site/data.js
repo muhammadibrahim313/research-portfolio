@@ -248,19 +248,19 @@ const SHELF = [
 ];
 
 const QUOTES = [
+  {q: "Really enjoyed this session. It gave me a much clearer way to search the literature systematically and validate a research gap instead of just assuming one exists. Thank you!", by: "Muqadas Ejaz"},
   {q: "This call cleared all my confusion and gave me a direct road map as to how I should navigate my path. It was very insightful.", by: "Moses Opaleye"},
   {q: "Muhammed is a passionate AI Team leader who knows how to lead international teams towards success. He also knows how to mitigate the risks of cultural differences. His experience, his mindset and his dedication are an example to follow! Thank you Muhammed.", by: "Youssef Hariri"},
+  {q: "The session was very insightful. I especially appreciated the emphasis on validating research gaps using various resources rather than relying on assumptions.", by: "Maria Nadeem"},
   {q: "I had some questions regarding Kaggle and Ibrahim cleared all my concerns. he gave me a full roadmap on how I can also become a Kaglle grandmaster. Thanks, Ibrahim for the time highly recommend.", by: "Muhammad Bilal"},
+  {q: "I like how easy your session are. I use to be so unclear about research, now finding my way slowly, all thanks to you.", by: "Mahrukh Baig"},
   {q: "Had a great session with Ibrahim Qasmi Bhai. he was incredibly humble, kind, and genuinely helpful. Really appreciate his time and guidance", by: "Abdullah"},
-  {q: "I had a conversation with him about ML, his explanation is clear and easy to understand. It was a wonderful experience to have a conversation with AI engineer like him", by: "Mairaj Fatima"},
+  {q: "i had a conversation with him about ML , his explanation is clear and easy to understand . it was a wonderful experience to have a conversation with Ai engineer like him", by: "Nuth Lovely"},
   {q: "I loved the way you answered all my questions and told me how to learn anything from scratch, how to be unbeatable, and how to strengthen the fundamentals, EDA, and Preprocessing. At last, how to learn by creating notebooks and participating in Kaggle competitions. I highly recommend @Ibrahim for building a career in Data Science.", by: "Ahmad Raza"},
-  {q: "I had a very insightful conversation with Ibrahim he is an amazing mentor the way he elaborated strategies to achieve my goals was awesome I really enjoyed my session with him", by: "Mohammad Hassan"},
+  {q: "I had a very insightful conversation with Ibrahim he is an amazing mentor the way he elaborated strategies to achieve my goals was awesome I really enjoyed my session with him.", by: "Mohammad Hassan"},
   {q: "I just loved , how he explains the things to me, including importance of slow learning, machine learning, maths and statistics, Eda . I would highly suggest everyone to look up to him", by: "Jibransaleem"},
-  {q: "I really like Ibrahim's advice — it's clear, practical, and easy to follow", by: "Anonymous"},
-  {q: "I had a great experience during my 1:1 career consultation. In just 30 minutes, I received valuable guidance on career planning and hackathon strategies. The mentor provided me with a clear roadmap and practical advice that boosted my confidence and helped me see the right direction forward. Highly recommended for anyone looking for structured guidance and actionable insights!", by: "Sumbal Fatima"},
-  {q: "I had a great experience. I shared a query and received a comprehensive response within just a few hours. The guidance was clear, insightful, and highly valuable. I really appreciate the timely support and thoughtful advice, it made things so much easier for me.", by: "Muhammad Fasih"},
-  {q: "I loved the way you answered all my questions and told me how to learn anything from scratch, how to be unbeatable, and how to strengthen the fundamentals, EDA, and Preprocessing. At last, how to learn by creating notebooks and participating in Kaggle competitions. I highly recommend @ibrahim for building a career in Data Science.", by: "Muhammad Husnain"},
-  {q: "Loved the session", by: "Waqas Ishtiaq"},
+  {q: "I had a great experience during my 1:1 career consultation. In just 30 minutes, I received valuable guidance on career planning and hackathon strategies. The mentor provided me with a clear roadmap and practical advice that boosted my confidence and helped me see the right direction forward. Highly recommended for anyone looking for structured guidance and actionable insights!", by: "Shahbaz Akbar"},
+  {q: "He was insightful, practical, and straight to the point. His advice was clear, actionable, and left me feeling confident about my next steps. Highly recommended for anyone seeking result-driven guidance.", by: "Muhammad Husnain"},
 ];
 
 const JOBS = [
