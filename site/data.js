@@ -63,6 +63,7 @@ const AWARDS = [
   {t: "NASA Space Apps Challenge 2025", d: "Galactic Problem Solver", proof: "proof-nasa-2025.jpg", k: "Part"},
   {t: "NVIDIA ODSC Hackathon", d: "Certificate of accomplishment, 2024", made: "NemoTron Fine-tuning", proof: "proof-nvidia.jpg", k: "Part"},
   {t: "United Hacks V4", d: "Hackathon by Hack United, 2025", proof: "proof-united-hacks.jpg", k: "Part"},
+  {t: "LabLab.ai", d: "15 AI hackathons, and what I built at them", u: "https://ibrahimqasmi.com/#hackathons", k: "Part"},
   {t: "ML Summer School", d: "Cohere Labs Open Science Community, 2025", proof: "proof-cohere.jpg", k: "Part"},
 ];
 
