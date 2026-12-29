@@ -118,6 +118,7 @@ const ROOMS = [
   {t: "StormCost", d: "Co-host and judge. 35 teams on Kaggle", u: "https://www.kaggle.com/competitions/storm-cost/overview", y: 2026},
   {t: "Code in Place, Stanford", d: "Selected as a section leader", u: "https://codeinplace.stanford.edu/", y: 2026},
   {t: "Pakistan Engineering Council", d: "Trainer and judge. 2,000+ engineers, 330+ hackathon entries", u: "https://www.pec.org.pk/", y: 2025, proof: "proof-pec.jpg", check: "https://quiz.ideagist.com/ideagist-certificate/?cert_hash=d481db6de913a5f9", links: [["Class: a voice assistant", "https://www.youtube.com/watch?v=4gPhVVLUyEM"], ["Class: cleaning data and fine-tuning", "https://www.youtube.com/watch?v=k9wvxjB7Y-I"]]},
+  {t: "Higher Education Commission", d: "Led the practical on AI agents, with n8n and CrewAI", y: 2025, links: [["Workflow", "https://github.com/muhammadibrahim313/Genai-Class-n8n"], ["Slides", "https://github.com/HassanMehmood413/GenAI-Session-AgenticAI"]]},
   {t: "NASA Space Apps Challenge", d: "Local judge", u: "https://www.spaceappschallenge.org/", y: 2026, proof: "proof-nasa-2026.jpg"},
   {t: "WebMind Innovation Hackathon", d: "Lead organiser and judge. 256 participants", u: "https://webmind-innovation-hackathon.devpost.com/", y: 2025},
   {t: "UET Lahore", d: "Guest talk on generative AI and agents", u: "https://www.uet.edu.pk/", y: 2025, proof: "proof-uet.jpg", linkedin: "https://www.linkedin.com/in/ibrahimqasmi313/overlay/Certifications/1310618744/treasury/?profileId=ACoAAEfTrjcBlb-ZwzHbQjBxva8tKrQskChp8Ws"},
