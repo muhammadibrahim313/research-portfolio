@@ -13,6 +13,7 @@ for (const p of d.PAPERS) {
   assert.equal(Boolean(p.u), p.s !== 'In review', `Published papers and preprints need a link, papers in review must not have one: ${p.q}`);
 }
 for (const list of [d.PAPERS.map(p => p.q), d.MADE.map(m => m.t), d.KAGGLE.map(k => k.t)]) assert.equal(new Set(list).size, list.length, 'The same thing is listed twice');
+need(d.CLIMB, 'CLIMB', 'rank', 't', 'y', 'u'); d.CLIMB.forEach((c, i) => assert.ok(!i || c.rank < d.CLIMB[i - 1].rank, `${c.t}: the ranks should only get better`));
 d.KAGGLE.forEach(k => assert.ok(k.rank <= k.of, `${k.t}: rank is larger than the number of teams`));
 
 for (const [tag, href] of html.matchAll(/<a\b[^>]*?href="([^"]*)"[^>]*>/g)) {
