@@ -64,6 +64,7 @@ const AWARDS = [
   {t: "NVIDIA ODSC Hackathon", d: "Certificate of accomplishment, 2024", made: "NemoTron Fine-tuning", proof: "proof-nvidia.jpg", k: "Part"},
   {t: "United Hacks V4", d: "Hackathon by Hack United, 2025", proof: "proof-united-hacks.jpg", k: "Part"},
   {t: "LabLab.ai", d: "19 AI hackathons, with certificates and projects", u: "https://ibrahimqasmi.com/#hackathons", k: "Part"},
+  {t: "Devpost", d: "29 hackathons, 8 projects", u: "https://devpost.com/oppoibrahim23", k: "Part"},
   {t: "ML Summer School", d: "Cohere Labs Open Science Community, 2025", proof: "proof-cohere.jpg", k: "Part"},
 ];
 
