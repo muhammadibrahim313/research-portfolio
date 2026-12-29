@@ -116,7 +116,7 @@ $('#another').onclick = () => { touched = true; ask = (ask + 1) % TOKENS.q.lengt
 /* ---------- lists ---------- */
 $$('[data-proof]').forEach(b => b.onclick = () => {
   const d = $('#proof'), o = [...AWARDS, ...ROOMS].find(x => x.proof === b.dataset.proof) || { t: b.textContent };
-  $('img', d).src = file(b.dataset.proof); $('img', d).alt = 'Certificate: ' + o.t;
+  $('img', d).src = file(b.dataset.proof); $('img', d).alt = (o.label || 'Certificate') + ': ' + o.t;
   $('p', d).innerHTML = esc(o.t) + (o.check ? ` <a${out(o.check)}>Check it with the issuer</a>` : '') + (o.event ? ` <a${out(o.event)}>Event page</a>` : '') + (o.linkedin ? ` <a${out(o.linkedin)}>LinkedIn</a>` : ''); d.showModal();
 });
 $('#proof').onclick = e => (e.target.id === 'proof' || e.target.tagName === 'BUTTON') && $('#proof').close();

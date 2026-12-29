@@ -119,7 +119,7 @@ const ROOMS = [
   {t: "UET Lahore", d: "Guest talk on generative AI and agents", u: "https://www.uet.edu.pk/", y: 2025, proof: "proof-uet.jpg", linkedin: "https://www.linkedin.com/in/ibrahimqasmi313/overlay/Certifications/1310618744/treasury/?profileId=ACoAAEfTrjcBlb-ZwzHbQjBxva8tKrQskChp8Ws"},
   {t: "DataKind", d: "Volunteer data scientist, financial inclusion", u: "https://www.datakind.org/", y: 2025, proof: "proof-datakind.jpg"},
   {t: "iCodeGuru", d: "Trainer and moderator for 500+ students", u: "https://icode.guru/", y: "2024 to 2025", links: [["Python", "https://github.com/muhammadibrahim313/Python-Deep-Dive-Course"], ["Data science", "https://github.com/muhammadibrahim313/Start-Your-Data-Science-Journey"], ["Algorithms", "https://github.com/muhammadibrahim313/Learn-Data-Structures-and-Algorithms-from-Scratch"], ["Generative AI", "https://github.com/muhammadibrahim313/genai-cohort-labs"]]},
-  {t: "Data Seekho", d: "Webinars on learning through Kaggle", u: "https://dataseekho.com/", y: 2025, links: [["How to master Kaggle", "https://www.youtube.com/watch?v=gAiWzB0RuLs"]]},
+  {t: "Data Seekho", d: "Keynote speaker at Data Fest 2024, and a webinar on learning through Kaggle", u: "https://dataseekho.com/", y: 2025, proof: "proof-data-seekho.jpg", label: "Letter", links: [["How to master Kaggle", "https://www.youtube.com/watch?v=gAiWzB0RuLs"]]},
 ];
 
 const WRITING = [
