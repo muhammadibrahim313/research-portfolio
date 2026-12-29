@@ -52,7 +52,7 @@ const AWARDS = [
   {t: "Aria & Allegro Multimodal", d: "Top 6 of 60+ teams", made: "Pulse & Prism", proof: "proof-6.jpg", k: "Hackathon"},
   {t: "Daira 2025, FAST University", d: "Finalist, on campus", made: "Global Buyer Scout", proof: "proof-daira.jpg", more: ["shot-daira-1.jpg", "shot-daira-2.jpg"], k: "Hackathon"},
   {t: "Agentic Startup RAG-a-thon", d: "Palo Alto, 2025, one of us there and the rest online", made: "Legal Buddy", proof: "shot-rag-1.jpg", more: ["shot-rag-2.jpg", "shot-rag-3.jpg"], label: "Poster", event: "https://luma.com/ragathon", k: "Hackathon"},
-  {t: "AsterHacks 2025", d: "Asters Achievement Award, top 30", proof: "proof-asterhacks.jpg", event: "https://asterhacks-2025.devpost.com/", k: "Hackathon"},
+  {t: "AsterHacks 2025", d: "Asters Achievement Award, top 30", made: "TechFlow AI", proof: "proof-asterhacks.jpg", event: "https://asterhacks-2025.devpost.com/", k: "Hackathon"},
   {t: "Solafune Award, US$1,000", d: "For a write-up on predicting rain from satellites", y: 2026, k: "Award", u: "https://community.solafune.com/competitions/f87811b8-1964-4f4b-84b3-6fddd67ec4b1?menu=discussion&topicId=70544ec9-0e55-4bea-8f0c-078e5f49d845"},
   {t: "Kaggriculture", d: "Bronze, 1,010th of 10,000+ teams", y: 2026, k: "Award", u: "https://www.kaggle.com/certification/competitions/qasminumber/kaggriculture"},
   {t: "UC Berkeley CALICO", d: "Bronze tier, with team BeTa Force", proof: "proof-7.jpg", k: "Contest"},
@@ -63,7 +63,7 @@ const AWARDS = [
   {t: "NASA Space Apps Challenge 2025", d: "Galactic Problem Solver", proof: "proof-nasa-2025.jpg", k: "Part"},
   {t: "NVIDIA ODSC Hackathon", d: "Certificate of accomplishment, 2024", made: "NemoTron Fine-tuning", proof: "proof-nvidia.jpg", k: "Part"},
   {t: "United Hacks V4", d: "Hackathon by Hack United, 2025", proof: "proof-united-hacks.jpg", k: "Part"},
-  {t: "LabLab.ai", d: "15 AI hackathons, and what I built at them", u: "https://ibrahimqasmi.com/#hackathons", k: "Part"},
+  {t: "LabLab.ai", d: "19 AI hackathons, with certificates and projects", u: "https://ibrahimqasmi.com/#hackathons", k: "Part"},
   {t: "ML Summer School", d: "Cohere Labs Open Science Community, 2025", proof: "proof-cohere.jpg", k: "Part"},
 ];
 
