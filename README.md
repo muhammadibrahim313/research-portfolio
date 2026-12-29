@@ -8,7 +8,7 @@ Open `site/data.js` and edit one line. Each list has one entry per paper, compet
 
 | To add | Edit |
 | --- | --- |
-| A paper | `PAPERS`. `s` is `Published`, `Preprints` or `In review` |
+| A paper | `PAPERS`. `s` is `Published`, `Preprints` or `In review`. `also` adds a second link, such as `["The organisers’ paper", "https://…"]` |
 | A research topic at the top | `TOPICS` |
 | A Kaggle result | `KAGGLE` |
 | My rank on Kaggle, with the post it comes from | `CLIMB` |
