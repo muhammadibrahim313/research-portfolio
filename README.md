@@ -37,7 +37,7 @@ Push to `main`. Vercel runs `npm run build` and updates the live site. The build
 - `site/`: everything that gets published
   - `data.js` content, `lists.js` turns it into HTML, `site.js` pens, highlighting and search
   - `tokens.js` real token counts from [CPM-Bench](https://github.com/muhammadibrahim313/cpm-bench)
-  - `assets/My_CV.pdf` stays for old links; the CV button opens the Google Drive copy
+  - `assets/Ibrahim-Qasmi-Research-CV.pdf` is the CV behind the button here and on academic.ibrahimqasmi.com. `assets/My_CV.pdf` is the same file, for old links
 - `scripts/`: the build and its checks
 - `RESEARCH-SOURCES.md`: where each fact comes from
 
