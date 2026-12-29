@@ -25,6 +25,6 @@ assert.doesNotMatch(html, />[^<]*\b(undefined|NaN|\[object)\b/, 'A list printed 
 
 const css = await readFile(here('style.css'), 'utf8');
 const files = new Set([...html.matchAll(/(?:src|href)="(assets\/[^"?]+)/g), ...css.matchAll(/url\((assets\/[^)]+)\)/g), ...html.matchAll(/research\.ibrahimqasmi\.com\/(assets\/[^"]+)/g)].map(m => m[1]));
-[...d.AWARDS, ...d.ROOMS].forEach(a => a.proof && files.add('assets/' + a.proof)); d.MADE.forEach(m => m.pic && files.add('assets/' + m.pic));
+[...d.AWARDS, ...d.ROOMS].forEach(a => [a.proof, ...(a.more || [])].forEach(f => f && files.add('assets/' + f))); d.MADE.forEach(m => m.pic && files.add('assets/' + m.pic));
 for (const f of files) await access(here(f)).catch(() => assert.fail(`Missing file: site/${f}`));
 console.log(`Checked ${d.SHELVES.reduce((n, s) => n + s[2].length, 0)} entries and ${files.size} files.`);

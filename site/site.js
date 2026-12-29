@@ -117,9 +117,15 @@ $('#another').onclick = () => { touched = true; ask = (ask + 1) % TOKENS.q.lengt
 $$('[data-proof]').forEach(b => b.onclick = () => {
   const d = $('#proof'), o = [...AWARDS, ...ROOMS].find(x => x.proof === b.dataset.proof) || { t: b.textContent };
   $('img', d).src = file(b.dataset.proof); $('img', d).alt = (o.label || 'Certificate') + ': ' + o.t;
+  const all = [b.dataset.proof, ...(o.more || [])], row = $('.shots', d); row.hidden = all.length < 2; d.classList.toggle('many', all.length > 1);
+  row.innerHTML = all.length < 2 ? '' : all.map((f, i) => `<button type="button" data-f="${f}" aria-label="Picture ${i + 1} of ${all.length}" aria-pressed="${!i}"><img src="${file(f)}" alt=""></button>`).join('');
   $('p', d).innerHTML = esc(o.t) + (o.check ? ` <a${out(o.check)}>Check it with the issuer</a>` : '') + (o.event ? ` <a${out(o.event)}>Event page</a>` : '') + (o.linkedin ? ` <a${out(o.linkedin)}>LinkedIn</a>` : ''); d.showModal();
 });
-$('#proof').onclick = e => (e.target.id === 'proof' || e.target.tagName === 'BUTTON') && $('#proof').close();
+$('#proof').onclick = e => {
+  const s = e.target.closest('.shots button');
+  if (s) { $('#proof > img').src = file(s.dataset.f); return $$('.shots button').forEach(x => x.setAttribute('aria-pressed', x === s)); }
+  if (e.target.id === 'proof' || e.target.tagName === 'BUTTON') $('#proof').close();
+};
 const card = i => {
   const m = MADE[i], demo = /doi|zenodo/.test(m.demo) ? 'Data' : /pypi/.test(m.demo) ? 'Install' : 'Demo'; $$('#names a').forEach((b, j) => b.classList.toggle('on', i === j));
   $('#card').innerHTML = `<div><h3>${esc(m.t)}</h3><p>${esc(m.d)}</p>${m.demo ? `<a class="go"${out(m.demo)}>${demo}</a>` : ''}${m.code ? `<a class="go code"${out(m.code)}>Code</a>` : ''}</div>${m.pic ? `<a class="peek"${out(m.demo)} tabindex="-1" aria-hidden="true"><img src="${file(m.pic)}" width="760" height="475" alt=""></a>` : ''}`; level(i);

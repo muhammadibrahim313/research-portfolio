@@ -151,6 +151,7 @@ a.paper:is(:hover,:focus-visible,:target) b span{background-size:100% 90%}
 .rooms{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr));gap:1.4rem 5%;margin-top:clamp(2.5rem,5vw,6rem);border-top:2px solid var(--ink);padding-top:1.2rem}
 .rooms b{font-weight:600;display:block}.rooms .more{display:block}.rooms .more a{display:inline-block;margin-right:.9em}.rooms button{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
 dialog p a{margin-left:1em}
+.shots{display:flex;gap:.6rem;margin-top:.7rem}.shots[hidden]{display:none}dialog .shots button{padding:0;opacity:.55;transition:opacity .2s}dialog .shots button:hover,dialog .shots [aria-pressed=true]{opacity:1}dialog .shots [aria-pressed=true]{outline:2px solid var(--ink);outline-offset:2px}dialog .shots img{width:5.2rem;height:3.6rem;object-fit:cover;margin:0}dialog.many>img{max-height:62vh}
 
 /* index */
 .find{display:grid;grid-template-columns:auto 1fr;align-items:baseline;gap:0 4%}
