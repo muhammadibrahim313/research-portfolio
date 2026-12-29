@@ -11,6 +11,7 @@ Open `site/data.js` and edit one line. Each list has one entry per paper, compet
 | A paper | `PAPERS`. `s` is `Published`, `Preprints` or `In review` |
 | A research topic at the top | `TOPICS` |
 | A Kaggle result | `KAGGLE` |
+| My rank on Kaggle, with the post it comes from | `CLIMB` |
 | A hackathon, contest or award | `AWARDS` |
 | A project | `MADE`. `pic` is a picture of its first screen, 760 × 475, in `site/assets/` |
 | A certificate | put the picture in `site/assets/` and its name in `proof`, in `AWARDS` or `ROOMS` |
