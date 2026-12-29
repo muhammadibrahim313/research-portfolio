@@ -47,7 +47,7 @@ const AWARDS = [
   {t: "AIstronauts: Space Agents on a Mission", d: "2nd of 120+ teams", made: "Humans to Mars", proof: "proof-1.jpg", k: "Hackathon"},
   {t: "WordSprint", d: "2nd place", made: "WordSprint Hack Plugin", proof: "proof-2.jpg", k: "Hackathon"},
   {t: "ULEFUSA Generative AI Training", d: "1st place", made: "Dr. Well", proof: "proof-3.jpg", k: "Hackathon"},
-  {t: "Women’s Health Hackathon", d: "2nd place", made: "PeriodCare", proof: "proof-4.jpg", k: "Hackathon"},
+  {t: "Women’s Health Hackathon", d: "2nd place at the first edition", made: "PeriodCare", proof: "proof-womens.jpg", more: ["shot-womens.jpg", "proof-4.jpg"], label: "Result", k: "Hackathon"},
   {t: "Co-Creating with GPT-5", d: "Most liked post, 780+ teams", made: "Aurora AI", proof: "proof-5.jpg", k: "Hackathon"},
   {t: "Aria & Allegro Multimodal", d: "Top 6 of 60+ teams", made: "Pulse & Prism", proof: "proof-6.jpg", k: "Hackathon"},
   {t: "AsterHacks 2025", d: "Asters Achievement Award, top 30", proof: "proof-asterhacks.jpg", event: "https://asterhacks-2025.devpost.com/", k: "Hackathon"},
