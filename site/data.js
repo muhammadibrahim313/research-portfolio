@@ -160,6 +160,7 @@ const WRITING = [
 ];
 
 const SHELF = [
+  {t: "My way up on Kaggle, post by post", d: "2024 to 2026", u: "https://kaggle.ibrahimqasmi.com/journey"},
   {t: "March Machine Learning Mania 2026", d: "Notebook", u: "https://kaggle.ibrahimqasmi.com/code/ncaa-2026-eda-elo-ratings-and-gradient-esemble"},
   {t: "WiDS 2026, analysis and ensemble", d: "Notebook", u: "https://kaggle.ibrahimqasmi.com/code/wids-2026-complete-eda-cat-lgbm-xgb-ensemble"},
   {t: "Biological function of a protein", d: "Notebook", u: "https://kaggle.ibrahimqasmi.com/code/biological-protein-function-prediction-cafa-6"},
