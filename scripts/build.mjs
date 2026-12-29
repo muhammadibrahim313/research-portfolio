@@ -9,7 +9,7 @@ const read = f => readFile(path.join(site, f), 'utf8');
 
 export async function load() {
   const code = (await Promise.all(['tokens.js', 'data.js', 'lists.js'].map(read))).join('\n');
-  return new Function(code + '\nreturn { PARTS, SHELVES, PAPERS, TOPICS, KAGGLE, CLIMB, AWARDS, MADE, LESSONS, ROOMS, WRITING, SHELF, QUOTES, JOBS, TOKENS };')();
+  return new Function(code + '\nreturn { NEWS, PARTS, SHELVES, PAPERS, TOPICS, KAGGLE, CLIMB, AWARDS, MADE, LESSONS, ROOMS, WRITING, SHELF, QUOTES, JOBS, TOKENS };')();
 }
 
 export async function page() {
@@ -31,5 +31,6 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const html = await page();
   await cp(site, dist, { recursive: true, filter: f => !path.basename(f).startsWith('.') });
   await writeFile(path.join(dist, 'index.html'), html);
+  await writeFile(path.join(dist, 'news.json'), JSON.stringify((await load()).NEWS)); // ibrahimqasmi.com shows the same list
   console.log(`Built dist/ (index.html ${Math.round(html.length / 1024)} KB)`);
 }
