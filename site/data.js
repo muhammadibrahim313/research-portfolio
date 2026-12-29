@@ -118,6 +118,7 @@ const LESSONS = [
 
 const ROOMS = [
   {t: "BTAJI Crew", d: "I founded it. Free research sessions, open to everyone", u: "https://btaji-crew.ibrahimqasmi.com/", y: 2026},
+  {t: "All my classes", d: "Recordings, code and steps in one place", u: "https://github.com/muhammadibrahim313/teaching-sessions"},
   {t: "OBSCURA", d: "Host. Satellite AI competition on Kaggle and Devpost", u: "https://www.kaggle.com/competitions/obscura", y: 2026},
   {t: "StormCost", d: "Co-host and judge. 35 teams on Kaggle", u: "https://www.kaggle.com/competitions/storm-cost/overview", y: 2026},
   {t: "Code in Place, Stanford", d: "Selected as a section leader", u: "https://codeinplace.stanford.edu/", y: 2026},
