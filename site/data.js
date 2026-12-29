@@ -55,6 +55,7 @@ const AWARDS = [
   {t: "Agentic Startup RAG-a-thon", d: "Palo Alto, 2025, by application", made: "Legal Buddy", proof: "shot-rag-1.jpg", more: ["shot-rag-2.jpg", "shot-rag-3.jpg"], label: "Poster", event: "https://agentic-rag-a-thon.devpost.com/", k: "Hackathon"},
   {t: "AsterHacks 2025", d: "Asters Achievement Award, top 30", made: "TechFlow AI", proof: "proof-asterhacks.jpg", event: "https://asterhacks-2025.devpost.com/", k: "Hackathon"},
   {t: "Solafune Award, US$1,000", d: "For a write-up on predicting rain from satellites", y: 2026, k: "Award", u: "https://community.solafune.com/competitions/f87811b8-1964-4f4b-84b3-6fddd67ec4b1?menu=discussion&topicId=70544ec9-0e55-4bea-8f0c-078e5f49d845"},
+  {t: "AI for Children, CVPR 2026", d: "4th of 7 in the final evaluation of the code", y: 2026, k: "Award", u: "https://www.kaggle.com/competitions/cvpr-2026-the-first-ai-children-challenge/overview"},
   {t: "Kaggriculture", d: "Bronze, 1,010th of 10,000+ teams", y: 2026, k: "Award", u: "https://www.kaggle.com/certification/competitions/qasminumber/kaggriculture"},
   {t: "UC Berkeley CALICO", d: "Bronze tier, with team BeTa Force", proof: "proof-7.jpg", k: "Contest"},
   {t: "Harvard CS50x Puzzle Day", d: "Completed, 2025", proof: "proof-8.jpg", k: "Contest", check: "https://cs50.harvard.edu/certificates/e9f7c238-bbd4-4277-94fe-a6b30836cc7f"},
