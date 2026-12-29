@@ -10,6 +10,7 @@ These entries replace the October notes below wherever the two differ.
 - The generative AI and Kaggle paper is submitted to Information Systems Research, confirmed by the owner. The exact title and co-authors stay off the site during review.
 - The final-year project (brain aneurysms, RSNA 2025 data, with Muhammad Awais) is listed as work in progress. No results are claimed.
 - "First from Pakistan and 88th in the world" and the first place in Datasets link to the owner's dated posts from 2024 and June 2026.
+- The ranks in “My rank in Kaggle’s datasets” (392nd, 160th, 97th, 22nd, 18th, 1st) are on the screenshots in the owner's LinkedIn posts of 10, 21 and 26 April, 7 and 30 May 2024 and 4 June 2026. Each row links to its post. The date is the day of the post.
 - Kaggle ranks follow the certificates: CSIRO 33rd, Deep Past 79th, PhysioNet 141st. Team counts are rounded down and shown with a plus.
 - Token costs come from the CPM-Bench data on Zenodo. ECG scores come from Figure 2 and the results of the engrXiv preprint.
 
