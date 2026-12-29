@@ -128,7 +128,7 @@ $('#proof').onclick = e => {
 };
 const card = i => {
   const m = MADE[i], demo = /doi|zenodo/.test(m.demo) ? 'Data' : /pypi/.test(m.demo) ? 'Install' : 'Demo'; $$('#names a').forEach((b, j) => b.classList.toggle('on', i === j));
-  $('#card').innerHTML = `<div><h3>${esc(m.t)}</h3><p>${esc(m.d)}</p>${m.demo ? `<a class="go"${out(m.demo)}>${demo}</a>` : ''}${m.code ? `<a class="go code"${out(m.code)}>Code</a>` : ''}</div>${m.pic ? `<a class="peek"${out(m.demo)} tabindex="-1" aria-hidden="true"><img src="${file(m.pic)}" width="760" height="475" alt=""></a>` : ''}`; level(i);
+  $('#card').innerHTML = `<div><h3>${esc(m.t)}</h3><p>${esc(m.d)}</p>${m.demo ? `<a class="go"${out(m.demo)}>${demo}</a>` : ''}${m.code ? `<a class="go code"${out(m.code)}>Code</a>` : ''}</div>${m.pic ? `<a class="peek"${out(m.demo || m.code)} tabindex="-1" aria-hidden="true"><img src="${file(m.pic)}" width="760" height="475" alt=""></a>` : ''}`; level(i);
 };
 // Beside the names, the text stands level with the name it belongs to; the picture goes below it, or above it near the end. On a phone the card stays above the names.
 const level = i => {
