@@ -5,7 +5,7 @@ import { load, page } from './build.mjs';
 
 const d = await load(), html = await page(), here = f => new URL('../site/' + f, import.meta.url);
 const need = (list, name, ...fields) => list.forEach((o, i) => fields.forEach(f => assert.ok(o[f] || o[f] === 0, `${name}[${i}] (${o.t || o.q || ''}) needs "${f}"`)));
-need(d.PAPERS, 'PAPERS', 'q', 't', 'at', 's'); need(d.KAGGLE, 'KAGGLE', 't', 'rank', 'of', 'say', 'links'); need(d.AWARDS, 'AWARDS', 't', 'd', 'k');
+need(d.NEWS, 'NEWS', 'y', 't', 'u'); need(d.PAPERS, 'PAPERS', 'q', 't', 'at', 's'); need(d.KAGGLE, 'KAGGLE', 't', 'rank', 'of', 'say', 'links'); need(d.AWARDS, 'AWARDS', 't', 'd', 'k');
 need(d.MADE, 'MADE', 't', 'd'); need(d.LESSONS, 'LESSONS', 't', 'u', 'len', 'slides', 'notes'); need(d.ROOMS, 'ROOMS', 't', 'd'); need(d.QUOTES, 'QUOTES', 'q', 'by'); need(d.JOBS, 'JOBS', 't', 'd', 'y');
 
 for (const p of d.PAPERS) {
