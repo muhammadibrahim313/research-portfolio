@@ -1,13 +1,19 @@
 // Everything on the site comes from these lists. Add a line and the page updates itself.
-// News, newest first. Add a line at the top: it shows here and on ibrahimqasmi.com.
+// Research news, newest first: papers, preprints, awards and work in progress. My whole story is on ibrahimqasmi.com/news.
 const NEWS = [
-  {y: "December 2026", t: "I am one of the judges of the Teens in AI Global Challenge 2027", u: "https://teens-in-ai.devpost.com/"},
-  {y: "November 2026", t: "Our paper on extremist posts is out in Scientific Reports", u: "https://doi.org/10.1038/s41598-026-80011-4"},
-  {y: "November 2026", t: "Local judge at the NASA Space Apps Challenge", u: "https://research.ibrahimqasmi.com/assets/proof-nasa-2026.jpg"},
-  {y: "August 2026", t: "Five preprints in one month, on ECGs, children’s gait and language models", u: "https://research.ibrahimqasmi.com/#papers-list"},
-  {y: "August 2026", t: "The organisers of the CVPR gait challenge describe our method: 2nd in gait scoring", u: "https://arxiv.org/abs/2608.00356"},
-  {y: "July 2026", t: "Silver medal in NeuroGolf 2026, 26th of 2,900+ teams", u: "https://www.kaggle.com/certification/competitions/ibrahimqasimi/neurogolf-2026"},
-  {y: "June 2026", t: "My datasets reached number one in the world on Kaggle", u: "https://kaggle.ibrahimqasmi.com/journey"},
+  {y: "Now", t: "Building a detector for brain aneurysms in CT and MR scans, my final-year project", u: "https://research.ibrahimqasmi.com/#build"},
+  {y: "December 2026", t: "OBSCURA, our research challenge on satellite data, closed: 56 research projects, and 88 teams ranked on Kaggle", u: "https://www.linkedin.com/feed/update/urn:li:share:7535504246310522880/"},
+  {y: "November 2026", t: "Published in Scientific Reports: DATE, a method that finds extremist posts and shows when to trust the answer", u: "https://doi.org/10.1038/s41598-026-80011-4"},
+  {y: "October 2026", t: "Solafune Award of US$1,000 for our research notes on rain seen from satellites", u: "https://www.linkedin.com/feed/update/urn:li:share:7516337687306584064/"},
+  {y: "August 2026", t: "The organisers of the CVPR 2026 gait challenge describe our method in their paper: 2nd in gait scoring", u: "https://arxiv.org/abs/2608.00356"},
+  {y: "August 2026", t: "New preprint: what a language model forgets when you teach it something new", u: "https://doi.org/10.2139/ssrn.7343678"},
+  {y: "August 2026", t: "New preprint: what survives when you merge two trained skills", u: "https://doi.org/10.2139/ssrn.7355022"},
+  {y: "August 2026", t: "New preprint: how well software reads ECGs from damaged photos", u: "https://doi.org/10.31224/8013"},
+  {y: "August 2026", t: "New preprint: scoring how a child walks, from video", u: "https://doi.org/10.31224/7975"},
+  {y: "August 2026", t: "New preprint: guessing good settings for data nobody has seen", u: "https://doi.org/10.2139/ssrn.7358802"},
+  {y: "May 2026", t: "Technical report accepted at the CVPR 2026 Workshop on Computer Vision for Children", u: "https://www.linkedin.com/feed/update/urn:li:share:7465040277368492032/"},
+  {y: "May 2026", t: "New preprint: what a model looks at when it reads a retina", u: "https://doi.org/10.20944/preprints202605.1128.v2"},
+  {y: "May 2026", t: "New preprint: finding copied parts in biomedical images", u: "https://doi.org/10.20944/preprints202605.0174.v1"},
 ];
 
 const PAPERS = [
