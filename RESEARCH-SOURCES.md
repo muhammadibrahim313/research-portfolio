@@ -25,7 +25,7 @@ Maintainer notes only. This file is excluded from the public build.
 
 The owner's October 2026 handoff and latest academic CV are the source for the updated research narrative, bibliographic details, collaboration contributions, manuscript statuses, education, employment and awards. The public Drive CV is a selected two-page NLP-focused version, not the full academic master.
 
-- [Public CV](https://drive.google.com/file/d/1sZ9hLKK1_8LqxUMnbc8G30kxwLQ9KD_M/view?usp=sharing): opened and downloaded successfully. PDF text confirms Muhammad Ibrahim Qasmi, ibrahimqasmi00@gmail.com, CGPA 3.50/4.00 and expected completion September 2027.
+- [Public CV](https://research.ibrahimqasmi.com/assets/Ibrahim-Qasmi-Research-CV.pdf): on this site since 30 December 2026. Muhammad Ibrahim Qasmi, ibrahimqasmi00@gmail.com, CGPA 3.50/4.00, degree expected in 2027.
 - The legacy `assets/My_CV.pdf` is now byte-for-byte the current public PDF. All primary links use `profile.cv`, not this compatibility copy.
 - Do not upload the full academic master, editorial correspondence or private manuscripts.
 
@@ -67,8 +67,8 @@ Destination checks:
 
 ## Deliberate factual decisions
 
-- Education is 2022–present, expected September 2027, GPA 3.50/4.00. The old 2022–2026 batch is not presented as completed graduation. Unsupported formal AI/ML/NLP coursework was removed.
-- Blue Whale Studios is the employer spelling in the current CV and owner handoff. The old site said BluWhale. No employer URL, exact start month or employment type is guessed; the identity/spelling difference remains for owner confirmation.
+- Education is 2022–present, expected in 2027, GPA 3.50/4.00. The old 2022–2026 batch is not presented as completed graduation. Unsupported formal AI/ML/NLP coursework was removed.
+- Blu Whale Studios is the spelling on the website of the company, https://www.bluwhalestudios.com/. The owner confirmed it and the start in March 2025.
 - Eminent Enterprise Pakistan is restored per the latest request, superseding an earlier removal.
 - Grandmaster categories are Notebooks, Datasets and Discussions, not Competitions.
 - Removed age-19, youngest/first-ever and historical #1 claims because no dated supporting evidence was supplied.
