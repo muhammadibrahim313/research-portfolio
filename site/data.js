@@ -153,7 +153,7 @@ const ROOMS = [
   {t: "Information Technology University", d: "Guest talks on AI agents, with IEEE Women in Engineering and Women in STEM Pakistan", y: 2025, proof: "proof-itu.jpg"},
   {t: "DataKind", d: "Volunteer data scientist, financial inclusion", u: "https://www.datakind.org/", y: 2025, proof: "proof-datakind.jpg"},
   {t: "iCodeGuru", d: "Trainer and moderator for 500+ students", u: "https://icode.guru/", y: "2024 to 2025", links: [["Python", "https://github.com/muhammadibrahim313/Python-Deep-Dive-Course"], ["Data science", "https://github.com/muhammadibrahim313/Start-Your-Data-Science-Journey"], ["Algorithms", "https://github.com/muhammadibrahim313/Learn-Data-Structures-and-Algorithms-from-Scratch"], ["Generative AI", "https://github.com/muhammadibrahim313/genai-cohort-labs"]]},
-  {t: "IELTS for scholarships", d: "Trainer in a five-week evening course", u: "https://docs.google.com/spreadsheets/d/1yBLoG2HLaSK4049EbX3NKPrGURE1-tEoZ5X8R9HyLcg/edit?gid=1295405553#gid=1295405553", y: 2026},
+  {t: "IELTS for scholarships", d: "Trainer in a five-week evening course of iCodeGuru", u: "https://docs.google.com/spreadsheets/d/1yBLoG2HLaSK4049EbX3NKPrGURE1-tEoZ5X8R9HyLcg/edit?gid=1295405553#gid=1295405553", y: 2026},
   {t: "Data Seekho", d: "Keynote speaker at Data Fest 2024, and a webinar on learning through Kaggle", u: "https://dataseekho.com/", y: "2024 and 2025", proof: "proof-data-seekho.jpg", label: "Letter", links: [["How to master Kaggle", "https://www.youtube.com/watch?v=gAiWzB0RuLs"]]},
 ];
 
