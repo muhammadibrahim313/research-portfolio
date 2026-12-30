@@ -79,7 +79,7 @@ const AWARDS = [
   {t: "AI for Children, CVPR 2026", d: "2nd in gait scoring and 4th overall, of the 7 teams in the final evaluation", y: 2026, k: "Award", u: "https://arxiv.org/abs/2608.00356"},
   {t: "Kaggriculture", d: "Bronze, 1,010th of 10,000+ teams", y: 2026, k: "Award", u: "https://www.kaggle.com/certification/competitions/qasminumber/kaggriculture"},
   {t: "UC Berkeley CALICO", d: "Bronze tier, with team BeTa Force", proof: "proof-7.jpg", k: "Contest"},
-  {t: "Harvard CS50x Puzzle Day", d: "2025 and 2026", proof: "proof-8.jpg", more: ["proof-cs50-2026.jpg"], k: "Contest", check: "https://cs50.harvard.edu/certificates/e9f7c238-bbd4-4277-94fe-a6b30836cc7f"},
+  {t: "Harvard CS50x Puzzle Day", d: "All 9 puzzles, in 2025 and 2026", proof: "proof-8.jpg", more: ["proof-cs50-2026.jpg"], k: "Contest", check: "https://cs50.harvard.edu/certificates/e9f7c238-bbd4-4277-94fe-a6b30836cc7f"},
   {t: "Meta Hacker Cup", d: "Round 2 in 2024, Round 1 in 2025", proof: "proof-9.jpg", k: "Contest"},
   {t: "MIT Winter Informatics", d: "65th, with team BeTa Degree", proof: "proof-10.jpg", k: "Contest"},
   {t: "Advent of Code 2024", d: "2nd in Pakistan", proof: "proof-11.jpg", k: "Contest"},
@@ -142,7 +142,7 @@ const LESSONS = [
 const ROOMS = [
   {t: "BTAJI Crew", d: "I founded it. Free research sessions, open to everyone", u: "https://btaji-crew.ibrahimqasmi.com/", y: 2026},
   {t: "All my classes", d: "Recordings, code and steps in one place", u: "https://github.com/muhammadibrahim313/teaching-sessions"},
-  {t: "OBSCURA", d: "Host. Satellite AI competition on Kaggle and Devpost", u: "https://www.kaggle.com/competitions/obscura", y: 2026},
+  {t: "OBSCURA", d: "Host and judge. Satellite AI competition, 88 teams on Kaggle", u: "https://www.kaggle.com/competitions/obscura", y: 2026},
   {t: "StormCost", d: "Co-host and judge. 35 teams on Kaggle", u: "https://www.kaggle.com/competitions/storm-cost/overview", y: 2026},
   {t: "Code in Place, Stanford", d: "Selected as a section leader", u: "https://codeinplace.stanford.edu/", y: 2026},
   {t: "Pakistan Engineering Council", d: "Trainer and mentor for 2,000+ engineers, and judge of 100+ projects", u: "https://www.pec.org.pk/", y: 2025, proof: "proof-pec.jpg", check: "https://quiz.ideagist.com/ideagist-certificate/?cert_hash=d481db6de913a5f9", linkedin: "https://www.linkedin.com/posts/muhammmad-talha_growth-collaboration-vision-activity-7375776637398896641-qODW/", links: [["Class: a voice assistant", "https://www.youtube.com/watch?v=4gPhVVLUyEM"], ["Class: cleaning data and fine-tuning", "https://www.youtube.com/watch?v=k9wvxjB7Y-I"]]},
@@ -153,6 +153,7 @@ const ROOMS = [
   {t: "Information Technology University", d: "Guest talks on AI agents, with IEEE Women in Engineering and Women in STEM Pakistan", y: 2025, proof: "proof-itu.jpg"},
   {t: "DataKind", d: "Volunteer data scientist, financial inclusion", u: "https://www.datakind.org/", y: 2025, proof: "proof-datakind.jpg"},
   {t: "iCodeGuru", d: "Trainer and moderator for 500+ students", u: "https://icode.guru/", y: "2024 to 2025", links: [["Python", "https://github.com/muhammadibrahim313/Python-Deep-Dive-Course"], ["Data science", "https://github.com/muhammadibrahim313/Start-Your-Data-Science-Journey"], ["Algorithms", "https://github.com/muhammadibrahim313/Learn-Data-Structures-and-Algorithms-from-Scratch"], ["Generative AI", "https://github.com/muhammadibrahim313/genai-cohort-labs"]]},
+  {t: "BioSkillz CodeStart", d: "Trainer in the last two sessions of a Python course: pandas, Git and GitHub", u: "https://www.youtube.com/playlist?list=PLOMPeCDSq-kc", y: 2026},
   {t: "IELTS for scholarships", d: "Trainer in a five-week evening course of iCodeGuru", u: "https://docs.google.com/spreadsheets/d/1yBLoG2HLaSK4049EbX3NKPrGURE1-tEoZ5X8R9HyLcg/edit?gid=1295405553#gid=1295405553", y: 2026},
   {t: "Data Seekho", d: "Keynote speaker at Data Fest 2024, and a webinar on learning through Kaggle", u: "https://dataseekho.com/", y: "2024 and 2025", proof: "proof-data-seekho.jpg", label: "Letter", links: [["How to master Kaggle", "https://www.youtube.com/watch?v=gAiWzB0RuLs"]]},
 ];
