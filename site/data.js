@@ -82,7 +82,7 @@ const AWARDS = [
   {t: "Harvard CS50x Puzzle Day", d: "All 9 puzzles, in 2025 and 2026", proof: "proof-8.jpg", more: ["proof-cs50-2026.jpg"], k: "Contest", check: "https://cs50.harvard.edu/certificates/e9f7c238-bbd4-4277-94fe-a6b30836cc7f"},
   {t: "Meta Hacker Cup", d: "Round 2 in 2024, Round 1 in 2025", proof: "proof-9.jpg", k: "Contest"},
   {t: "MIT Winter Informatics", d: "65th, with team BeTa Degree", proof: "proof-10.jpg", k: "Contest"},
-  {t: "Advent of Code 2024", d: "2nd in Pakistan", proof: "proof-11.jpg", k: "Contest"},
+  {t: "Advent of Code 2024", d: "22nd in the world, 2nd in Pakistan", proof: "proof-11.jpg", k: "Contest", check: "https://adventofcode.com/2024/leaderboard"},
   {t: "NASA Space Apps Challenge 2025", d: "Galactic Problem Solver", proof: "proof-nasa-2025.jpg", k: "Part"},
   {t: "NVIDIA ODSC Hackathon", d: "Certificate of accomplishment, 2024", made: "NemoTron Fine-tuning", proof: "proof-nvidia.jpg", k: "Part"},
   {t: "United Hacks V4", d: "Hackathon by Hack United, 2025", proof: "proof-united-hacks.jpg", k: "Part"},
