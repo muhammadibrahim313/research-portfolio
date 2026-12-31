@@ -11,6 +11,7 @@ const NEWS = [
   {y: "August 2026", t: "New preprint: how well software reads ECGs from damaged photos", u: "https://doi.org/10.31224/8013"},
   {y: "August 2026", t: "New preprint: scoring how a child walks, from video", u: "https://doi.org/10.31224/7975"},
   {y: "August 2026", t: "New preprint: guessing good settings for data nobody has seen", u: "https://doi.org/10.2139/ssrn.7358802"},
+  {y: "June 2026", t: "Invited as a contributor to the CVPR 2026 Workshop on Computer Vision for Children", u: "https://www.linkedin.com/feed/update/urn:li:ugcPost:7468521200521203713/"},
   {y: "May 2026", t: "Technical report accepted at the CVPR 2026 Workshop on Computer Vision for Children", u: "https://www.linkedin.com/feed/update/urn:li:share:7465040277368492032/"},
   {y: "May 2026", t: "New preprint: what a model looks at when it reads a retina", u: "https://doi.org/10.20944/preprints202605.1128.v2"},
   {y: "May 2026", t: "New preprint: finding copied parts in biomedical images", u: "https://doi.org/10.20944/preprints202605.0174.v1"},
