@@ -109,7 +109,7 @@ const MADE = [
   {t: "Kaggle Competitions MCP", d: "Work on a Kaggle competition without leaving your editor.", code: "https://github.com/muhammadibrahim313/Kaggle-Competitions-mcp", y: 2026},
   {t: "AkkadNMT-75K", d: "75,562 aligned rows of Akkadian and English, for machine translation.", demo: "https://zenodo.org/records/22170624", code: "https://github.com/muhammadibrahim313/AkkadNMT-75K-reproducibility-package", y: 2026},
   {t: "Dr. Well", d: "A dashboard for tracking vital signs and scheduling appointments.", pic: "app-dr-well.webp", demo: "https://dr-well.streamlit.app/", code: "https://github.com/muhammadibrahim313/dr_well", y: 2025},
-  {t: "Global Buyer Scout", d: "A tool for identifying potential buyers in international markets.", code: "https://github.com/muhammadibrahim313/Global_Buyer_Scout", y: 2025},
+  {t: "Global Buyer Scout", d: "A tool for identifying potential buyers in international markets.", code: "https://github.com/muhammadibrahim313/global-buyer-scout", y: 2025},
   {t: "Humans to Mars", d: "A simulation of the decisions involved in settling on Mars. Second place at AIstronauts.", pic: "app-humans-to-mars.webp", demo: "https://humans-to-mars.streamlit.app/", code: "https://github.com/muhammadibrahim313/Humans-to-Mars", y: 2025},
   {t: "WordSprint plugin", d: "A maintenance notice for WordPress that you switch on page by page. Second place at WordSprint.", code: "https://github.com/muhammadibrahim313/WP-Maintenance-Pro"},
   {t: "Pulse & Prism", d: "Turns a few words into a video: it writes a poem, reads it aloud and makes the pictures.", pic: "app-pulse-prism.webp", demo: "https://aria-and-allegro-hack.streamlit.app/", code: "https://github.com/muhammadibrahim313/aria-and-allegro-hackathon"},
@@ -129,10 +129,10 @@ const MADE = [
   {t: "SPOT Connect", d: "Time-series analysis for anticipating network outages.", pic: "app-spot-connect.webp", demo: "https://spotconnect-two.vercel.app/", code: "https://github.com/muhammadibrahim313/SPOT-CONNECT", y: 2025},
   {t: "NemoTron Fine-tuning", d: "A fine-tuning project using NVIDIA NeMo.", code: "https://github.com/muhammadibrahim313/Nvidia-ODSC-Hackathon", y: 2025},
   {t: "TechFlow AI", d: "Shopping on WhatsApp by voice note, in your own language. This demo shows the idea.", pic: "app-techflow-ai.webp", code: "https://github.com/muhammadibrahim313/Tech-Flow-ai", y: 2025},
-  {t: "Clinic Que", d: "Patients join the queue of a free clinic by text message, and see their place in it.", code: "https://github.com/muhammadibrahim313/Clinic_Que", y: 2025},
+  {t: "Clinic Que", d: "Patients join the queue of a free clinic by text message, and see their place in it.", code: "https://github.com/muhammadibrahim313/clinic-queue", y: 2025},
   {t: "VibeArchitect CLI", d: "Writes code from your voice. You approve each step with a gesture.", code: "https://github.com/HassanMehmood413/VibeArchitect-CLI", y: 2025},
   {t: "AutoShip", d: "Moves products from Amazon to eBay in one click.", demo: "https://auto-ship-frontend.vercel.app/", code: "https://github.com/HassanMehmood413/AutoShip", y: 2025},
-  {t: "Agent Force", d: "Type a question. A team of AI agents researches it, and one of them writes the report.", code: "https://github.com/muhammadibrahim313/Agent-Force-", y: 2025},
+  {t: "Agent Force", d: "Type a question. A team of AI agents researches it, and one of them writes the report.", code: "https://github.com/muhammadibrahim313/agent-force-multi-agent", y: 2025},
 ];
 
 const LESSONS = [
