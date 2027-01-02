@@ -2,6 +2,11 @@
 
 Maintainer notes. This file is not part of the published site.
 
+## January 2027 update
+
+- The skin lesion paper is published: [Information 2027, 18(1), 32](https://www.mdpi.com/2078-2489/18/1/32), 1 January 2027, first author. The title changed in the review. The DOI on the page, 10.3390/info0004603877, does not resolve yet (checked on 2 January 2027), so every link goes to the journal's page.
+- Three manuscripts stay in review or in revision: generative AI on Kaggle, wristband habits, county corn yields.
+
 ## December 2026 update
 
 These entries replace the October notes below wherever the two differ.
