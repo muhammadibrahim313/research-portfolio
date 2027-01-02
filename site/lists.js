@@ -49,4 +49,4 @@ const PARTS = {
   jobs: () => JOBS.map(j => `<dt>${j.y}</dt><dd><b>${esc(j.t)}</b>, ${esc(j.d)}</dd>`).join(''),
   langs: () => [['English', 1], ...Object.entries(TOKENS.ter)].sort((a, b) => a[1] - b[1]).map(([l, v]) => `<button class="lang" data-l="${l}" aria-pressed="false" style="--v:${v}"><span>${l}</span><i></i><em>${v.toFixed(2)}×</em></button>`).join('')
 };
-function topics(list) { return list.map(([t, d, u]) => { const g = u ? 'a' : 'div'; return `<li><${g}${u ? out(u) : ''}><b><span>${esc(t)}</span></b><small${d === 'Scientific Reports' ? ' class="done"' : ''}>${esc(d)}${u ? `<i class="${u[0] === '#' ? 'down' : 'away'}"></i>` : ''}</small></${g}></li>`; }).join(''); }
+function topics(list) { return list.map(([t, d, u]) => { const g = u ? 'a' : 'div'; return `<li><${g}${u ? out(u) : ''}><b><span>${esc(t)}</span></b><small${/Scientific Reports|Journal/.test(d) ? ' class="done"' : ''}>${esc(d)}${u ? `<i class="${u[0] === '#' ? 'down' : 'away'}"></i>` : ''}</small></${g}></li>`; }).join(''); }

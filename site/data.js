@@ -2,6 +2,7 @@
 // Research news, newest first: papers, preprints, awards and work in progress. My whole story is on ibrahimqasmi.com/news.
 const NEWS = [
   {y: "Now", t: "Building a detector for brain aneurysms in CT and MR scans, my final-year project", u: "https://research.ibrahimqasmi.com/#build"},
+  {y: "January 2027", t: "Published in the journal Information: a model that reads photos of skin lesions and writes a short report with the signs doctors use", u: "https://www.mdpi.com/2078-2489/18/1/32"},
   {y: "December 2026", t: "OBSCURA, our research challenge on satellite data, closed: 56 research projects, and 88 teams ranked on Kaggle", u: "https://www.linkedin.com/feed/update/urn:li:share:7535504246310522880/"},
   {y: "November 2026", t: "Published in Scientific Reports: DATE, a method that finds extremist posts and shows when to trust the answer", u: "https://doi.org/10.1038/s41598-026-80011-4"},
   {y: "October 2026", t: "Solafune Award of US$1,000 for our research notes on rain seen from satellites", u: "https://www.linkedin.com/feed/update/urn:li:share:7516337687306584064/"},
@@ -18,6 +19,7 @@ const NEWS = [
 ];
 
 const PAPERS = [
+  {q: "Can a model explain a skin lesion the way a doctor would?", t: "ABCDE-Guided Skin Lesion Classification and Clinical Report Generation Using a Fine-Tuned Medical Vision–Language Model", by: "First author, with Tayyab Sajjad, Abdullah Wahbeh and Omar El-Gayar", at: "Information, January 2027", s: "Published", u: "https://www.mdpi.com/2078-2489/18/1/32"},
   {q: "Can a model tell you when to trust it on extremist posts?", t: "DATE: domain-aware transformer ensembles for reliable extremism detection in social media", by: "With Zulqarnain Ali and five others", at: "Scientific Reports, 2026", s: "Published", u: "https://doi.org/10.1038/s41598-026-80011-4"},
   {q: "What does a model forget when you teach it something new?", t: "LoRA Rank as a Plasticity-Stability Lever: A Systematic Study of Catastrophic Forgetting in Sequential Fine-Tuning of Llama-3.1-8B", at: "SSRN, August 2026", s: "Preprints", u: "https://doi.org/10.2139/ssrn.7343678", id: "forget"},
   {q: "When you merge two skills, does either one really carry over?", t: "Genuine Transfer or Regularization? A Controlled Study of LoRA Merging Across Rank and Method on Llama-3.1-8B", at: "SSRN, August 2026", s: "Preprints", u: "https://doi.org/10.2139/ssrn.7355022", id: "learn"},
@@ -26,7 +28,6 @@ const PAPERS = [
   {q: "What is a model looking at when it reads a retina?", t: "A Clinically-Aligned Multi-Family Explainable AI Framework for Diabetic Retinopathy Detection on Fundus Images", by: "With A. R. Pirzada and S. A. Mughal", at: "Preprints.org, May 2026", s: "Preprints", u: "https://doi.org/10.20944/preprints202605.1128.v2"},
   {q: "Which part of this research image was copied?", t: "Exploiting Frozen Self-Supervised Features for Copy-Move Forgery Localisation in Biomedical Research Images", at: "Preprints.org, May 2026", s: "Preprints", u: "https://doi.org/10.20944/preprints202605.0174.v1"},
   {q: "Can you guess good settings for data you’ve never seen?", t: "Cross-dataset Prediction of Hyperparameter Performance: A Leave-One-Dataset-Out Study on OpenML-CC18", by: "With Tayyab Sajjad, Zulqarnain Ali and Hassan Mehmood", at: "SSRN, August 2026", s: "Preprints", u: "https://doi.org/10.2139/ssrn.7358802"},
-  {id: "skin", q: "Can a model explain a skin lesion the way a doctor would?", t: "ABCDE-Guided Vision-Language Modeling for Explainable Skin Lesion Classification", by: "With Tayyab Sajjad, Abdullah Wahbeh and Omar El-Gayar", at: "Major revision at Information", s: "In review"},
   {id: "kaggle", q: "What did generative AI do to 1.9 million Kaggle notebooks?", t: "The journal reviews papers without author names, so the title stays off this page until that’s done.", at: "Submitted, Information Systems Research", s: "In review"},
   {id: "wristband", q: "Can a wristband notice habits like hair pulling?", t: "Phase-Aware Hierarchical Sensor Fusion for Body-Focused Repetitive Behavior Detection", by: "With Zulqarnain Ali", at: "Under review", s: "In review"},
   {id: "corn", q: "What decides how much corn a county grows?", t: "Predicting County-Level Crop Yields and Identifying Key Drivers with Remote Sensing and Machine Learning", by: "With M. Umair and four others", at: "In revision", s: "In review"},
@@ -37,7 +38,7 @@ const TOPICS = {
   ["Brain aneurysms in CT and MR scans", "Final-year project", "#build"],
   ["ECGs on damaged paper", "Preprint", "https://doi.org/10.31224/8013"],
   ["Diabetic damage in the retina", "Preprint", "https://doi.org/10.20944/preprints202605.1128.v2"],
-  ["Skin lesions, with reasons a doctor can check", "In revision", "#paper-skin"],
+  ["Skin lesions, with reasons a doctor can check", "Journal Information", "https://www.mdpi.com/2078-2489/18/1/32"],
   ["How children walk, from video", "Preprint", "https://doi.org/10.31224/7975"],
   ["Copied parts in biomedical images", "Preprint", "https://doi.org/10.20944/preprints202605.0174.v1"],
   ["Habits a wristband can sense", "In review", "#paper-wristband"],
